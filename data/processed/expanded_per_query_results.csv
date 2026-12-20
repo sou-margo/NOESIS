@@ -1,0 +1,92 @@
+query,method,retrieved_count,relevant_in_pool,Precision@5,Recall@5,nDCG@5,ILS,distinct_topics,topic_diversity,distinct_fields,distinct_domains
+How can artificial intelligence detect cybersecurity threats and anomalies?,TF-IDF,5,15,1.0,0.3333333333333333,1.0,0.7977283596992493,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,BM25,5,15,1.0,0.3333333333333333,1.0,0.7846112251281738,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,Semantic,5,15,1.0,0.3333333333333333,1.0,0.8773549795150757,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,MMR (0.3),5,15,1.0,0.3333333333333333,0.9395225786842205,0.7068339586257935,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,MMR (0.5),5,15,1.0,0.3333333333333333,0.9395225786842205,0.6998491287231445,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,MMR (0.7),5,15,1.0,0.3333333333333333,0.9395225786842205,0.7518879175186157,1,0.2,1,1
+How can artificial intelligence detect cybersecurity threats and anomalies?,MMR (0.9),5,15,1.0,0.3333333333333333,1.0,0.8632228970527649,1,0.2,1,1
+How can artificial intelligence systems reason and make reliable decisions?,TF-IDF,5,17,1.0,0.29411764705882354,1.0,0.4608488082885742,4,0.8,2,2
+How can artificial intelligence systems reason and make reliable decisions?,BM25,5,17,1.0,0.29411764705882354,0.7698986984637216,0.43083634972572327,3,0.6,2,2
+How can artificial intelligence systems reason and make reliable decisions?,Semantic,5,17,1.0,0.29411764705882354,0.9578347709816888,0.6080573201179504,3,0.6,1,1
+How can artificial intelligence systems reason and make reliable decisions?,MMR (0.3),5,17,1.0,0.29411764705882354,0.9355095261428396,0.44562751054763794,4,0.8,1,1
+How can artificial intelligence systems reason and make reliable decisions?,MMR (0.5),5,17,1.0,0.29411764705882354,0.9807710461847231,0.4918693006038666,4,0.8,1,1
+How can artificial intelligence systems reason and make reliable decisions?,MMR (0.7),5,17,1.0,0.29411764705882354,0.9807710461847231,0.4993289113044739,4,0.8,2,2
+How can artificial intelligence systems reason and make reliable decisions?,MMR (0.9),5,17,1.0,0.29411764705882354,0.9444537180991301,0.5597455501556396,3,0.6,1,1
+How can autonomous language model agents plan and use external tools?,TF-IDF,5,15,1.0,0.3333333333333333,0.9719643720954755,0.6156801581382751,3,0.6,1,1
+How can autonomous language model agents plan and use external tools?,BM25,5,15,1.0,0.3333333333333333,0.989141344633751,0.5621324181556702,2,0.4,1,1
+How can autonomous language model agents plan and use external tools?,Semantic,5,15,1.0,0.3333333333333333,1.0,0.7858403921127319,2,0.4,1,1
+How can autonomous language model agents plan and use external tools?,MMR (0.3),5,15,1.0,0.3333333333333333,0.9719643720954755,0.5791586637496948,4,0.8,1,1
+How can autonomous language model agents plan and use external tools?,MMR (0.5),5,15,1.0,0.3333333333333333,0.9719643720954755,0.5791586637496948,4,0.8,1,1
+How can autonomous language model agents plan and use external tools?,MMR (0.7),5,15,1.0,0.3333333333333333,1.0,0.7227174043655396,2,0.4,1,1
+How can autonomous language model agents plan and use external tools?,MMR (0.9),5,15,1.0,0.3333333333333333,1.0,0.7595187425613403,2,0.4,1,1
+How can biological processes inspire optimization algorithms?,TF-IDF,5,13,1.0,0.38461538461538464,1.0,0.8251950144767761,1,0.2,1,1
+How can biological processes inspire optimization algorithms?,BM25,5,13,1.0,0.38461538461538464,1.0,0.7626627087593079,1,0.2,1,1
+How can biological processes inspire optimization algorithms?,Semantic,5,13,1.0,0.38461538461538464,1.0,0.768896222114563,1,0.2,1,1
+How can biological processes inspire optimization algorithms?,MMR (0.3),5,13,0.8,0.3076923076923077,0.9047172294870752,0.4172772467136383,3,0.6,2,1
+How can biological processes inspire optimization algorithms?,MMR (0.5),5,13,0.8,0.3076923076923077,0.9047172294870752,0.4172772467136383,3,0.6,2,1
+How can biological processes inspire optimization algorithms?,MMR (0.7),5,13,0.8,0.3076923076923077,0.9047172294870752,0.5596734285354614,2,0.4,2,1
+How can biological processes inspire optimization algorithms?,MMR (0.9),5,13,1.0,0.38461538461538464,1.0,0.7688961625099182,1,0.2,1,1
+How can computational models explain language acquisition?,TF-IDF,5,12,0.8,0.3333333333333333,1.0,0.5543211698532104,2,0.4,2,2
+How can computational models explain language acquisition?,BM25,5,12,1.0,0.4166666666666667,0.7743787950430012,0.5645408630371094,4,0.8,4,2
+How can computational models explain language acquisition?,Semantic,5,12,1.0,0.4166666666666667,0.9807710461847231,0.634433388710022,3,0.6,3,3
+How can computational models explain language acquisition?,MMR (0.3),5,12,1.0,0.4166666666666667,0.9578347709816888,0.5116778612136841,4,0.8,4,3
+How can computational models explain language acquisition?,MMR (0.5),5,12,1.0,0.4166666666666667,0.9578347709816888,0.5685766339302063,3,0.6,3,2
+How can computational models explain language acquisition?,MMR (0.7),5,12,1.0,0.4166666666666667,0.9807710461847231,0.634433388710022,3,0.6,3,3
+How can computational models explain language acquisition?,MMR (0.9),5,12,1.0,0.4166666666666667,0.9807710461847231,0.634433388710022,3,0.6,3,3
+How can knowledge graphs support scientific discovery?,TF-IDF,5,14,1.0,0.35714285714285715,1.0,0.6090959310531616,2,0.4,1,1
+How can knowledge graphs support scientific discovery?,BM25,5,14,1.0,0.35714285714285715,1.0,0.6401294469833374,3,0.6,2,2
+How can knowledge graphs support scientific discovery?,Semantic,5,14,1.0,0.35714285714285715,0.9395225786842205,0.6594582796096802,4,0.8,3,3
+How can knowledge graphs support scientific discovery?,MMR (0.3),5,14,1.0,0.35714285714285715,1.0,0.5286728739738464,5,1.0,4,3
+How can knowledge graphs support scientific discovery?,MMR (0.5),5,14,1.0,0.35714285714285715,0.9719643720954755,0.5936821699142456,4,0.8,3,3
+How can knowledge graphs support scientific discovery?,MMR (0.7),5,14,1.0,0.35714285714285715,0.9719643720954755,0.659458339214325,4,0.8,3,3
+How can knowledge graphs support scientific discovery?,MMR (0.9),5,14,1.0,0.35714285714285715,0.9395225786842205,0.659458339214325,4,0.8,3,3
+How can machine learning combine information from different modalities?,TF-IDF,5,13,1.0,0.38461538461538464,1.0,0.6699327826499939,2,0.4,1,1
+How can machine learning combine information from different modalities?,BM25,5,13,1.0,0.38461538461538464,1.0,0.5934916734695435,3,0.6,2,1
+How can machine learning combine information from different modalities?,Semantic,5,13,1.0,0.38461538461538464,1.0,0.7204395532608032,2,0.4,1,1
+How can machine learning combine information from different modalities?,MMR (0.3),5,13,0.8,0.3076923076923077,0.9047172294870752,0.502761960029602,4,0.8,3,3
+How can machine learning combine information from different modalities?,MMR (0.5),5,13,0.8,0.3076923076923077,0.9047172294870752,0.48709478974342346,3,0.6,3,3
+How can machine learning combine information from different modalities?,MMR (0.7),5,13,0.8,0.3076923076923077,0.9047172294870752,0.5186591148376465,3,0.6,2,2
+How can machine learning combine information from different modalities?,MMR (0.9),5,13,1.0,0.38461538461538464,1.0,0.7204395532608032,2,0.4,1,1
+How can machine learning improve climate prediction?,TF-IDF,5,15,1.0,0.3333333333333333,1.0,0.6796897649765015,2,0.4,2,1
+How can machine learning improve climate prediction?,BM25,5,15,1.0,0.3333333333333333,0.9130689212173096,0.6267374753952026,3,0.6,2,2
+How can machine learning improve climate prediction?,Semantic,5,15,1.0,0.3333333333333333,1.0,0.7294269800186157,1,0.2,1,1
+How can machine learning improve climate prediction?,MMR (0.3),5,15,1.0,0.3333333333333333,1.0,0.6241932511329651,4,0.8,3,2
+How can machine learning improve climate prediction?,MMR (0.5),5,15,1.0,0.3333333333333333,1.0,0.6444929838180542,3,0.6,2,1
+How can machine learning improve climate prediction?,MMR (0.7),5,15,1.0,0.3333333333333333,1.0,0.7197602987289429,1,0.2,1,1
+How can machine learning improve climate prediction?,MMR (0.9),5,15,1.0,0.3333333333333333,1.0,0.7294269800186157,1,0.2,1,1
+How can we explain the decisions made by machine learning models?,TF-IDF,5,7,0.2,0.14285714285714285,0.6309297535714574,0.36478573083877563,4,0.8,2,1
+How can we explain the decisions made by machine learning models?,BM25,5,7,0.6,0.42857142857142855,1.0,0.3655533790588379,3,0.6,2,2
+How can we explain the decisions made by machine learning models?,Semantic,5,7,1.0,0.7142857142857143,1.0,0.7130663394927979,1,0.2,1,1
+How can we explain the decisions made by machine learning models?,MMR (0.3),5,7,0.6,0.42857142857142855,0.8529278650606569,0.36306288838386536,3,0.6,3,3
+How can we explain the decisions made by machine learning models?,MMR (0.5),5,7,0.6,0.42857142857142855,0.8529278650606569,0.38984566926956177,3,0.6,3,3
+How can we explain the decisions made by machine learning models?,MMR (0.7),5,7,0.6,0.42857142857142855,0.8529278650606569,0.38984566926956177,3,0.6,3,3
+How can we explain the decisions made by machine learning models?,MMR (0.9),5,7,1.0,0.7142857142857143,1.0,0.6426247358322144,1,0.2,1,1
+How do cognitive biases influence human decision making?,TF-IDF,5,15,1.0,0.3333333333333333,1.0,0.8275327682495117,1,0.2,1,1
+How do cognitive biases influence human decision making?,BM25,5,15,1.0,0.3333333333333333,1.0,0.47771233320236206,4,0.8,4,2
+How do cognitive biases influence human decision making?,Semantic,5,15,1.0,0.3333333333333333,1.0,0.874677836894989,1,0.2,1,1
+How do cognitive biases influence human decision making?,MMR (0.3),5,15,1.0,0.3333333333333333,0.9395225786842205,0.5266857743263245,3,0.6,2,2
+How do cognitive biases influence human decision making?,MMR (0.5),5,15,1.0,0.3333333333333333,0.9395225786842205,0.5582576990127563,3,0.6,2,2
+How do cognitive biases influence human decision making?,MMR (0.7),5,15,1.0,0.3333333333333333,1.0,0.8453437685966492,1,0.2,1,1
+How do cognitive biases influence human decision making?,MMR (0.9),5,15,1.0,0.3333333333333333,1.0,0.874677836894989,1,0.2,1,1
+"How do humans learn, remember and forget information?",TF-IDF,5,12,0.6,0.25,0.5732163506362434,0.1847175806760788,5,1.0,4,3
+"How do humans learn, remember and forget information?",BM25,5,12,0.4,0.16666666666666666,0.6934264036172708,0.29208531975746155,4,0.8,3,2
+"How do humans learn, remember and forget information?",Semantic,5,12,1.0,0.4166666666666667,1.0,0.5639876127243042,4,0.8,1,1
+"How do humans learn, remember and forget information?",MMR (0.3),5,12,0.6,0.25,0.9143091486983557,0.37728726863861084,4,0.8,2,2
+"How do humans learn, remember and forget information?",MMR (0.5),5,12,0.6,0.25,0.9515234565959557,0.3908393979072571,5,1.0,2,2
+"How do humans learn, remember and forget information?",MMR (0.7),5,12,1.0,0.4166666666666667,0.9395225786842205,0.5003887414932251,4,0.8,2,2
+"How do humans learn, remember and forget information?",MMR (0.9),5,12,1.0,0.4166666666666667,0.989141344633751,0.5434255003929138,5,1.0,2,2
+How does the human brain predict and process incoming information?,TF-IDF,5,11,0.8,0.36363636363636365,0.9604133524599737,0.4735585153102875,4,0.8,3,3
+How does the human brain predict and process incoming information?,BM25,5,11,1.0,0.45454545454545453,1.0,0.5076550245285034,3,0.6,2,2
+How does the human brain predict and process incoming information?,Semantic,5,11,0.8,0.36363636363636365,0.9558295932317544,0.5236673355102539,3,0.6,2,2
+How does the human brain predict and process incoming information?,MMR (0.3),5,11,0.8,0.36363636363636365,0.8742620182214496,0.40148240327835083,5,1.0,2,2
+How does the human brain predict and process incoming information?,MMR (0.5),5,11,0.8,0.36363636363636365,0.8723701787343784,0.4112461507320404,4,0.8,1,1
+How does the human brain predict and process incoming information?,MMR (0.7),5,11,0.8,0.36363636363636365,0.8926893079768027,0.46048426628112793,4,0.8,1,1
+How does the human brain predict and process incoming information?,MMR (0.9),5,11,0.8,0.36363636363636365,0.9558295932317544,0.48441725969314575,3,0.6,1,1
+What factors influence trust and cooperation between humans and robots?,TF-IDF,5,13,1.0,0.38461538461538464,1.0,0.7412363290786743,2,0.4,2,1
+What factors influence trust and cooperation between humans and robots?,BM25,5,13,1.0,0.38461538461538464,1.0,0.7687856554985046,2,0.4,2,1
+What factors influence trust and cooperation between humans and robots?,Semantic,5,13,1.0,0.38461538461538464,1.0,0.8818618655204773,1,0.2,1,1
+What factors influence trust and cooperation between humans and robots?,MMR (0.3),5,13,1.0,0.38461538461538464,1.0,0.7327920794487,1,0.2,1,1
+What factors influence trust and cooperation between humans and robots?,MMR (0.5),5,13,1.0,0.38461538461538464,1.0,0.7327921390533447,1,0.2,1,1
+What factors influence trust and cooperation between humans and robots?,MMR (0.7),5,13,1.0,0.38461538461538464,1.0,0.8196113705635071,1,0.2,1,1
+What factors influence trust and cooperation between humans and robots?,MMR (0.9),5,13,1.0,0.38461538461538464,1.0,0.8564974069595337,1,0.2,1,1

@@ -1,0 +1,7 @@
+query,method,documents,ILS,distinct_topics,topic_diversity,topics
+human memory and artificial intelligence,Semantic,5,0.5687065720558167,4,0.8,"Cybernetics and Technology in Society; Memory Processes and Influences; Memory, History, Trauma, Identity; Philosophy and Theoretical Science"
+human memory and artificial intelligence,Semantic + MMR,5,0.5687065720558167,4,0.8,"Cybernetics and Technology in Society; Memory Processes and Influences; Memory, History, Trauma, Identity; Philosophy and Theoretical Science"
+neural mechanisms of memory,Semantic,5,0.6940643191337585,2,0.4,Memory Processes and Influences; Memory and Neural Mechanisms
+neural mechanisms of memory,Semantic + MMR,5,0.6637739539146423,1,0.2,Memory and Neural Mechanisms
+how do humans learn and forget information,Semantic,5,0.693530261516571,2,0.4,Memory Processes and Influences; Memory and Neural Mechanisms
+how do humans learn and forget information,Semantic + MMR,5,0.5048486590385437,3,0.6,"Digitalization, Law, and Regulation; Memory Processes and Influences; Memory and Neural Mechanisms"

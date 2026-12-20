@@ -1,0 +1,13 @@
+query,lambda,Precision@5,Recall@5,nDCG@5,ILS,distinct_topics,topic_diversity
+how do humans learn and forget information,0.3,1.0,0.8333333333333334,0.7698986984637216,0.5048486769199372,3,0.6
+how do humans learn and forget information,0.5,1.0,0.8333333333333334,0.7698986984637216,0.5048486769199372,3,0.6
+how do humans learn and forget information,0.7,1.0,0.8333333333333334,0.7979168917078058,0.5048486769199372,3,0.6
+how do humans learn and forget information,0.9,1.0,0.8333333333333334,0.7979168917078058,0.5910693347454071,2,0.4
+human memory and artificial intelligence,0.3,1.0,0.5,0.9719643720954755,0.48561999201774597,4,0.8
+human memory and artificial intelligence,0.5,1.0,0.5,1.0,0.5040103197097778,4,0.8
+human memory and artificial intelligence,0.7,1.0,0.5,0.9355095261428396,0.5687065362930298,4,0.8
+human memory and artificial intelligence,0.9,1.0,0.5,0.9355095261428396,0.5687065362930298,4,0.8
+neural mechanisms of memory,0.3,1.0,0.5,0.7743787950430012,0.5569698005914688,3,0.6
+neural mechanisms of memory,0.5,1.0,0.5,0.8299250769438711,0.6099907755851746,1,0.2
+neural mechanisms of memory,0.7,1.0,0.5,0.8480742992651265,0.6637739598751068,1,0.2
+neural mechanisms of memory,0.9,1.0,0.5,0.8420809200104147,0.6940643072128296,2,0.4
