@@ -1,0 +1,1969 @@
+source,target,relation
+paper:https://openalex.org/W7171241487,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7171241487,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7171241487,"topic:medicine, history, and philosophy",HAS_TOPIC
+paper:https://openalex.org/W7171241487,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7171241487,domain:health sciences,BELONGS_TO_DOMAIN
+field:medicine,domain:health sciences,PART_OF
+paper:https://openalex.org/W4411178516,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4411178516,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W4411178516,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4411178516,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4411178516,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7240665002,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7240665002,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7240665002,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7240665002,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7240665002,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7242018971,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W7242018971,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7242018971,topic:academic integrity and plagiarism,HAS_TOPIC
+paper:https://openalex.org/W7242018971,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7242018971,domain:social sciences,BELONGS_TO_DOMAIN
+field:social sciences,domain:social sciences,PART_OF
+paper:https://openalex.org/W4401664723,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4401664723,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W4401664723,topic:health sciences research and education,HAS_TOPIC
+paper:https://openalex.org/W4401664723,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4401664723,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1519287329,topic:rough sets and fuzzy logic,HAS_TOPIC
+paper:https://openalex.org/W1519287329,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W1519287329,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W1519287329,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1519287329,domain:physical sciences,BELONGS_TO_DOMAIN
+field:computer science,domain:physical sciences,PART_OF
+paper:https://openalex.org/W7203639216,topic:artificial intelligence in law,HAS_TOPIC
+paper:https://openalex.org/W7203639216,topic:qur’anic interpretation studies,HAS_TOPIC
+paper:https://openalex.org/W7203639216,"topic:digitalization, law, and regulation",HAS_TOPIC
+paper:https://openalex.org/W7203639216,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7203639216,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7222209439,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7222209439,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7222209439,topic:electronic health records systems,HAS_TOPIC
+paper:https://openalex.org/W7222209439,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7222209439,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7222789222,topic:artificial intelligence in law,HAS_TOPIC
+paper:https://openalex.org/W7222789222,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7222789222,topic:legal language and interpretation,HAS_TOPIC
+paper:https://openalex.org/W7222789222,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7222789222,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7236507815,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7236507815,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7236507815,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7236507815,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7236507815,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7204087926,topic:emotion and mood recognition,HAS_TOPIC
+paper:https://openalex.org/W7204087926,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7204087926,topic:usability and user interface design,HAS_TOPIC
+paper:https://openalex.org/W7204087926,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7204087926,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1988245217,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W1988245217,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W1988245217,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W1988245217,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1988245217,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7217235612,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7217235612,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W7217235612,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7217235612,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7217235612,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7122650314,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7122650314,topic:software engineering research,HAS_TOPIC
+paper:https://openalex.org/W7122650314,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7122650314,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7122650314,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7144169729,topic:cognitive architectures and artificial general intelligence,HAS_TOPIC
+paper:https://openalex.org/W7144169729,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7144169729,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7144169729,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7144169729,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4416794155,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4416794155,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4416794155,topic:impact of ai and big data on business and society,HAS_TOPIC
+paper:https://openalex.org/W4416794155,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4416794155,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7170192387,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W7170192387,topic:teacher education and leadership studies,HAS_TOPIC
+paper:https://openalex.org/W7170192387,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7170192387,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7170192387,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2995887567,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W2995887567,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W2995887567,topic:electronic health records systems,HAS_TOPIC
+paper:https://openalex.org/W2995887567,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W2995887567,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7167919601,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7167919601,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7167919601,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7167919601,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7167919601,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7214549764,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7214549764,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7214549764,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7214549764,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7214549764,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7154626894,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7154626894,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7154626894,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7154626894,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7154626894,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7111451369,topic:military command and control and network-centric warfare,HAS_TOPIC
+paper:https://openalex.org/W7111451369,topic:artificial intelligence in games,HAS_TOPIC
+paper:https://openalex.org/W7111451369,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7111451369,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W7111451369,domain:physical sciences,BELONGS_TO_DOMAIN
+field:engineering,domain:physical sciences,PART_OF
+paper:https://openalex.org/W7216191685,topic:autonomous vehicle technology and safety,HAS_TOPIC
+paper:https://openalex.org/W7216191685,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7216191685,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7216191685,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W7216191685,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7235798969,topic:international arbitration and investment law,HAS_TOPIC
+paper:https://openalex.org/W7235798969,topic:dispute resolution and class actions,HAS_TOPIC
+paper:https://openalex.org/W7235798969,topic:artificial intelligence in law,HAS_TOPIC
+paper:https://openalex.org/W7235798969,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7235798969,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2122410182,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W2122410182,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W2122410182,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W2122410182,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2122410182,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7211937089,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7211937089,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W7211937089,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7211937089,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7211937089,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W124406830,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W124406830,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W124406830,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W124406830,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W124406830,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7170188093,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7170188093,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7170188093,topic:innovations in medical education,HAS_TOPIC
+paper:https://openalex.org/W7170188093,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7170188093,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1980415192,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W1980415192,topic:philosophy and theoretical science,HAS_TOPIC
+paper:https://openalex.org/W1980415192,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W1980415192,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1980415192,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4413883016,topic:artificial intelligence in law,HAS_TOPIC
+paper:https://openalex.org/W4413883016,"topic:digitalization, law, and regulation",HAS_TOPIC
+paper:https://openalex.org/W4413883016,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4413883016,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4413883016,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7128811457,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7128811457,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W7128811457,topic:reinforcement learning in robotics,HAS_TOPIC
+paper:https://openalex.org/W7128811457,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7128811457,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7118468219,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7118468219,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7118468219,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7118468219,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7118468219,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4385681800,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4385681800,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4385681800,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4385681800,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4385681800,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4390730779,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W4390730779,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4390730779,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4390730779,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4390730779,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4391591592,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4391591592,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4391591592,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4391591592,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4391591592,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4409318329,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4409318329,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4409318329,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4409318329,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4409318329,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4387143587,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4387143587,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4387143587,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4387143587,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4387143587,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4396723768,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4396723768,topic:computational drug discovery methods,HAS_TOPIC
+paper:https://openalex.org/W4396723768,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4396723768,field:materials science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4396723768,domain:physical sciences,BELONGS_TO_DOMAIN
+field:materials science,domain:physical sciences,PART_OF
+paper:https://openalex.org/W4404783523,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4404783523,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4404783523,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4404783523,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4404783523,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7125263063,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7125263063,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7125263063,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W7125263063,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7125263063,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7125164763,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7125164763,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7125164763,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W7125164763,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7125164763,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4389519560,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4389519560,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4389519560,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4389519560,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4389519560,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4386794440,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4386794440,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4386794440,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W4386794440,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4386794440,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4415062702,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W4415062702,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4415062702,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4415062702,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4415062702,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399555153,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4399555153,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4399555153,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4399555153,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399555153,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4403760933,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4403760933,topic:human pose and action recognition,HAS_TOPIC
+paper:https://openalex.org/W4403760933,topic:video analysis and summarization,HAS_TOPIC
+paper:https://openalex.org/W4403760933,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4403760933,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7238670041,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W7238670041,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7238670041,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7238670041,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7238670041,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4409264021,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4409264021,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W4409264021,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4409264021,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4409264021,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4402670146,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4402670146,topic:security and verification in computing,HAS_TOPIC
+paper:https://openalex.org/W4402670146,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4402670146,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4402670146,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4393065402,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4393065402,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4393065402,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4393065402,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4393065402,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4378718568,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4378718568,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4378718568,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4378718568,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4378718568,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4415995818,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4415995818,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4415995818,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4415995818,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4415995818,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4385714639,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4385714639,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4385714639,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4385714639,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4385714639,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4408529625,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4408529625,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4408529625,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4408529625,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4408529625,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4401628481,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W4401628481,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4401628481,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4401628481,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4401628481,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4389422760,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4389422760,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4389422760,topic:artificial intelligence in games,HAS_TOPIC
+paper:https://openalex.org/W4389422760,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4389422760,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7236747931,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7236747931,topic:security and verification in computing,HAS_TOPIC
+paper:https://openalex.org/W7236747931,topic:access control and trust,HAS_TOPIC
+paper:https://openalex.org/W7236747931,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7236747931,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4387891445,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4387891445,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4387891445,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4387891445,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4387891445,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7168281372,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W7168281372,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7168281372,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W7168281372,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7168281372,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4402346081,topic:ai-based problem solving and planning,HAS_TOPIC
+paper:https://openalex.org/W4402346081,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4402346081,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4402346081,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4402346081,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3036047738,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W3036047738,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3036047738,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3036047738,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3036047738,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414021541,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4414021541,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4414021541,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4414021541,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414021541,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4380681872,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4380681872,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4380681872,topic:innovative human-technology interaction,HAS_TOPIC
+paper:https://openalex.org/W4380681872,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4380681872,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4280639483,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4280639483,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4280639483,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4280639483,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4280639483,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4283774759,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4283774759,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4283774759,topic:autonomous vehicle technology and safety,HAS_TOPIC
+paper:https://openalex.org/W4283774759,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4283774759,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4390041182,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4390041182,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4390041182,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4390041182,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4390041182,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4406202857,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4406202857,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4406202857,topic:autonomous vehicle technology and safety,HAS_TOPIC
+paper:https://openalex.org/W4406202857,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4406202857,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7220668098,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7220668098,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W7220668098,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7220668098,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7220668098,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7218883132,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7218883132,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7218883132,topic:impact of ai and big data on business and society,HAS_TOPIC
+paper:https://openalex.org/W7218883132,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7218883132,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7236830798,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7236830798,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7236830798,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W7236830798,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7236830798,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7215649576,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7215649576,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7215649576,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7215649576,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7215649576,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7220257896,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7220257896,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7220257896,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W7220257896,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7220257896,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7217027698,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7217027698,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7217027698,topic:impact of ai and big data on business and society,HAS_TOPIC
+paper:https://openalex.org/W7217027698,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7217027698,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7250279728,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7250279728,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W7250279728,topic:information systems theories and implementation,HAS_TOPIC
+paper:https://openalex.org/W7250279728,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7250279728,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7147635954,topic:ai and hr technologies,HAS_TOPIC
+paper:https://openalex.org/W7147635954,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7147635954,topic:online learning and analytics,HAS_TOPIC
+paper:https://openalex.org/W7147635954,"field:business, management and accounting",BELONGS_TO_FIELD
+paper:https://openalex.org/W7147635954,domain:social sciences,BELONGS_TO_DOMAIN
+"field:business, management and accounting",domain:social sciences,PART_OF
+paper:https://openalex.org/W7171382793,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7171382793,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7171382793,topic:artificial intelligence in law,HAS_TOPIC
+paper:https://openalex.org/W7171382793,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7171382793,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3157131329,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W3157131329,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W3157131329,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W3157131329,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3157131329,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4384571252,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4384571252,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4384571252,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W4384571252,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4384571252,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3093718041,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W3093718041,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3093718041,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W3093718041,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3093718041,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4362588604,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4362588604,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4362588604,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W4362588604,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4362588604,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399433746,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4399433746,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4399433746,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4399433746,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399433746,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3161731903,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W3161731903,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3161731903,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W3161731903,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3161731903,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4200505254,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4200505254,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4200505254,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4200505254,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4200505254,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3164846705,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W3164846705,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3164846705,topic:software testing and debugging techniques,HAS_TOPIC
+paper:https://openalex.org/W3164846705,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3164846705,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4212942200,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4212942200,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4212942200,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W4212942200,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4212942200,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3109162452,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W3109162452,topic:impact of ai and big data on business and society,HAS_TOPIC
+paper:https://openalex.org/W3109162452,topic:ai and hr technologies,HAS_TOPIC
+paper:https://openalex.org/W3109162452,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3109162452,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4385766743,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4385766743,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4385766743,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4385766743,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4385766743,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4385059984,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4385059984,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4385059984,topic:safety systems engineering in autonomy,HAS_TOPIC
+paper:https://openalex.org/W4385059984,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4385059984,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4308467154,topic:digital transformation in industry,HAS_TOPIC
+paper:https://openalex.org/W4308467154,topic:impact of ai and big data on business and society,HAS_TOPIC
+paper:https://openalex.org/W4308467154,topic:flexible and reconfigurable manufacturing systems,HAS_TOPIC
+paper:https://openalex.org/W4308467154,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W4308467154,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3147517805,topic:cognitive architectures and artificial general intelligence,HAS_TOPIC
+paper:https://openalex.org/W3147517805,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3147517805,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W3147517805,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3147517805,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3210923133,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W3210923133,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W3210923133,topic:reading and literacy development,HAS_TOPIC
+paper:https://openalex.org/W3210923133,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3210923133,domain:life sciences,BELONGS_TO_DOMAIN
+field:neuroscience,domain:life sciences,PART_OF
+paper:https://openalex.org/W3037273551,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W3037273551,topic:reading and literacy development,HAS_TOPIC
+paper:https://openalex.org/W3037273551,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W3037273551,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3037273551,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1982073671,topic:neuroscience and music perception,HAS_TOPIC
+paper:https://openalex.org/W1982073671,topic:music and audio processing,HAS_TOPIC
+paper:https://openalex.org/W1982073671,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W1982073671,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1982073671,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2791113317,topic:primate behavior and ecology,HAS_TOPIC
+paper:https://openalex.org/W2791113317,topic:action observation and synchronization,HAS_TOPIC
+paper:https://openalex.org/W2791113317,topic:child and animal learning development,HAS_TOPIC
+paper:https://openalex.org/W2791113317,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2791113317,domain:life sciences,BELONGS_TO_DOMAIN
+field:agricultural and biological sciences,domain:life sciences,PART_OF
+paper:https://openalex.org/W2062950076,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W2062950076,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W2062950076,topic:motor control and adaptation,HAS_TOPIC
+paper:https://openalex.org/W2062950076,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2062950076,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2275160351,topic:face recognition and perception,HAS_TOPIC
+paper:https://openalex.org/W2275160351,topic:social and intergroup psychology,HAS_TOPIC
+paper:https://openalex.org/W2275160351,topic:racial and ethnic identity research,HAS_TOPIC
+paper:https://openalex.org/W2275160351,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2275160351,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1984383922,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W1984383922,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W1984383922,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W1984383922,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1984383922,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2071411044,topic:language and cultural evolution,HAS_TOPIC
+paper:https://openalex.org/W2071411044,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W2071411044,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W2071411044,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2071411044,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3118185478,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W3118185478,topic:philosophy and theoretical science,HAS_TOPIC
+paper:https://openalex.org/W3118185478,topic:free will and agency,HAS_TOPIC
+paper:https://openalex.org/W3118185478,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3118185478,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2939487111,topic:creativity in education and neuroscience,HAS_TOPIC
+paper:https://openalex.org/W2939487111,topic:neurotransmitter receptor influence on behavior,HAS_TOPIC
+paper:https://openalex.org/W2939487111,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W2939487111,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2939487111,domain:social sciences,BELONGS_TO_DOMAIN
+field:psychology,domain:social sciences,PART_OF
+paper:https://openalex.org/W2204668899,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W2204668899,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W2204668899,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W2204668899,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2204668899,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4293740882,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W4293740882,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W4293740882,topic:visual perception and processing mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4293740882,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4293740882,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7115192360,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W7115192360,topic:psychosomatic disorders and their treatments,HAS_TOPIC
+paper:https://openalex.org/W7115192360,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W7115192360,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W7115192360,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3161869723,topic:face recognition and perception,HAS_TOPIC
+paper:https://openalex.org/W3161869723,topic:autism spectrum disorder research,HAS_TOPIC
+paper:https://openalex.org/W3161869723,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W3161869723,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3161869723,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4295906223,topic:aging and gerontology research,HAS_TOPIC
+paper:https://openalex.org/W4295906223,topic:dementia and cognitive impairment research,HAS_TOPIC
+paper:https://openalex.org/W4295906223,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W4295906223,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4295906223,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2078865727,topic:neurotransmitter receptor influence on behavior,HAS_TOPIC
+paper:https://openalex.org/W2078865727,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W2078865727,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W2078865727,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2078865727,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2061095991,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2061095991,topic:epigenetics and dna methylation,HAS_TOPIC
+paper:https://openalex.org/W2061095991,topic:neuroscience and neuropharmacology research,HAS_TOPIC
+paper:https://openalex.org/W2061095991,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2061095991,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3020271498,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W3020271498,topic:neurotransmitter receptor influence on behavior,HAS_TOPIC
+paper:https://openalex.org/W3020271498,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W3020271498,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3020271498,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4415157838,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W4415157838,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W4415157838,topic:visual perception and processing mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4415157838,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4415157838,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2158005469,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W2158005469,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W2158005469,topic:neurotransmitter receptor influence on behavior,HAS_TOPIC
+paper:https://openalex.org/W2158005469,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2158005469,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4210508238,topic:autism spectrum disorder research,HAS_TOPIC
+paper:https://openalex.org/W4210508238,topic:action observation and synchronization,HAS_TOPIC
+paper:https://openalex.org/W4210508238,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W4210508238,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4210508238,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414357660,topic:action observation and synchronization,HAS_TOPIC
+paper:https://openalex.org/W4414357660,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W4414357660,topic:motor control and adaptation,HAS_TOPIC
+paper:https://openalex.org/W4414357660,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414357660,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4308307010,topic:schizophrenia research and treatment,HAS_TOPIC
+paper:https://openalex.org/W4308307010,topic:visual perception and processing mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4308307010,topic:hallucinations in medical conditions,HAS_TOPIC
+paper:https://openalex.org/W4308307010,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4308307010,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3126507886,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W3126507886,topic:philosophy of biology and scientific explanation,HAS_TOPIC
+paper:https://openalex.org/W3126507886,topic:philosophy and theoretical science,HAS_TOPIC
+paper:https://openalex.org/W3126507886,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3126507886,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2562632653,"topic:religion, spirituality, and psychology",HAS_TOPIC
+paper:https://openalex.org/W2562632653,topic:study and philosophy of religion,HAS_TOPIC
+paper:https://openalex.org/W2562632653,topic:paranormal experiences and beliefs,HAS_TOPIC
+paper:https://openalex.org/W2562632653,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2562632653,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2754363123,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W2754363123,topic:psychosomatic disorders and their treatments,HAS_TOPIC
+paper:https://openalex.org/W2754363123,topic:heart rate variability and autonomic control,HAS_TOPIC
+paper:https://openalex.org/W2754363123,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2754363123,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2017558624,topic:motor control and adaptation,HAS_TOPIC
+paper:https://openalex.org/W2017558624,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W2017558624,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W2017558624,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2017558624,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W792572131,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W792572131,topic:embodied and extended cognition,HAS_TOPIC
+paper:https://openalex.org/W792572131,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W792572131,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W792572131,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4365451384,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W4365451384,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4365451384,topic:neurobiology and insect physiology research,HAS_TOPIC
+paper:https://openalex.org/W4365451384,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4365451384,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2121748618,topic:neuroendocrine regulation and behavior,HAS_TOPIC
+paper:https://openalex.org/W2121748618,topic:neuropeptides and animal physiology,HAS_TOPIC
+paper:https://openalex.org/W2121748618,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2121748618,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2121748618,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3047029773,"topic:neuroscience, education and cognitive function",HAS_TOPIC
+paper:https://openalex.org/W3047029773,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W3047029773,topic:educational methodologies and cognitive development,HAS_TOPIC
+paper:https://openalex.org/W3047029773,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3047029773,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4312948192,"topic:education, psychology, and social research",HAS_TOPIC
+paper:https://openalex.org/W4312948192,topic:educational methodologies and cognitive development,HAS_TOPIC
+paper:https://openalex.org/W4312948192,topic:psychology of development and education,HAS_TOPIC
+paper:https://openalex.org/W4312948192,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4312948192,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1847135866,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W1847135866,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1847135866,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W1847135866,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1847135866,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2144098549,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2144098549,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W2144098549,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W2144098549,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2144098549,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1976989975,topic:neuropeptides and animal physiology,HAS_TOPIC
+paper:https://openalex.org/W1976989975,topic:neuroendocrine regulation and behavior,HAS_TOPIC
+paper:https://openalex.org/W1976989975,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1976989975,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1976989975,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2748454491,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W2748454491,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2748454491,"topic:neuroscience, education and cognitive function",HAS_TOPIC
+paper:https://openalex.org/W2748454491,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2748454491,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2026301027,topic:cognitive computing and networks,HAS_TOPIC
+paper:https://openalex.org/W2026301027,topic:cognitive architectures and artificial general intelligence,HAS_TOPIC
+paper:https://openalex.org/W2026301027,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W2026301027,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2026301027,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2063114259,topic:dna and biological computing,HAS_TOPIC
+paper:https://openalex.org/W2063114259,topic:cognitive computing and networks,HAS_TOPIC
+paper:https://openalex.org/W2063114259,topic:neural networks and applications,HAS_TOPIC
+paper:https://openalex.org/W2063114259,field:mathematics,BELONGS_TO_FIELD
+paper:https://openalex.org/W2063114259,domain:physical sciences,BELONGS_TO_DOMAIN
+field:mathematics,domain:physical sciences,PART_OF
+paper:https://openalex.org/W7166404639,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W7166404639,topic:educational methodologies and cognitive development,HAS_TOPIC
+paper:https://openalex.org/W7166404639,topic:psychology of development and education,HAS_TOPIC
+paper:https://openalex.org/W7166404639,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W7166404639,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4211229145,topic:transcranial magnetic stimulation studies,HAS_TOPIC
+paper:https://openalex.org/W4211229145,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4211229145,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W4211229145,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4211229145,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4310383796,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4310383796,topic:neuroscience and neuropharmacology research,HAS_TOPIC
+paper:https://openalex.org/W4310383796,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W4310383796,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4310383796,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2467868540,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W2467868540,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2467868540,topic:stress responses and cortisol,HAS_TOPIC
+paper:https://openalex.org/W2467868540,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2467868540,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2118669438,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W2118669438,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2118669438,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W2118669438,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2118669438,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2027970772,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2027970772,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W2027970772,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W2027970772,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2027970772,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2104397525,topic:pain management and placebo effect,HAS_TOPIC
+paper:https://openalex.org/W2104397525,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2104397525,topic:motor control and adaptation,HAS_TOPIC
+paper:https://openalex.org/W2104397525,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2104397525,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1977595281,topic:neural dynamics and brain function,HAS_TOPIC
+paper:https://openalex.org/W1977595281,topic:neuroscience and music perception,HAS_TOPIC
+paper:https://openalex.org/W1977595281,topic:neuroscience and neuropharmacology research,HAS_TOPIC
+paper:https://openalex.org/W1977595281,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1977595281,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1965154263,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1965154263,topic:neuroscience and neuropharmacology research,HAS_TOPIC
+paper:https://openalex.org/W1965154263,topic:stress responses and cortisol,HAS_TOPIC
+paper:https://openalex.org/W1965154263,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1965154263,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7154282821,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W7154282821,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W7154282821,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W7154282821,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W7154282821,domain:social sciences,BELONGS_TO_DOMAIN
+field:arts and humanities,domain:social sciences,PART_OF
+paper:https://openalex.org/W1959771968,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W1959771968,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1959771968,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W1959771968,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1959771968,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2046966022,topic:visual and cognitive learning processes,HAS_TOPIC
+paper:https://openalex.org/W2046966022,topic:innovative teaching and learning methods,HAS_TOPIC
+paper:https://openalex.org/W2046966022,"topic:neuroscience, education and cognitive function",HAS_TOPIC
+paper:https://openalex.org/W2046966022,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2046966022,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4386932485,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W4386932485,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4386932485,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4386932485,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4386932485,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2188993778,topic:dna and biological computing,HAS_TOPIC
+paper:https://openalex.org/W2188993778,topic:cognitive computing and networks,HAS_TOPIC
+paper:https://openalex.org/W2188993778,topic:neural networks and applications,HAS_TOPIC
+paper:https://openalex.org/W2188993778,field:mathematics,BELONGS_TO_FIELD
+paper:https://openalex.org/W2188993778,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7215468216,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W7215468216,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W7215468216,topic:language acquisition and education,HAS_TOPIC
+paper:https://openalex.org/W7215468216,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W7215468216,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1986893391,topic:sleep and wakefulness research,HAS_TOPIC
+paper:https://openalex.org/W1986893391,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1986893391,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W1986893391,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1986893391,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2055488264,topic:cholesterol and lipid metabolism,HAS_TOPIC
+paper:https://openalex.org/W2055488264,topic:alzheimer's disease research and treatments,HAS_TOPIC
+paper:https://openalex.org/W2055488264,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W2055488264,"field:biochemistry, genetics and molecular biology",BELONGS_TO_FIELD
+paper:https://openalex.org/W2055488264,domain:life sciences,BELONGS_TO_DOMAIN
+"field:biochemistry, genetics and molecular biology",domain:life sciences,PART_OF
+paper:https://openalex.org/W4200215136,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W4200215136,topic:cognitive abilities and testing,HAS_TOPIC
+paper:https://openalex.org/W4200215136,topic:reinforcement learning in robotics,HAS_TOPIC
+paper:https://openalex.org/W4200215136,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4200215136,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4253471283,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W4253471283,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W4253471283,topic:cognitive functions and memory,HAS_TOPIC
+paper:https://openalex.org/W4253471283,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W4253471283,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2121275122,topic:phytochemicals and antioxidant activities,HAS_TOPIC
+paper:https://openalex.org/W2121275122,topic:medicinal plants and neuroprotection,HAS_TOPIC
+paper:https://openalex.org/W2121275122,topic:flavonoids in medical research,HAS_TOPIC
+paper:https://openalex.org/W2121275122,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W2121275122,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1901885734,topic:memory processes and influences,HAS_TOPIC
+paper:https://openalex.org/W1901885734,topic:memory and neural mechanisms,HAS_TOPIC
+paper:https://openalex.org/W1901885734,topic:cognitive abilities and testing,HAS_TOPIC
+paper:https://openalex.org/W1901885734,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W1901885734,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4225338011,topic:risk and safety analysis,HAS_TOPIC
+paper:https://openalex.org/W4225338011,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4225338011,topic:occupational health and safety research,HAS_TOPIC
+paper:https://openalex.org/W4225338011,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W4225338011,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2345988924,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W2345988924,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W2345988924,topic:experimental behavioral economics studies,HAS_TOPIC
+paper:https://openalex.org/W2345988924,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2345988924,domain:social sciences,BELONGS_TO_DOMAIN
+field:decision sciences,domain:social sciences,PART_OF
+paper:https://openalex.org/W1990584714,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W1990584714,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W1990584714,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W1990584714,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W1990584714,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3003845606,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W3003845606,topic:distributed sensor networks and detection algorithms,HAS_TOPIC
+paper:https://openalex.org/W3003845606,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W3003845606,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3003845606,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3033514061,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W3033514061,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W3033514061,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W3033514061,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3033514061,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4212878127,topic:jury decision making processes,HAS_TOPIC
+paper:https://openalex.org/W4212878127,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4212878127,topic:legal processes and jurisprudence,HAS_TOPIC
+paper:https://openalex.org/W4212878127,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4212878127,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7239755721,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7239755721,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7239755721,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W7239755721,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7239755721,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4408102289,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4408102289,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4408102289,topic:cognitive architectures and artificial general intelligence,HAS_TOPIC
+paper:https://openalex.org/W4408102289,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4408102289,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399717787,topic:financial markets and investment strategies,HAS_TOPIC
+paper:https://openalex.org/W4399717787,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4399717787,topic:financial literacy and behavior,HAS_TOPIC
+paper:https://openalex.org/W4399717787,"field:economics, econometrics and finance",BELONGS_TO_FIELD
+paper:https://openalex.org/W4399717787,domain:social sciences,BELONGS_TO_DOMAIN
+"field:economics, econometrics and finance",domain:social sciences,PART_OF
+paper:https://openalex.org/W7154471990,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7154471990,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W7154471990,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7154471990,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7154471990,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4365794366,topic:spam and phishing detection,HAS_TOPIC
+paper:https://openalex.org/W4365794366,topic:user authentication and security systems,HAS_TOPIC
+paper:https://openalex.org/W4365794366,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4365794366,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4365794366,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3080392625,topic:face recognition and perception,HAS_TOPIC
+paper:https://openalex.org/W3080392625,topic:face recognition and analysis,HAS_TOPIC
+paper:https://openalex.org/W3080392625,topic:evolutionary psychology and human behavior,HAS_TOPIC
+paper:https://openalex.org/W3080392625,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W3080392625,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4250861340,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4250861340,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W4250861340,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W4250861340,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4250861340,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4390898477,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4390898477,topic:innovative human-technology interaction,HAS_TOPIC
+paper:https://openalex.org/W4390898477,topic:usability and user interface design,HAS_TOPIC
+paper:https://openalex.org/W4390898477,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4390898477,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7117972094,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7117972094,topic:recommender systems and techniques,HAS_TOPIC
+paper:https://openalex.org/W7117972094,topic:innovative human-technology interaction,HAS_TOPIC
+paper:https://openalex.org/W7117972094,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7117972094,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2130479518,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W2130479518,topic:patient safety and medication errors,HAS_TOPIC
+paper:https://openalex.org/W2130479518,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W2130479518,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W2130479518,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2586707012,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W2586707012,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W2586707012,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W2586707012,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2586707012,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7236229344,topic:legal processes and jurisprudence,HAS_TOPIC
+paper:https://openalex.org/W7236229344,topic:sex work and related issues,HAS_TOPIC
+paper:https://openalex.org/W7236229344,topic:jury decision making processes,HAS_TOPIC
+paper:https://openalex.org/W7236229344,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7236229344,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7252881246,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W7252881246,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W7252881246,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7252881246,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7252881246,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4411401011,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4411401011,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W4411401011,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W4411401011,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4411401011,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7162608827,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7162608827,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W7162608827,topic:psychology of social influence,HAS_TOPIC
+paper:https://openalex.org/W7162608827,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7162608827,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7112284678,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7112284678,topic:neural and behavioral psychology studies,HAS_TOPIC
+paper:https://openalex.org/W7112284678,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W7112284678,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7112284678,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7158702881,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W7158702881,topic:experimental behavioral economics studies,HAS_TOPIC
+paper:https://openalex.org/W7158702881,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W7158702881,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7158702881,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4407808874,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4407808874,topic:risk management in financial firms,HAS_TOPIC
+paper:https://openalex.org/W4407808874,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W4407808874,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4407808874,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7196923081,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7196923081,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W7196923081,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7196923081,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7196923081,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4381734201,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4381734201,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W4381734201,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W4381734201,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4381734201,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2589957855,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W2589957855,topic:risk and safety analysis,HAS_TOPIC
+paper:https://openalex.org/W2589957855,topic:occupational health and safety research,HAS_TOPIC
+paper:https://openalex.org/W2589957855,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2589957855,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4376137593,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4376137593,topic:quantum mechanics and applications,HAS_TOPIC
+paper:https://openalex.org/W4376137593,topic:experimental behavioral economics studies,HAS_TOPIC
+paper:https://openalex.org/W4376137593,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4376137593,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4234559250,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W4234559250,topic:cognitive science and education research,HAS_TOPIC
+paper:https://openalex.org/W4234559250,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W4234559250,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4234559250,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3109610443,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W3109610443,topic:communication and covid-19 impact,HAS_TOPIC
+paper:https://openalex.org/W3109610443,topic:risk perception and management,HAS_TOPIC
+paper:https://openalex.org/W3109610443,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3109610443,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3049014693,topic:decision-making and behavioral economics,HAS_TOPIC
+paper:https://openalex.org/W3049014693,topic:clinical reasoning and diagnostic skills,HAS_TOPIC
+paper:https://openalex.org/W3049014693,"topic:leadership, behavior, and decision-making studies",HAS_TOPIC
+paper:https://openalex.org/W3049014693,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3049014693,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7225754942,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W7225754942,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W7225754942,"topic:neuroscience, education and cognitive function",HAS_TOPIC
+paper:https://openalex.org/W7225754942,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W7225754942,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1966216407,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W1966216407,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W1966216407,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W1966216407,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1966216407,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2516568576,topic:linguistics and language studies,HAS_TOPIC
+paper:https://openalex.org/W2516568576,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2516568576,topic:historical linguistics and language studies,HAS_TOPIC
+paper:https://openalex.org/W2516568576,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W2516568576,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2617374652,"topic:language, metaphor, and cognition",HAS_TOPIC
+paper:https://openalex.org/W2617374652,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W2617374652,topic:linguistics and terminology studies,HAS_TOPIC
+paper:https://openalex.org/W2617374652,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2617374652,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2772653412,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W2772653412,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2772653412,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W2772653412,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2772653412,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2141392581,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W2141392581,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2141392581,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W2141392581,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2141392581,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W95746480,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W95746480,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W95746480,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W95746480,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W95746480,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4407272690,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4407272690,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W4407272690,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4407272690,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4407272690,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1597333134,topic:language and cultural evolution,HAS_TOPIC
+paper:https://openalex.org/W1597333134,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W1597333134,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W1597333134,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W1597333134,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2132135688,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W2132135688,topic:multilingual education and policy,HAS_TOPIC
+paper:https://openalex.org/W2132135688,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2132135688,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2132135688,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3134327381,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W3134327381,topic:linguistics and language studies,HAS_TOPIC
+paper:https://openalex.org/W3134327381,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W3134327381,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W3134327381,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W653912306,topic:language and cultural evolution,HAS_TOPIC
+paper:https://openalex.org/W653912306,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W653912306,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W653912306,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W653912306,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2914753947,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W2914753947,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W2914753947,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W2914753947,field:neuroscience,BELONGS_TO_FIELD
+paper:https://openalex.org/W2914753947,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2791957275,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W2791957275,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2791957275,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W2791957275,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W2791957275,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4411238553,topic:educational games and gamification,HAS_TOPIC
+paper:https://openalex.org/W4411238553,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W4411238553,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W4411238553,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4411238553,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4407609594,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4407609594,topic:digital humanities and scholarship,HAS_TOPIC
+paper:https://openalex.org/W4407609594,topic:computational and text analysis methods,HAS_TOPIC
+paper:https://openalex.org/W4407609594,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4407609594,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2022767269,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W2022767269,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W2022767269,topic:reading and literacy development,HAS_TOPIC
+paper:https://openalex.org/W2022767269,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2022767269,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7252982655,topic:linguistics and language studies,HAS_TOPIC
+paper:https://openalex.org/W7252982655,topic:linguistic research and analysis,HAS_TOPIC
+paper:https://openalex.org/W7252982655,topic:language and culture,HAS_TOPIC
+paper:https://openalex.org/W7252982655,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W7252982655,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1512054282,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W1512054282,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W1512054282,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W1512054282,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W1512054282,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1984586950,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W1984586950,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W1984586950,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W1984586950,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W1984586950,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2111064506,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W2111064506,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W2111064506,topic:neurobiology of language and bilingualism,HAS_TOPIC
+paper:https://openalex.org/W2111064506,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W2111064506,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4225557941,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4225557941,topic:translation studies and practices,HAS_TOPIC
+paper:https://openalex.org/W4225557941,topic:digital humanities and scholarship,HAS_TOPIC
+paper:https://openalex.org/W4225557941,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4225557941,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W192890577,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W192890577,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W192890577,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W192890577,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W192890577,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1540596022,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W1540596022,topic:child and animal learning development,HAS_TOPIC
+paper:https://openalex.org/W1540596022,"topic:categorization, perception, and language",HAS_TOPIC
+paper:https://openalex.org/W1540596022,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W1540596022,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2611937086,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W2611937086,topic:sentiment analysis and opinion mining,HAS_TOPIC
+paper:https://openalex.org/W2611937086,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W2611937086,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2611937086,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7154084497,topic:second language acquisition and learning,HAS_TOPIC
+paper:https://openalex.org/W7154084497,topic:linguistics and language analysis,HAS_TOPIC
+paper:https://openalex.org/W7154084497,topic:discourse analysis in language studies,HAS_TOPIC
+paper:https://openalex.org/W7154084497,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W7154084497,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2122035802,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W2122035802,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W2122035802,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W2122035802,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W2122035802,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4300988206,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4300988206,topic:language development and disorders,HAS_TOPIC
+paper:https://openalex.org/W4300988206,"topic:syntax, semantics, linguistic variation",HAS_TOPIC
+paper:https://openalex.org/W4300988206,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4300988206,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7213489620,topic:efl/esl teaching and learning,HAS_TOPIC
+paper:https://openalex.org/W7213489620,topic:linguistics and language analysis,HAS_TOPIC
+paper:https://openalex.org/W7213489620,topic:multilingual education and policy,HAS_TOPIC
+paper:https://openalex.org/W7213489620,field:arts and humanities,BELONGS_TO_FIELD
+paper:https://openalex.org/W7213489620,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2299884306,topic:natural language processing techniques,HAS_TOPIC
+paper:https://openalex.org/W2299884306,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W2299884306,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W2299884306,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2299884306,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2132244529,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2132244529,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2132244529,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2132244529,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2132244529,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3141134014,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3141134014,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3141134014,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3141134014,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3141134014,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3033675596,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3033675596,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3033675596,topic:hospitality and tourism education,HAS_TOPIC
+paper:https://openalex.org/W3033675596,"field:business, management and accounting",BELONGS_TO_FIELD
+paper:https://openalex.org/W3033675596,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7203792421,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W7203792421,topic:augmented reality applications,HAS_TOPIC
+paper:https://openalex.org/W7203792421,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W7203792421,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W7203792421,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3156635368,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3156635368,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W3156635368,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3156635368,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3156635368,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2743723307,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2743723307,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2743723307,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W2743723307,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2743723307,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2972429262,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2972429262,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2972429262,topic:teleoperation and haptic systems,HAS_TOPIC
+paper:https://openalex.org/W2972429262,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2972429262,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1984152835,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W1984152835,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W1984152835,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W1984152835,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W1984152835,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2135907989,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2135907989,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2135907989,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2135907989,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2135907989,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4404853721,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W4404853721,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4404853721,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W4404853721,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4404853721,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3009894005,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3009894005,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3009894005,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3009894005,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3009894005,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3105921989,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3105921989,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3105921989,topic:access control and trust,HAS_TOPIC
+paper:https://openalex.org/W3105921989,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3105921989,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3165413239,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3165413239,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3165413239,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W3165413239,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3165413239,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2470650155,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2470650155,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2470650155,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2470650155,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2470650155,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2767238955,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W2767238955,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2767238955,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2767238955,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W2767238955,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1990739475,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W1990739475,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W1990739475,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W1990739475,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W1990739475,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3158476941,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3158476941,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3158476941,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3158476941,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3158476941,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2794893729,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2794893729,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2794893729,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2794893729,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2794893729,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2969622979,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2969622979,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2969622979,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W2969622979,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2969622979,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4205928276,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W4205928276,topic:innovative human-technology interaction,HAS_TOPIC
+paper:https://openalex.org/W4205928276,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W4205928276,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4205928276,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3110798165,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3110798165,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W3110798165,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3110798165,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3110798165,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4231554124,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W4231554124,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W4231554124,topic:literary and philosophical studies,HAS_TOPIC
+paper:https://openalex.org/W4231554124,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4231554124,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2766435501,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2766435501,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2766435501,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2766435501,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2766435501,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2017742123,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2017742123,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2017742123,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2017742123,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2017742123,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4253015732,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W4253015732,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4253015732,topic:robot manipulation and learning,HAS_TOPIC
+paper:https://openalex.org/W4253015732,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4253015732,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3094411021,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W3094411021,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W3094411021,topic:child and animal learning development,HAS_TOPIC
+paper:https://openalex.org/W3094411021,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W3094411021,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2332486810,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2332486810,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W2332486810,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2332486810,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2332486810,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4416915684,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W4416915684,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W4416915684,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W4416915684,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W4416915684,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2907406960,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2907406960,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2907406960,topic:ai in service interactions,HAS_TOPIC
+paper:https://openalex.org/W2907406960,field:psychology,BELONGS_TO_FIELD
+paper:https://openalex.org/W2907406960,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2290280890,topic:human-automation interaction and safety,HAS_TOPIC
+paper:https://openalex.org/W2290280890,topic:social robot interaction and hri,HAS_TOPIC
+paper:https://openalex.org/W2290280890,topic:teleoperation and haptic systems,HAS_TOPIC
+paper:https://openalex.org/W2290280890,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2290280890,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2619383789,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W2619383789,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W2619383789,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W2619383789,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2619383789,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4402536012,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4402536012,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4402536012,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4402536012,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4402536012,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4308885870,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4308885870,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4308885870,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4308885870,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4308885870,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4394606408,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4394606408,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W4394606408,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W4394606408,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4394606408,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4287887501,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4287887501,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W4287887501,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W4287887501,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4287887501,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2899246880,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W2899246880,topic:medical coding and health information,HAS_TOPIC
+paper:https://openalex.org/W2899246880,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W2899246880,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2899246880,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4406416278,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4406416278,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4406416278,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4406416278,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4406416278,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4323519812,topic:ecg monitoring and analysis,HAS_TOPIC
+paper:https://openalex.org/W4323519812,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4323519812,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4323519812,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4323519812,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2896766043,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W2896766043,topic:emotion and mood recognition,HAS_TOPIC
+paper:https://openalex.org/W2896766043,topic:speech and audio processing,HAS_TOPIC
+paper:https://openalex.org/W2896766043,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2896766043,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3199271201,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W3199271201,topic:sentiment analysis and opinion mining,HAS_TOPIC
+paper:https://openalex.org/W3199271201,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W3199271201,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3199271201,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4391591086,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4391591086,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4391591086,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4391591086,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4391591086,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3186330662,topic:financial distress and bankruptcy prediction,HAS_TOPIC
+paper:https://openalex.org/W3186330662,topic:credit risk and financial regulations,HAS_TOPIC
+paper:https://openalex.org/W3186330662,topic:stock market forecasting methods,HAS_TOPIC
+paper:https://openalex.org/W3186330662,"field:business, management and accounting",BELONGS_TO_FIELD
+paper:https://openalex.org/W3186330662,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3105826485,topic:tropical and extratropical cyclones research,HAS_TOPIC
+paper:https://openalex.org/W3105826485,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W3105826485,topic:oceanographic and atmospheric processes,HAS_TOPIC
+paper:https://openalex.org/W3105826485,field:earth and planetary sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3105826485,domain:physical sciences,BELONGS_TO_DOMAIN
+field:earth and planetary sciences,domain:physical sciences,PART_OF
+paper:https://openalex.org/W4380551887,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4380551887,topic:sentiment analysis and opinion mining,HAS_TOPIC
+paper:https://openalex.org/W4380551887,topic:hate speech and cyberbullying detection,HAS_TOPIC
+paper:https://openalex.org/W4380551887,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4380551887,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4403490486,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4403490486,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W4403490486,topic:speech and dialogue systems,HAS_TOPIC
+paper:https://openalex.org/W4403490486,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4403490486,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2742097923,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W2742097923,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W2742097923,topic:speech and audio processing,HAS_TOPIC
+paper:https://openalex.org/W2742097923,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2742097923,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4401795618,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4401795618,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4401795618,topic:acute ischemic stroke management,HAS_TOPIC
+paper:https://openalex.org/W4401795618,field:health professions,BELONGS_TO_FIELD
+paper:https://openalex.org/W4401795618,domain:health sciences,BELONGS_TO_DOMAIN
+field:health professions,domain:health sciences,PART_OF
+paper:https://openalex.org/W4395037541,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4395037541,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4395037541,topic:radiomics and machine learning in medical imaging,HAS_TOPIC
+paper:https://openalex.org/W4395037541,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4395037541,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4361009208,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4361009208,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4361009208,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W4361009208,field:health professions,BELONGS_TO_FIELD
+paper:https://openalex.org/W4361009208,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3121968285,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W3121968285,topic:advanced image and video retrieval techniques,HAS_TOPIC
+paper:https://openalex.org/W3121968285,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W3121968285,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3121968285,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4387446650,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4387446650,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W4387446650,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W4387446650,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4387446650,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405003254,topic:ai in cancer detection,HAS_TOPIC
+paper:https://openalex.org/W4405003254,topic:radiomics and machine learning in medical imaging,HAS_TOPIC
+paper:https://openalex.org/W4405003254,topic:digital radiography and breast imaging,HAS_TOPIC
+paper:https://openalex.org/W4405003254,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405003254,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3207941483,topic:ethics and social impacts of ai,HAS_TOPIC
+paper:https://openalex.org/W3207941483,topic:ai and hr technologies,HAS_TOPIC
+paper:https://openalex.org/W3207941483,"topic:names, identity, and discrimination research",HAS_TOPIC
+paper:https://openalex.org/W3207941483,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3207941483,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4389483765,topic:emotion and mood recognition,HAS_TOPIC
+paper:https://openalex.org/W4389483765,topic:mental health via writing,HAS_TOPIC
+paper:https://openalex.org/W4389483765,topic:artificial intelligence in healthcare,HAS_TOPIC
+paper:https://openalex.org/W4389483765,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4389483765,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7104840017,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W7104840017,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7104840017,topic:stochastic gradient optimization techniques,HAS_TOPIC
+paper:https://openalex.org/W7104840017,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7104840017,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7117159343,topic:smart cities and technologies,HAS_TOPIC
+paper:https://openalex.org/W7117159343,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W7117159343,topic:context-aware activity recognition systems,HAS_TOPIC
+paper:https://openalex.org/W7117159343,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7117159343,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4319777762,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4319777762,topic:multisensory perception and integration,HAS_TOPIC
+paper:https://openalex.org/W4319777762,topic:advanced image fusion techniques,HAS_TOPIC
+paper:https://openalex.org/W4319777762,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4319777762,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4318718898,topic:flood risk assessment and management,HAS_TOPIC
+paper:https://openalex.org/W4318718898,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W4318718898,topic:energy and environmental systems,HAS_TOPIC
+paper:https://openalex.org/W4318718898,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4318718898,domain:physical sciences,BELONGS_TO_DOMAIN
+field:environmental science,domain:physical sciences,PART_OF
+paper:https://openalex.org/W4411446583,topic:housing market and economics,HAS_TOPIC
+paper:https://openalex.org/W4411446583,topic:urban planning and valuation,HAS_TOPIC
+paper:https://openalex.org/W4411446583,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4411446583,"field:economics, econometrics and finance",BELONGS_TO_FIELD
+paper:https://openalex.org/W4411446583,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7143512276,topic:machine learning in healthcare,HAS_TOPIC
+paper:https://openalex.org/W7143512276,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W7143512276,topic:artificial intelligence in healthcare and education,HAS_TOPIC
+paper:https://openalex.org/W7143512276,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7143512276,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7239587030,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7239587030,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W7239587030,topic:scientific computing and data management,HAS_TOPIC
+paper:https://openalex.org/W7239587030,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7239587030,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405812714,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4405812714,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W4405812714,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4405812714,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405812714,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3044799436,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3044799436,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W3044799436,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W3044799436,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W3044799436,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4401722919,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4401722919,topic:complex network analysis techniques,HAS_TOPIC
+paper:https://openalex.org/W4401722919,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4401722919,field:materials science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4401722919,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4416960681,topic:data visualization and analytics,HAS_TOPIC
+paper:https://openalex.org/W4416960681,topic:scientific computing and data management,HAS_TOPIC
+paper:https://openalex.org/W4416960681,topic:recommender systems and techniques,HAS_TOPIC
+paper:https://openalex.org/W4416960681,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4416960681,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3212232262,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3212232262,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3212232262,topic:genomics and rare diseases,HAS_TOPIC
+paper:https://openalex.org/W3212232262,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W3212232262,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405613039,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W4405613039,topic:computational drug discovery methods,HAS_TOPIC
+paper:https://openalex.org/W4405613039,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4405613039,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405613039,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7212418808,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7212418808,topic:research data management practices,HAS_TOPIC
+paper:https://openalex.org/W7212418808,topic:library science and information systems,HAS_TOPIC
+paper:https://openalex.org/W7212418808,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7212418808,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4413799855,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W4413799855,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4413799855,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4413799855,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4413799855,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399356469,topic:scientometrics and bibliometrics research,HAS_TOPIC
+paper:https://openalex.org/W4399356469,"topic:astronomical observation, astrometry and optical position sensing",HAS_TOPIC
+paper:https://openalex.org/W4399356469,topic:interdisciplinary research and collaboration,HAS_TOPIC
+paper:https://openalex.org/W4399356469,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399356469,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7239663859,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7239663859,topic:recommender systems and techniques,HAS_TOPIC
+paper:https://openalex.org/W7239663859,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W7239663859,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7239663859,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7236959999,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7236959999,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7236959999,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W7236959999,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7236959999,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3119851027,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3119851027,topic:scientometrics and bibliometrics research,HAS_TOPIC
+paper:https://openalex.org/W3119851027,topic:academic publishing and open access,HAS_TOPIC
+paper:https://openalex.org/W3119851027,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W3119851027,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4412756801,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4412756801,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4412756801,topic:advanced text analysis techniques,HAS_TOPIC
+paper:https://openalex.org/W4412756801,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4412756801,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7226885706,topic:scientific computing and data management,HAS_TOPIC
+paper:https://openalex.org/W7226885706,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W7226885706,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W7226885706,field:decision sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7226885706,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7207636859,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W7207636859,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W7207636859,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7207636859,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7207636859,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2583718094,topic:distributed and parallel computing systems,HAS_TOPIC
+paper:https://openalex.org/W2583718094,topic:scientific computing and data management,HAS_TOPIC
+paper:https://openalex.org/W2583718094,topic:graph theory and algorithms,HAS_TOPIC
+paper:https://openalex.org/W2583718094,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2583718094,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7208760306,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7208760306,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W7208760306,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7208760306,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7208760306,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414857764,topic:academic writing and publishing,HAS_TOPIC
+paper:https://openalex.org/W4414857764,topic:scientometrics and bibliometrics research,HAS_TOPIC
+paper:https://openalex.org/W4414857764,topic:library services and librarianship,HAS_TOPIC
+paper:https://openalex.org/W4414857764,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414857764,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7133723396,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W7133723396,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7133723396,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W7133723396,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7133723396,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405599065,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4405599065,topic:multi-agent systems and negotiation,HAS_TOPIC
+paper:https://openalex.org/W4405599065,topic:diverse interdisciplinary research innovations,HAS_TOPIC
+paper:https://openalex.org/W4405599065,field:materials science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405599065,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7205588234,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7205588234,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7205588234,topic:bioinformatics and genomic networks,HAS_TOPIC
+paper:https://openalex.org/W7205588234,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7205588234,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4411149009,topic:topic modeling,HAS_TOPIC
+paper:https://openalex.org/W4411149009,topic:multimodal machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4411149009,"topic:logic, reasoning, and knowledge",HAS_TOPIC
+paper:https://openalex.org/W4411149009,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4411149009,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4398762215,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4398762215,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4398762215,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W4398762215,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W4398762215,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4392539611,topic:scientometrics and bibliometrics research,HAS_TOPIC
+paper:https://openalex.org/W4392539611,topic:data visualization and analytics,HAS_TOPIC
+paper:https://openalex.org/W4392539611,topic:complex network analysis techniques,HAS_TOPIC
+paper:https://openalex.org/W4392539611,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4392539611,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3010336026,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3010336026,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W3010336026,topic:graph theory and algorithms,HAS_TOPIC
+paper:https://openalex.org/W3010336026,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3010336026,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4293262027,topic:scientometrics and bibliometrics research,HAS_TOPIC
+paper:https://openalex.org/W4293262027,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4293262027,topic:library science and information systems,HAS_TOPIC
+paper:https://openalex.org/W4293262027,field:social sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4293262027,domain:social sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4391897357,topic:machine learning in materials science,HAS_TOPIC
+paper:https://openalex.org/W4391897357,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W4391897357,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W4391897357,field:materials science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4391897357,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7128473602,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7128473602,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W7128473602,topic:bioinformatics and genomic networks,HAS_TOPIC
+paper:https://openalex.org/W7128473602,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W7128473602,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3092040302,topic:advanced graph neural networks,HAS_TOPIC
+paper:https://openalex.org/W3092040302,topic:biomedical text mining and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3092040302,topic:semantic web and ontologies,HAS_TOPIC
+paper:https://openalex.org/W3092040302,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3092040302,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7220270161,topic:teaching and learning programming,HAS_TOPIC
+paper:https://openalex.org/W7220270161,topic:educational robotics and engineering,HAS_TOPIC
+paper:https://openalex.org/W7220270161,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7220270161,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7220270161,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399426902,topic:iot and edge/fog computing,HAS_TOPIC
+paper:https://openalex.org/W4399426902,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4399426902,topic:internet of things and ai,HAS_TOPIC
+paper:https://openalex.org/W4399426902,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399426902,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4417052404,topic:advanced image processing techniques,HAS_TOPIC
+paper:https://openalex.org/W4417052404,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4417052404,topic:image and signal denoising methods,HAS_TOPIC
+paper:https://openalex.org/W4417052404,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4417052404,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4408048390,topic:antenna design and optimization,HAS_TOPIC
+paper:https://openalex.org/W4408048390,topic:antenna design and analysis,HAS_TOPIC
+paper:https://openalex.org/W4408048390,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4408048390,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W4408048390,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7172314818,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7172314818,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W7172314818,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W7172314818,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7172314818,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4416922803,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4416922803,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W4416922803,topic:vehicle routing optimization methods,HAS_TOPIC
+paper:https://openalex.org/W4416922803,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4416922803,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4367625632,topic:indoor and outdoor localization technologies,HAS_TOPIC
+paper:https://openalex.org/W4367625632,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4367625632,topic:direction-of-arrival estimation techniques,HAS_TOPIC
+paper:https://openalex.org/W4367625632,field:engineering,BELONGS_TO_FIELD
+paper:https://openalex.org/W4367625632,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7123366071,topic:iot and edge/fog computing,HAS_TOPIC
+paper:https://openalex.org/W7123366071,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7123366071,topic:energy efficiency in computing,HAS_TOPIC
+paper:https://openalex.org/W7123366071,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7123366071,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7127136564,topic:energy efficient wireless sensor networks,HAS_TOPIC
+paper:https://openalex.org/W7127136564,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7127136564,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W7127136564,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7127136564,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2500651746,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2500651746,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W2500651746,topic:distributed control multi-agent systems,HAS_TOPIC
+paper:https://openalex.org/W2500651746,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2500651746,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4408055758,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4408055758,topic:video surveillance and tracking methods,HAS_TOPIC
+paper:https://openalex.org/W4408055758,topic:distributed control multi-agent systems,HAS_TOPIC
+paper:https://openalex.org/W4408055758,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4408055758,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1849730171,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W1849730171,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W1849730171,topic:antenna design and optimization,HAS_TOPIC
+paper:https://openalex.org/W1849730171,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1849730171,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7125811977,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7125811977,topic:aerospace and aviation technology,HAS_TOPIC
+paper:https://openalex.org/W7125811977,topic:aerospace engineering and applications,HAS_TOPIC
+paper:https://openalex.org/W7125811977,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7125811977,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7225748222,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W7225748222,topic:software-defined networks and 5g,HAS_TOPIC
+paper:https://openalex.org/W7225748222,topic:reinforcement learning in robotics,HAS_TOPIC
+paper:https://openalex.org/W7225748222,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7225748222,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4401841172,topic:teaching and learning programming,HAS_TOPIC
+paper:https://openalex.org/W4401841172,topic:educational robotics and engineering,HAS_TOPIC
+paper:https://openalex.org/W4401841172,topic:artificial intelligence in education,HAS_TOPIC
+paper:https://openalex.org/W4401841172,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4401841172,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7155173135,topic:ai in cancer detection,HAS_TOPIC
+paper:https://openalex.org/W7155173135,topic:digital imaging for blood diseases,HAS_TOPIC
+paper:https://openalex.org/W7155173135,topic:radiomics and machine learning in medical imaging,HAS_TOPIC
+paper:https://openalex.org/W7155173135,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7155173135,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4315490117,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4315490117,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W4315490117,topic:distributed control multi-agent systems,HAS_TOPIC
+paper:https://openalex.org/W4315490117,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4315490117,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3194627252,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W3194627252,topic:simulation techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W3194627252,topic:advanced multi-objective optimization algorithms,HAS_TOPIC
+paper:https://openalex.org/W3194627252,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3194627252,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2110345519,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2110345519,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W2110345519,topic:software-defined networks and 5g,HAS_TOPIC
+paper:https://openalex.org/W2110345519,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2110345519,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4411025551,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4411025551,topic:antenna design and optimization,HAS_TOPIC
+paper:https://openalex.org/W4411025551,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W4411025551,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4411025551,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399431408,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4399431408,topic:advanced software engineering methodologies,HAS_TOPIC
+paper:https://openalex.org/W4399431408,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W4399431408,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399431408,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2765311105,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2765311105,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W2765311105,topic:antenna design and optimization,HAS_TOPIC
+paper:https://openalex.org/W2765311105,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2765311105,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W1988225442,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W1988225442,topic:optimal power flow distribution,HAS_TOPIC
+paper:https://openalex.org/W1988225442,topic:electric power system optimization,HAS_TOPIC
+paper:https://openalex.org/W1988225442,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W1988225442,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2907072946,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2907072946,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W2907072946,topic:antenna design and optimization,HAS_TOPIC
+paper:https://openalex.org/W2907072946,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2907072946,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2482488970,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2482488970,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W2482488970,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W2482488970,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2482488970,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2757821154,topic:cognitive radio networks and spectrum sensing,HAS_TOPIC
+paper:https://openalex.org/W2757821154,"topic:ipv6, mobility, handover, networks, security",HAS_TOPIC
+paper:https://openalex.org/W2757821154,topic:wireless communication networks research,HAS_TOPIC
+paper:https://openalex.org/W2757821154,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2757821154,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4229607224,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4229607224,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W4229607224,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W4229607224,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4229607224,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2526703161,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W2526703161,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W2526703161,topic:distributed control multi-agent systems,HAS_TOPIC
+paper:https://openalex.org/W2526703161,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2526703161,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4387606745,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W4387606745,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W4387606745,topic:modular robots and swarm intelligence,HAS_TOPIC
+paper:https://openalex.org/W4387606745,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4387606745,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3027498476,topic:metaheuristic optimization algorithms research,HAS_TOPIC
+paper:https://openalex.org/W3027498476,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W3027498476,topic:advanced multi-objective optimization algorithms,HAS_TOPIC
+paper:https://openalex.org/W3027498476,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3027498476,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4413953772,topic:data mining and machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4413953772,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W4413953772,topic:stock market forecasting methods,HAS_TOPIC
+paper:https://openalex.org/W4413953772,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4413953772,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414550887,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W4414550887,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W4414550887,topic:stock market forecasting methods,HAS_TOPIC
+paper:https://openalex.org/W4414550887,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414550887,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7104672216,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7104672216,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W7104672216,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7104672216,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7104672216,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4416231507,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W4416231507,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W4416231507,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W4416231507,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4416231507,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4206973253,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W4206973253,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W4206973253,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4206973253,field:earth and planetary sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4206973253,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4402469026,topic:explainable artificial intelligence (xai),HAS_TOPIC
+paper:https://openalex.org/W4402469026,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W4402469026,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W4402469026,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4402469026,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7250265697,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7250265697,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W7250265697,topic:neural networks and applications,HAS_TOPIC
+paper:https://openalex.org/W7250265697,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7250265697,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3120155159,topic:malaria research and control,HAS_TOPIC
+paper:https://openalex.org/W3120155159,topic:climate change and health impacts,HAS_TOPIC
+paper:https://openalex.org/W3120155159,topic:mosquito-borne diseases and control,HAS_TOPIC
+paper:https://openalex.org/W3120155159,field:medicine,BELONGS_TO_FIELD
+paper:https://openalex.org/W3120155159,domain:health sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7163735496,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7163735496,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W7163735496,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7163735496,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7163735496,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3087070249,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W3087070249,topic:rice cultivation and yield improvement,HAS_TOPIC
+paper:https://openalex.org/W3087070249,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W3087070249,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W3087070249,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3173345453,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W3173345453,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W3173345453,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W3173345453,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W3173345453,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4410377434,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W4410377434,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W4410377434,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4410377434,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4410377434,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2801390916,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W2801390916,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W2801390916,topic:climate change and geoengineering,HAS_TOPIC
+paper:https://openalex.org/W2801390916,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2801390916,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4313641523,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W4313641523,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W4313641523,topic:remote sensing in agriculture,HAS_TOPIC
+paper:https://openalex.org/W4313641523,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W4313641523,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2261059026,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W2261059026,topic:neural networks and applications,HAS_TOPIC
+paper:https://openalex.org/W2261059026,topic:ecosystem dynamics and resilience,HAS_TOPIC
+paper:https://openalex.org/W2261059026,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W2261059026,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4407592190,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W4407592190,topic:data mining and machine learning applications,HAS_TOPIC
+paper:https://openalex.org/W4407592190,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W4407592190,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4407592190,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7133232212,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7133232212,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7133232212,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7133232212,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7133232212,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W2891765392,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W2891765392,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W2891765392,topic:remote sensing in agriculture,HAS_TOPIC
+paper:https://openalex.org/W2891765392,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W2891765392,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7134039299,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7134039299,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7134039299,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7134039299,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7134039299,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W3159574193,topic:solar radiation and photovoltaics,HAS_TOPIC
+paper:https://openalex.org/W3159574193,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W3159574193,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W3159574193,field:energy,BELONGS_TO_FIELD
+paper:https://openalex.org/W3159574193,domain:physical sciences,BELONGS_TO_DOMAIN
+field:energy,domain:physical sciences,PART_OF
+paper:https://openalex.org/W7238750781,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7238750781,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W7238750781,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7238750781,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7238750781,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7163870940,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7163870940,topic:stock market forecasting methods,HAS_TOPIC
+paper:https://openalex.org/W7163870940,topic:meteorological phenomena and simulations,HAS_TOPIC
+paper:https://openalex.org/W7163870940,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7163870940,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7138023795,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7138023795,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W7138023795,topic:urban heat island mitigation,HAS_TOPIC
+paper:https://openalex.org/W7138023795,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7138023795,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4392909547,topic:remote sensing in agriculture,HAS_TOPIC
+paper:https://openalex.org/W4392909547,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W4392909547,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W4392909547,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4392909547,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7135243516,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7135243516,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7135243516,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W7135243516,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7135243516,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7130843029,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7130843029,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7130843029,topic:smart agriculture and ai,HAS_TOPIC
+paper:https://openalex.org/W7130843029,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7130843029,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7155215563,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7155215563,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W7155215563,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7155215563,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7155215563,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7167929678,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7167929678,topic:hydrological forecasting using ai,HAS_TOPIC
+paper:https://openalex.org/W7167929678,topic:stock market forecasting methods,HAS_TOPIC
+paper:https://openalex.org/W7167929678,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7167929678,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4409796051,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W4409796051,topic:artificial intelligence applications,HAS_TOPIC
+paper:https://openalex.org/W4409796051,topic:climate change and sustainable development,HAS_TOPIC
+paper:https://openalex.org/W4409796051,field:environmental science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4409796051,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7136136261,topic:climate change impacts on agriculture,HAS_TOPIC
+paper:https://openalex.org/W7136136261,topic:climate variability and models,HAS_TOPIC
+paper:https://openalex.org/W7136136261,topic:climate change and environmental impact,HAS_TOPIC
+paper:https://openalex.org/W7136136261,field:agricultural and biological sciences,BELONGS_TO_FIELD
+paper:https://openalex.org/W7136136261,domain:life sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405948500,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4405948500,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W4405948500,topic:smart grid security and resilience,HAS_TOPIC
+paper:https://openalex.org/W4405948500,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405948500,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399683780,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4399683780,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4399683780,topic:spam and phishing detection,HAS_TOPIC
+paper:https://openalex.org/W4399683780,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399683780,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7131099147,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7131099147,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W7131099147,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W7131099147,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7131099147,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7130623551,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W7130623551,topic:imbalanced data classification techniques,HAS_TOPIC
+paper:https://openalex.org/W7130623551,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7130623551,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7130623551,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4409060441,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4409060441,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W4409060441,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W4409060441,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4409060441,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7117974734,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7117974734,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7117974734,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W7117974734,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7117974734,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7117999879,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7117999879,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W7117999879,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W7117999879,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7117999879,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4412346688,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4412346688,topic:internet of things and ai,HAS_TOPIC
+paper:https://openalex.org/W4412346688,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W4412346688,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4412346688,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7250719895,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7250719895,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W7250719895,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W7250719895,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7250719895,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7118020955,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7118020955,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W7118020955,topic:artificial immune systems applications,HAS_TOPIC
+paper:https://openalex.org/W7118020955,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7118020955,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7216831801,topic:blockchain technology applications and security,HAS_TOPIC
+paper:https://openalex.org/W7216831801,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7216831801,topic:internet of things and ai,HAS_TOPIC
+paper:https://openalex.org/W7216831801,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7216831801,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4410312614,topic:cybersecurity and information systems,HAS_TOPIC
+paper:https://openalex.org/W4410312614,topic:satellite communication systems,HAS_TOPIC
+paper:https://openalex.org/W4410312614,topic:quantum information and cryptography,HAS_TOPIC
+paper:https://openalex.org/W4410312614,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4410312614,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7167683413,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7167683413,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7167683413,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W7167683413,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7167683413,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414712416,topic:imbalanced data classification techniques,HAS_TOPIC
+paper:https://openalex.org/W4414712416,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W4414712416,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4414712416,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414712416,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7163989238,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7163989238,topic:anomaly detection techniques and applications,HAS_TOPIC
+paper:https://openalex.org/W7163989238,topic:domain adaptation and few-shot learning,HAS_TOPIC
+paper:https://openalex.org/W7163989238,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7163989238,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7163924815,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7163924815,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7163924815,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W7163924815,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7163924815,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4378627652,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4378627652,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4378627652,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4378627652,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4378627652,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4391285289,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4391285289,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4391285289,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4391285289,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4391285289,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4405262022,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4405262022,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4405262022,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4405262022,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4405262022,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4399166936,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4399166936,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W4399166936,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4399166936,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4399166936,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4406949705,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4406949705,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4406949705,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W4406949705,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4406949705,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4403738032,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4403738032,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4403738032,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4403738032,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4403738032,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7219954209,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7219954209,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W7219954209,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7219954209,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7219954209,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7107968581,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7107968581,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W7107968581,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7107968581,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7107968581,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4313392481,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4313392481,topic:network packet processing and optimization,HAS_TOPIC
+paper:https://openalex.org/W4313392481,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4313392481,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4313392481,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7215943609,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7215943609,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W7215943609,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7215943609,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7215943609,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4413699481,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4413699481,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4413699481,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4413699481,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4413699481,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4410801167,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4410801167,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W4410801167,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4410801167,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4410801167,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W4414689864,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W4414689864,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W4414689864,topic:information and cyber security,HAS_TOPIC
+paper:https://openalex.org/W4414689864,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W4414689864,domain:physical sciences,BELONGS_TO_DOMAIN
+paper:https://openalex.org/W7249433673,topic:network security and intrusion detection,HAS_TOPIC
+paper:https://openalex.org/W7249433673,topic:adversarial robustness in machine learning,HAS_TOPIC
+paper:https://openalex.org/W7249433673,topic:advanced malware detection techniques,HAS_TOPIC
+paper:https://openalex.org/W7249433673,field:computer science,BELONGS_TO_FIELD
+paper:https://openalex.org/W7249433673,domain:physical sciences,BELONGS_TO_DOMAIN

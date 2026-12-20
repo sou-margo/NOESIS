@@ -1,0 +1,678 @@
+node_id,node_type,label,year,doi,publication_type
+paper:https://openalex.org/W7171241487,paper,"The Dynamic Clinical Explanatory Model A Conceptual Framework for Clinical Reasoning, Medical Decision-Making, and Artificial Intelligence",2026.0,https://doi.org/10.5281/zenodo.21562591,preprint
+topic:clinical reasoning and diagnostic skills,topic,Clinical Reasoning and Diagnostic Skills,,,
+topic:artificial intelligence in healthcare and education,topic,Artificial Intelligence in Healthcare and Education,,,
+"topic:medicine, history, and philosophy",topic,"Medicine, History, and Philosophy",,,
+field:medicine,field,Medicine,,,
+domain:health sciences,domain,Health Sciences,,,
+paper:https://openalex.org/W4411178516,paper,Artificial intelligence should genuinely support clinical reasoning and decision making to bridge the translational gap,2025.0,https://doi.org/10.1038/s41746-025-01725-9,review
+topic:artificial intelligence in healthcare,topic,Artificial Intelligence in Healthcare,,,
+paper:https://openalex.org/W7240665002,paper,Biomedical Decision Making: Reasoning and Decision Support with Artificial Intelligence,2015.0,,conference-abstract
+paper:https://openalex.org/W7242018971,paper,The Influence of Ethical Reasoning on Student's Decision Making in The Use of Artificial Intelligence,2026.0,https://doi.org/10.71094/josse.v2i2.540,article
+topic:artificial intelligence in education,topic,Artificial Intelligence in Education,,,
+topic:ethics and social impacts of ai,topic,Ethics and Social Impacts of AI,,,
+topic:academic integrity and plagiarism,topic,Academic integrity and plagiarism,,,
+field:social sciences,field,Social Sciences,,,
+domain:social sciences,domain,Social Sciences,,,
+paper:https://openalex.org/W4401664723,paper,The Impact of Artificial Intelligence-Assisted Learning on Nursing Students' Ethical Decision-making and Clinical Reasoning in Pediatric Care: A Quasi-Experimental Study,2024.0,https://doi.org/10.1097/cin.0000000000001177,article
+topic:health sciences research and education,topic,Health Sciences Research and Education,,,
+paper:https://openalex.org/W1519287329,paper,Application of artificial intelligence for clinical decision making and reasoning,2003.0,https://doi.org/10.1109/icsmc.1992.271647,conference-paper
+topic:rough sets and fuzzy logic,topic,Rough Sets and Fuzzy Logic,,,
+field:computer science,field,Computer Science,,,
+domain:physical sciences,domain,Physical Sciences,,,
+paper:https://openalex.org/W7203639216,paper,Artificial Intelligence and Islamic Legal Reasoning: Reconstructing Ethical Governance for Sharia Decision-Making Systems,2026.0,https://doi.org/10.67140/jhies.v2i2.18,article
+topic:artificial intelligence in law,topic,Artificial Intelligence in Law,,,
+topic:qur’anic interpretation studies,topic,Qur’anic Interpretation Studies,,,
+"topic:digitalization, law, and regulation",topic,"Digitalization, Law, and Regulation",,,
+paper:https://openalex.org/W7222209439,paper,"Clinical Reasoning, Pathophysiology, and Artificial Intelligence in Critical Care: A Conceptual Framework for Integrating Decision-Making",2026.0,https://doi.org/10.3390/jcm15207987,review
+topic:electronic health records systems,topic,Electronic Health Records Systems,,,
+paper:https://openalex.org/W7222789222,paper,"An Explainable Artificial Intelligence Framework for Computational Legal Reasoning, Social Decision-Making, and Humanities Research",2026.0,https://doi.org/10.1922/comdem.v3i4s.18748,article
+topic:explainable artificial intelligence (xai),topic,Explainable Artificial Intelligence (XAI),,,
+topic:legal language and interpretation,topic,Legal Language and Interpretation,,,
+paper:https://openalex.org/W7236507815,paper,"Clinical Reasoning and Medical Decision-Making: Science, Art, and Challenges in the Era of Artificial Intelligence.",2026.0,,article
+paper:https://openalex.org/W7204087926,paper,A Knowledge-Driven Emotion-Aware Reasoning Framework for Artificial Intelligence-Based Adaptive Decision-Making Systems,2026.0,https://doi.org/10.1109/iccsc71566.2026.11650253,conference-paper
+topic:emotion and mood recognition,topic,Emotion and Mood Recognition,,,
+topic:usability and user interface design,topic,Usability and User Interface Design,,,
+paper:https://openalex.org/W1988245217,paper,Artificial intelligence and human decision making,1997.0,https://doi.org/10.1016/s0377-2217(96)00378-5,article
+topic:ai-based problem solving and planning,topic,AI-based Problem Solving and Planning,,,
+topic:artificial intelligence applications,topic,Artificial Intelligence Applications,,,
+"topic:logic, reasoning, and knowledge",topic,"Logic, Reasoning, and Knowledge",,,
+paper:https://openalex.org/W7217235612,paper,NEURO-SYMBOLIC ARTIFICIAL INTELLIGENCE: INTEGRATING LOGICAL REASONING AND MACHINE LEARNING FOR ENHANCED DECISION-MAKING,2025.0,,article
+paper:https://openalex.org/W7122650314,paper,Neuro-Symbolic Artificial Intelligence in Software Systems: Integrating Neural Learning and Symbolic Reasoning for Explainable Decision-Making,2026.0,https://doi.org/10.20431/2349-0349.1401002,article
+topic:software engineering research,topic,Software Engineering Research,,,
+paper:https://openalex.org/W7144169729,paper,"AGENTIC AI AND THE FUTURE OF ARTIFICIAL GENERAL INTELLIGENCE: A STUDY ON HOW GOAL-ORIENTED AUTONOMOUS AGENTS CONTRIBUTE TO THE DEVELOPMENT OF MORE HUMAN-LIKE INTELLIGENCE, REASONING, AND DECISION-MAKING ABILITIES",2026.0,https://doi.org/10.29121/jissi.v2.i1.2026.44,article
+topic:cognitive architectures and artificial general intelligence,topic,Cognitive Architectures and Artificial General Intelligence,,,
+paper:https://openalex.org/W4416794155,paper,Integrating Ethical Frameworks for Artificial Intelligence Reasoning in Business Decision-Making: A Qualitative Review of Transparency and Accountability Practices,2025.0,https://doi.org/10.59324/ejmeb.2025.2(6).11,article
+topic:impact of ai and big data on business and society,topic,Impact of AI and Big Data on Business and Society,,,
+paper:https://openalex.org/W7170192387,paper,Preservice teachers’ prompting practices and decision-making: Exploring pathways from talking to reasoning with generative artificial intelligence,2026.0,https://doi.org/10.1080/15391523.2026.2704778,article
+topic:teacher education and leadership studies,topic,Teacher Education and Leadership Studies,,,
+paper:https://openalex.org/W2995887567,paper,Artificial Intelligence and Surgical Decision-making,2019.0,https://doi.org/10.1001/jamasurg.2019.4917,review
+topic:machine learning in healthcare,topic,Machine Learning in Healthcare,,,
+paper:https://openalex.org/W7167919601,paper,Artificial Intelligence and Multidisciplinary Oncology Decision-Making: A Systematic Review of LLM Concordance with MDT Recommendations and Implications for Clinical Reasoning Education,2026.0,https://doi.org/10.2147/amep.s621485,review
+paper:https://openalex.org/W7214549764,paper,"Generative Artificial Intelligence in Internal Medicine: Applications in Clinical Reasoning, Differential Diagnosis, and Clinical Decision-Making",2026.0,https://doi.org/10.64911/zy8pc019,article
+paper:https://openalex.org/W7154626894,paper,In Pursuit of an Expert Artificial Intelligence System: Reproducing Human Physicians Diagnostic Reasoning and Triage Decision Making,2024.0,https://doi.org/10.17303/jaist.2024.1.105,article
+paper:https://openalex.org/W7111451369,paper,"Modeling Large-Scale Warfighter Cognitive Reasoning and Decision Making Using Machine Learning (ML), Artificial Intelligence (AI), and Game Theory (GT)",2019.0,,article
+topic:military command and control and network-centric warfare,topic,Military Command and Control and Network-Centric Warfare,,,
+topic:artificial intelligence in games,topic,Artificial Intelligence in Games,,,
+field:engineering,field,Engineering,,,
+paper:https://openalex.org/W7216191685,paper,"Designing Hybrid Artificial Intelligence Systems: Integrating Symbolic Reasoning and Deep Learning for Real-Time, Context-Aware Decision Making in Complex Environments",2025.0,,article
+topic:autonomous vehicle technology and safety,topic,Autonomous Vehicle Technology and Safety,,,
+paper:https://openalex.org/W7235798969,paper,Artificial Intelligence in Arbitral Decision-making: When can an Award be Challenged because AI Materially Influenced the Tribunal's Reasoning? -Chinonso Ekuma,2026.0,https://doi.org/10.2139/ssrn.7693141,preprint
+topic:international arbitration and investment law,topic,International Arbitration and Investment Law,,,
+topic:dispute resolution and class actions,topic,Dispute Resolution and Class Actions,,,
+paper:https://openalex.org/W2122410182,paper,Artificial intelligence: a modern approach,1995.0,https://doi.org/10.5860/choice.33-1577,book-review
+paper:https://openalex.org/W7211937089,paper,"Effects of Artificial Intelligence-Supported Education on Critical Thinking, Problem-Solving, Clinical Reasoning, and Decision-Making in Health Science Education: A Systematic Review of Interventional Studies",2026.0,https://doi.org/10.2147/amep.s641965,review
+paper:https://openalex.org/W124406830,paper,Decision-Making in an Embedded Reasoning System,1989.0,,conference-paper
+topic:multi-agent systems and negotiation,topic,Multi-Agent Systems and Negotiation,,,
+paper:https://openalex.org/W7170188093,paper,COGNITIVE ERGONOMICS AND ARTIFICIAL INTELLIGENCE IN CLINICAL TRAINING: ENHANCING CLINICAL REASONING AND DECISION-MAKING IN A UNIVERSITY HOSPITAL CONTEXT (BATNA UNIVERSITY HOSPITAL CASE STUDY),2026.0,https://doi.org/10.21125/edulearn.2026.2683,conference-paper
+topic:innovations in medical education,topic,Innovations in Medical Education,,,
+paper:https://openalex.org/W1980415192,paper,Interactions between philosophy and artificial intelligence: The role of intuition and non-logical reasoning in intelligence,1971.0,https://doi.org/10.1016/0004-3702(71)90011-7,article
+topic:philosophy and theoretical science,topic,Philosophy and Theoretical Science,,,
+paper:https://openalex.org/W4413883016,paper,Da inteligência artificial ao direito à fundamentação humana em decisões automatizadas,2025.0,https://doi.org/10.63451/dti.v2i21.222,article
+paper:https://openalex.org/W7128811457,paper,Budget-Constrained Agentic Large Language Models: Intention-Based Planning for Costly Tool Use,2026.0,https://doi.org/10.48550/arxiv.2602.11541,preprint
+topic:natural language processing techniques,topic,Natural Language Processing Techniques,,,
+topic:reinforcement learning in robotics,topic,Reinforcement Learning in Robotics,,,
+paper:https://openalex.org/W7118468219,paper,From language to action: a review of large language models as autonomous agents and tool users,2026.0,https://doi.org/10.1007/s10462-025-11471-9,article
+topic:topic modeling,topic,Topic Modeling,,,
+paper:https://openalex.org/W4385681800,paper,TPTU: Large Language Model-based AI Agents for Task Planning and Tool Usage,2023.0,https://doi.org/10.48550/arxiv.2308.03427,preprint
+paper:https://openalex.org/W4390730779,paper,"Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",2026.0,https://doi.org/10.1002/widm.70111,article
+paper:https://openalex.org/W4391591592,paper,TravelPlanner: A Benchmark for Real-World Planning with Language Agents,2024.0,https://doi.org/10.48550/arxiv.2402.01622,conference-paper
+paper:https://openalex.org/W4409318329,paper,"Agentic Large Language Models, a Survey",2025.0,https://doi.org/10.1613/jair.1.18675,article
+paper:https://openalex.org/W4387143587,paper,An In-depth Survey of Large Language Model-based Artificial Intelligence Agents,2023.0,https://doi.org/10.48550/arxiv.2309.14365,preprint
+paper:https://openalex.org/W4396723768,paper,Augmenting large language models with chemistry tools,2024.0,https://doi.org/10.1038/s42256-024-00832-8,article
+topic:machine learning in materials science,topic,Machine Learning in Materials Science,,,
+topic:computational drug discovery methods,topic,Computational Drug Discovery Methods,,,
+field:materials science,field,Materials Science,,,
+paper:https://openalex.org/W4404783523,paper,TPTU-v2: Boosting Task Planning and Tool Usage of Large Language Model-based Agents in Real-world Industry Systems,2024.0,https://doi.org/10.18653/v1/2024.emnlp-industry.27,conference-paper
+paper:https://openalex.org/W7125263063,paper,A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents,2026.0,https://doi.org/10.48550/arxiv.2601.12538,article
+paper:https://openalex.org/W7125164763,paper,"Agentic Artificial Intelligence (AI): Architectures, Taxonomies, and Evaluation of Large Language Model Agents",2026.0,https://doi.org/10.48550/arxiv.2601.12560,preprint
+paper:https://openalex.org/W4389519560,paper,ModelScope-Agent: Building Your Customizable Agent System with Open-source Large Language Models,2023.0,https://doi.org/10.18653/v1/2023.emnlp-demo.51,conference-paper
+paper:https://openalex.org/W4386794440,paper,Agents: An Open-source Framework for Autonomous Language Agents,2023.0,https://doi.org/10.3929/ethz-b-000715454,preprint
+topic:speech and dialogue systems,topic,Speech and dialogue systems,,,
+paper:https://openalex.org/W4415062702,paper,"Large Language Model Agent: A Survey on Methodology, Applications and Challenges",2025.0,https://doi.org/10.48550/arxiv.2503.21460,preprint
+paper:https://openalex.org/W4399555153,paper,"A Review of Prominent Paradigms for LLM-Based Agents: Tool Use (Including RAG), Planning, and Feedback Learning",2024.0,https://doi.org/10.48550/arxiv.2406.05804,preprint
+paper:https://openalex.org/W4403760933,paper,VideoAgent: Long-Form Video Understanding with Large Language Model as Agent,2024.0,https://doi.org/10.1007/978-3-031-72989-8_4,conference-paper
+topic:multimodal machine learning applications,topic,Multimodal Machine Learning Applications,,,
+topic:human pose and action recognition,topic,Human Pose and Action Recognition,,,
+topic:video analysis and summarization,topic,Video Analysis and Summarization,,,
+paper:https://openalex.org/W7238670041,paper,The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models,2025.0,,conference-paper
+paper:https://openalex.org/W4409264021,paper,MLLM-Tool: A Multimodal Large Language Model for Tool Agent Learning,2025.0,https://doi.org/10.1109/wacv61041.2025.00650,conference-paper
+paper:https://openalex.org/W4402670146,paper,InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents,2024.0,https://doi.org/10.18653/v1/2024.findings-acl.624,conference-paper
+topic:adversarial robustness in machine learning,topic,Adversarial Robustness in Machine Learning,,,
+topic:security and verification in computing,topic,Security and Verification in Computing,,,
+paper:https://openalex.org/W4393065402,paper,A survey on large language model based autonomous agents,2024.0,https://doi.org/10.1007/s11704-024-40231-1,review
+paper:https://openalex.org/W4378718568,paper,Large Language Models as Tool Makers,2024.0,https://doi.org/10.48550/arxiv.2305.17126,conference-paper
+paper:https://openalex.org/W4415995818,paper,Towards Standardized Evaluation of Large Language Model-Based Agents,2025.0,https://doi.org/10.55041/ijsrem53572,article
+paper:https://openalex.org/W4385714639,paper,AgentSims: An Open-Source Sandbox for Large Language Model Evaluation,2023.0,https://doi.org/10.48550/arxiv.2308.04026,preprint
+paper:https://openalex.org/W4408529625,paper,Large language model agents can use tools to perform clinical calculations,2025.0,https://doi.org/10.1038/s41746-025-01475-8,article
+paper:https://openalex.org/W4401628481,paper,Large Language Model Enhanced Multi-Agent Systems for 6G Communications,2024.0,https://doi.org/10.1109/mwc.016.2300600,article
+paper:https://openalex.org/W4389422760,paper,Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models,2024.0,https://doi.org/10.48550/arxiv.2310.04406,conference-paper
+paper:https://openalex.org/W7236747931,paper,RISA: Engineering runtime integrity for tool-using large language model agents,2026.0,https://doi.org/10.1007/s10515-026-00708-8,article
+topic:access control and trust,topic,Access Control and Trust,,,
+paper:https://openalex.org/W4387891445,paper,ToolChain*: Efficient Action Space Navigation in Large Language Models with A* Search,2024.0,https://doi.org/10.48550/arxiv.2310.13227,conference-paper
+paper:https://openalex.org/W7168281372,paper,Agentic AI: From Large Language Models to Autonomous Tool-Using Agents,2026.0,https://doi.org/10.5281/zenodo.21347786,other
+paper:https://openalex.org/W4402346081,paper,AutoFlow: Automated Workflow Generation for Large Language Model Agents,2024.0,https://doi.org/10.48550/arxiv.2407.12821,preprint
+paper:https://openalex.org/W3036047738,paper,Does Explainable Artificial Intelligence Improve Human Decision-Making?,2021.0,https://doi.org/10.1609/aaai.v35i8.16819,conference-paper
+topic:human-automation interaction and safety,topic,Human-Automation Interaction and Safety,,,
+paper:https://openalex.org/W4414021541,paper,The Influence of Explainable Artificial Intelligence on Human Decision-Making: A Review of Empirical Evidence,2025.0,https://doi.org/10.52783/pst.2372,article
+paper:https://openalex.org/W4380681872,paper,Explainable Artificial Intelligence Improves Human Decision-Making: Results from a Mushroom Picking Experiment at a Public Art Festival,2023.0,https://doi.org/10.1080/10447318.2023.2221605,article
+topic:innovative human-technology interaction,topic,Innovative Human-Technology Interaction,,,
+paper:https://openalex.org/W4280639483,paper,A Meta-Analysis of the Utility of Explainable Artificial Intelligence in Human-AI Decision-Making,2022.0,https://doi.org/10.1145/3514094.3534128,review
+paper:https://openalex.org/W4283774759,paper,Explainable Artificial Intelligence (XAI): Connecting Artificial Decision-Making and Human Trust in Autonomous Vehicles,2022.0,https://doi.org/10.1007/978-981-19-1142-2_10,book-chapter
+paper:https://openalex.org/W4390041182,paper,Explain To Decide: A Human-Centric Review on the Role of Explainable Artificial Intelligence in AI-assisted Decision Making,2023.0,https://doi.org/10.48550/arxiv.2312.11507,preprint
+paper:https://openalex.org/W4406202857,paper,Is human-like decision making explainable? Towards an explainable artificial intelligence for autonomous vehicles,2025.0,https://doi.org/10.1016/j.trip.2024.101278,article
+paper:https://openalex.org/W7220668098,paper,Optimizing Human Decision-Making through Explainable Artificial Intelligence A Behavioral and Technical Analysis,2025.0,,article
+paper:https://openalex.org/W7218883132,paper,Beyond the Black Box: A Human-Centered Framework for Explainable Artificial Intelligence in Enterprise Decision Making,2024.0,,article
+paper:https://openalex.org/W7236830798,paper,"Trustworthy Artificial Intelligence for High-Stakes Decision-Making: Explainability, Human Oversight, and System Reliability",2023.0,https://doi.org/10.15662/ijeetr.2023.0504011,article
+topic:safety systems engineering in autonomy,topic,Safety Systems Engineering in Autonomy,,,
+paper:https://openalex.org/W7215649576,paper,"Explainable Artificial Intelligence in Healthcare Decision-Making: Ethical Justice, Clinical Trust, and Human-Centered Interpretability",2025.0,,article
+paper:https://openalex.org/W7220257896,paper,"Explainable Artificial Intelligence as a Foundation for Responsible, Ethical, and Human-Centered Decision-Making Systems",2025.0,,article
+paper:https://openalex.org/W7217027698,paper,"EXPLAINABLE ARTIFICIAL INTELLIGENCE AS A FOUNDATION FOR SUSTAINABLE, TRUSTWORTHY, AND HUMAN-CENTRIC DECISION-MAKING ACROSS CONSUMER, SUPPLY CHAIN, AND HEALTHCARE DOMAINS",2026.0,,article
+paper:https://openalex.org/W7250279728,paper,"An Exploration of Human-Artificial Intelligence Interactions in Organizational Decision-Making : The Impact of Transparency, Explainability, and User Control",2026.0,,dissertation
+topic:information systems theories and implementation,topic,Information Systems Theories and Implementation,,,
+paper:https://openalex.org/W7147635954,paper,Strategic Human Resource Analytics with Explainable Artificial Intelligence: An Interpretable Prediction Framework for Employee Promotion to Support Managerial Decision-Making,2025.0,https://doi.org/10.1145/3795154.3795166,conference-paper
+topic:ai and hr technologies,topic,AI and HR Technologies,,,
+topic:online learning and analytics,topic,Online Learning and Analytics,,,
+"field:business, management and accounting",field,"Business, Management and Accounting",,,
+paper:https://openalex.org/W7171382793,paper,"Artificial Intelligence-Assisted Semantic Analysis of Bhagavad Gita Principles for Dharma, Ethical Decision-Making, Human Values, Leadership, and Sustainable Engineering Education Using Natural Language Processing, Knowledge Graphs, Machine Learning, and Explainable Artificial Intelligence",2026.0,https://doi.org/10.5281/zenodo.21616921,preprint
+paper:https://openalex.org/W3157131329,paper,Explainable Artificial Intelligence for Human Decision Support System in the Medical Domain,2021.0,https://doi.org/10.3390/make3030037,article
+paper:https://openalex.org/W4384571252,paper,Exploring Explainable Artificial Intelligence for Transparent Decision Making,2023.0,https://doi.org/10.1051/e3sconf/202339904030,conference-paper
+paper:https://openalex.org/W3093718041,paper,A historical perspective of explainable Artificial Intelligence,2020.0,https://doi.org/10.1002/widm.1391,article
+paper:https://openalex.org/W4362588604,paper,The role of explainable Artificial Intelligence in high-stakes decision-making systems: a systematic review,2023.0,https://doi.org/10.1007/s12652-023-04594-w,review
+paper:https://openalex.org/W4399433746,paper,A review of Explainable Artificial Intelligence in healthcare,2024.0,https://doi.org/10.1016/j.compeleceng.2024.109370,article
+paper:https://openalex.org/W3161731903,paper,Levels of explainable artificial intelligence for human-aligned conversational explanations,2021.0,https://doi.org/10.1016/j.artint.2021.103525,article
+paper:https://openalex.org/W4200505254,paper,Explainable Artificial Intelligence (XAI) in Biomedicine: Making AI Decisions Trustworthy for Physicians and Patients,2021.0,https://doi.org/10.3390/biomedinformatics2010001,article
+paper:https://openalex.org/W3164846705,paper,Notions of explainability and evaluation approaches for explainable artificial intelligence,2021.0,https://doi.org/10.1016/j.inffus.2021.05.009,article
+topic:software testing and debugging techniques,topic,Software Testing and Debugging Techniques,,,
+paper:https://openalex.org/W4212942200,paper,To explain or not to explain?—Artificial intelligence explainability in clinical decision support systems,2022.0,https://doi.org/10.1371/journal.pdig.0000016,article
+paper:https://openalex.org/W3109162452,paper,On the current state of combining human and artificial intelligence for strategic organizational decision making,2020.0,https://doi.org/10.1007/s40685-020-00133-x,article
+paper:https://openalex.org/W4385766743,paper,Explainable Artificial Intelligence (XAI): Concepts and Challenges in Healthcare,2023.0,https://doi.org/10.3390/ai4030034,review
+paper:https://openalex.org/W4385059984,paper,A Review of Trustworthy and Explainable Artificial Intelligence (XAI),2023.0,https://doi.org/10.1109/access.2023.3294569,article
+paper:https://openalex.org/W4308467154,paper,Human-centric artificial intelligence architecture for industry 5.0 applications,2022.0,https://doi.org/10.1080/00207543.2022.2138611,article
+topic:digital transformation in industry,topic,Digital Transformation in Industry,,,
+topic:flexible and reconfigurable manufacturing systems,topic,Flexible and Reconfigurable Manufacturing Systems,,,
+paper:https://openalex.org/W3147517805,paper,Human- versus Artificial Intelligence,2021.0,https://doi.org/10.3389/frai.2021.622364,review
+paper:https://openalex.org/W3210923133,paper,The neural architecture of language: Integrative modeling converges on predictive processing,2021.0,https://doi.org/10.1073/pnas.2105646118,article
+topic:neurobiology of language and bilingualism,topic,Neurobiology of Language and Bilingualism,,,
+topic:embodied and extended cognition,topic,Embodied and Extended Cognition,,,
+topic:reading and literacy development,topic,Reading and Literacy Development,,,
+field:neuroscience,field,Neuroscience,,,
+domain:life sciences,domain,Life Sciences,,,
+paper:https://openalex.org/W3037273551,paper,The neural architecture of language: Integrative modeling converges on predictive processing,2020.0,https://doi.org/10.1101/2020.06.26.174482,preprint
+topic:language development and disorders,topic,Language Development and Disorders,,,
+paper:https://openalex.org/W1982073671,paper,Predictive information processing in music cognition. A critical review,2012.0,https://doi.org/10.1016/j.ijpsycho.2011.12.010,review
+topic:neuroscience and music perception,topic,Neuroscience and Music Perception,,,
+topic:music and audio processing,topic,Music and Audio Processing,,,
+topic:cognitive science and education research,topic,Cognitive Science and Education Research,,,
+paper:https://openalex.org/W2791113317,paper,Neural Mechanisms of Social Cognition in Primates,2018.0,https://doi.org/10.1146/annurev-neuro-080317-061450,review
+topic:primate behavior and ecology,topic,Primate Behavior and Ecology,,,
+topic:action observation and synchronization,topic,Action Observation and Synchronization,,,
+topic:child and animal learning development,topic,Child and Animal Learning Development,,,
+field:agricultural and biological sciences,field,Agricultural and Biological Sciences,,,
+paper:https://openalex.org/W2062950076,paper,Neural predictive mechanisms and their role in cognitive incrementalism,2013.0,https://doi.org/10.1016/j.newideapsych.2013.02.001,article
+topic:motor control and adaptation,topic,Motor Control and Adaptation,,,
+paper:https://openalex.org/W2275160351,paper,Dynamic neural mechanisms underlie race disparities in social cognition,2016.0,https://doi.org/10.1016/j.neuroimage.2016.02.043,article
+topic:face recognition and perception,topic,Face Recognition and Perception,,,
+topic:social and intergroup psychology,topic,Social and Intergroup Psychology,,,
+topic:racial and ethnic identity research,topic,Racial and Ethnic Identity Research,,,
+paper:https://openalex.org/W1984383922,paper,"Prediction, cognition and the brain",2010.0,https://doi.org/10.3389/fnhum.2010.00025,article
+topic:neural and behavioral psychology studies,topic,Neural and Behavioral Psychology Studies,,,
+paper:https://openalex.org/W2071411044,paper,Language and Cognition Interaction Neural Mechanisms,2011.0,https://doi.org/10.1155/2011/454587,article
+topic:language and cultural evolution,topic,Language and cultural evolution,,,
+"topic:categorization, perception, and language",topic,"Categorization, perception, and language",,,
+paper:https://openalex.org/W3118185478,paper,Predictive processing as a systematic basis for identifying the neural correlates of consciousness,2020.0,https://doi.org/10.33735/phimisci.2020.ii.64,article
+topic:free will and agency,topic,Free Will and Agency,,,
+paper:https://openalex.org/W2939487111,paper,"The Link Between Creativity, Cognition, and Creative Drives and Underlying Neural Mechanisms",2019.0,https://doi.org/10.3389/fncir.2019.00018,review
+topic:creativity in education and neuroscience,topic,Creativity in Education and Neuroscience,,,
+topic:neurotransmitter receptor influence on behavior,topic,Neurotransmitter Receptor Influence on Behavior,,,
+field:psychology,field,Psychology,,,
+paper:https://openalex.org/W2204668899,paper,Words and the World: Predictive Coding and the Language-Perception-Cognition Interface,2015.0,https://doi.org/10.1177/0963721415570732,article
+paper:https://openalex.org/W4293740882,paper,"Editorial: Predictive mechanisms in action, perception, cognition, and clinical disorders",2022.0,https://doi.org/10.3389/fnhum.2022.1005905,editorial
+topic:visual perception and processing mechanisms,topic,Visual perception and processing mechanisms,,,
+paper:https://openalex.org/W7115192360,paper,Integrative Predictive Processing Framework: Understanding Intuitive Experiences Through Embodied Cognition,2025.0,https://doi.org/10.6084/m9.figshare.30880415,preprint
+topic:psychosomatic disorders and their treatments,topic,Psychosomatic Disorders and Their Treatments,,,
+paper:https://openalex.org/W3161869723,paper,Neural network modeling of altered facial expression recognition in autism spectrum disorders based on predictive processing framework,2021.0,https://doi.org/10.1038/s41598-021-94067-x,article
+topic:autism spectrum disorder research,topic,Autism Spectrum Disorder Research,,,
+paper:https://openalex.org/W4295906223,paper,Dissociable neural mechanisms of cognition and well-being in youth versus healthy aging.,2022.0,https://doi.org/10.1037/pag0000710,article
+topic:aging and gerontology research,topic,Aging and Gerontology Research,,,
+topic:dementia and cognitive impairment research,topic,Dementia and Cognitive Impairment Research,,,
+paper:https://openalex.org/W2078865727,paper,Dopamine and the mechanisms of cognition: Part I. A neural network model predicting dopamine effects on selective attention,1998.0,https://doi.org/10.1016/s0006-3223(97)00448-4,article
+topic:neural dynamics and brain function,topic,Neural dynamics and brain function,,,
+paper:https://openalex.org/W2061095991,paper,Epigenetic Mechanisms in Cognition,2011.0,https://doi.org/10.1016/j.neuron.2011.05.019,review
+topic:memory and neural mechanisms,topic,Memory and Neural Mechanisms,,,
+topic:epigenetics and dna methylation,topic,Epigenetics and DNA Methylation,,,
+topic:neuroscience and neuropharmacology research,topic,Neuroscience and Neuropharmacology Research,,,
+paper:https://openalex.org/W3020271498,paper,Pupil Size as a Window on Neural Substrates of Cognition,2020.0,https://doi.org/10.1016/j.tics.2020.03.005,review
+paper:https://openalex.org/W4415157838,paper,Neural mechanisms of cortical predictive processing: A collaborative community experiment through the OpenScope program,2026.0,https://doi.org/10.1152/physrev.90063.2026,article
+paper:https://openalex.org/W2158005469,paper,Integration of emotion and cognition in the lateral prefrontal cortex,2002.0,https://doi.org/10.1073/pnas.062381899,article
+paper:https://openalex.org/W4210508238,paper,Cerebellar Contributions to Social Cognition in ASD: A Predictive Processing Framework,2022.0,https://doi.org/10.3389/fnint.2022.810425,review
+paper:https://openalex.org/W4414357660,paper,From action imitation to predictive processing: The dynamic neural mechanism and practical application prospect of motor contagion,2025.0,https://doi.org/10.3724/sp.j.1042.2025.1942,article
+paper:https://openalex.org/W4308307010,paper,A neural mechanism underlying predictive visual motion processing in patients with schizophrenia,2022.0,https://doi.org/10.1016/j.psychres.2022.114934,article
+topic:schizophrenia research and treatment,topic,Schizophrenia research and treatment,,,
+topic:hallucinations in medical conditions,topic,Hallucinations in medical conditions,,,
+paper:https://openalex.org/W3126507886,paper,"Toward an Embodied, Embedded Predictive Processing Account",2021.0,https://doi.org/10.3389/fpsyg.2021.543076,article
+topic:philosophy of biology and scientific explanation,topic,Philosophy of Biology and Scientific Explanation,,,
+paper:https://openalex.org/W2562632653,paper,Brain mechanisms in religion and spirituality: An integrative predictive processing framework,2016.0,https://doi.org/10.1016/j.neubiorev.2016.12.031,review
+"topic:religion, spirituality, and psychology",topic,"Religion, Spirituality, and Psychology",,,
+topic:study and philosophy of religion,topic,Study and Philosophy of Religion,,,
+topic:paranormal experiences and beliefs,topic,Paranormal Experiences and Beliefs,,,
+paper:https://openalex.org/W2754363123,paper,The influence of physiological signals on cognition,2017.0,https://doi.org/10.1016/j.cobeha.2017.08.014,review
+topic:heart rate variability and autonomic control,topic,Heart Rate Variability and Autonomic Control,,,
+paper:https://openalex.org/W2017558624,paper,Neural Basis of Aging: The Penetration of Cognition into Action Control,2005.0,https://doi.org/10.1523/jneurosci.1263-05.2005,article
+topic:cognitive functions and memory,topic,Cognitive Functions and Memory,,,
+paper:https://openalex.org/W792572131,paper,Neurocognitive bases of future oriented cognition,2014.0,,article
+paper:https://openalex.org/W4365451384,paper,A unifying perspective on neural manifolds and circuits for cognition,2023.0,https://doi.org/10.1038/s41583-023-00693-x,review
+topic:neurobiology and insect physiology research,topic,Neurobiology and Insect Physiology Research,,,
+paper:https://openalex.org/W2121748618,paper,Oxytocin Modulates Neural Circuitry for Social Cognition and Fear in Humans,2005.0,https://doi.org/10.1523/jneurosci.3984-05.2005,article
+topic:neuroendocrine regulation and behavior,topic,Neuroendocrine regulation and behavior,,,
+topic:neuropeptides and animal physiology,topic,Neuropeptides and Animal Physiology,,,
+paper:https://openalex.org/W3047029773,paper,Connections Between Studies of Human Learning and Memory Processes in Modern Cognitive Psychology and Integrative Biology,2020.0,https://doi.org/10.1007/978-981-15-7051-3_4,book-chapter
+"topic:neuroscience, education and cognitive function",topic,"Neuroscience, Education and Cognitive Function",,,
+topic:memory processes and influences,topic,Memory Processes and Influences,,,
+topic:educational methodologies and cognitive development,topic,Educational methodologies and cognitive development,,,
+paper:https://openalex.org/W4312948192,paper,"Role of Educational Psychology in the Study of Memory, Conceptual Processes, and Individual Differences (Via Cognitive Psychology) in Conceptualizing new Strategies for Learning Processes in Humans",2022.0,https://doi.org/10.36647/ttaicte/01.01.a003,article
+"topic:education, psychology, and social research",topic,"Education, Psychology, and Social Research",,,
+topic:psychology of development and education,topic,Psychology of Development and Education,,,
+paper:https://openalex.org/W1847135866,paper,Human Learning and Memory,2011.0,https://doi.org/10.1017/cbo9781139046978,book
+paper:https://openalex.org/W2144098549,paper,COGNITIVE NEUROSCIENCE OF HUMAN MEMORY,1998.0,https://doi.org/10.1146/annurev.psych.49.1.87,review
+paper:https://openalex.org/W1976989975,paper,Neuropeptides in Human Memory and Learning Processes,1985.0,https://doi.org/10.1227/00006123-198508000-00023,article
+paper:https://openalex.org/W2748454491,paper,The Influences of Emotion on Learning and Memory,2017.0,https://doi.org/10.3389/fpsyg.2017.01454,review
+paper:https://openalex.org/W2026301027,paper,On the cognitive process of human problem solving,2008.0,https://doi.org/10.1016/j.cogsys.2008.08.003,article
+topic:cognitive computing and networks,topic,Cognitive Computing and Networks,,,
+paper:https://openalex.org/W2063114259,paper,Hypernetworks: A Molecular Evolutionary Architecture for Cognitive Learning and Memory,2008.0,https://doi.org/10.1109/mci.2008.926615,article
+topic:dna and biological computing,topic,DNA and Biological Computing,,,
+topic:neural networks and applications,topic,Neural Networks and Applications,,,
+field:mathematics,field,Mathematics,,,
+paper:https://openalex.org/W7166404639,paper,Memory in cognitive processes,2026.0,,article
+paper:https://openalex.org/W4211229145,paper,Learning and memory,2013.0,https://doi.org/10.1016/b978-0-444-53497-2.00055-3,book-chapter
+topic:transcranial magnetic stimulation studies,topic,Transcranial Magnetic Stimulation Studies,,,
+paper:https://openalex.org/W4310383796,paper,Advances in the understanding and enhancement of the human cognitive functions of learning and memory,2022.0,https://doi.org/10.26599/bsa.2022.9050023,article
+paper:https://openalex.org/W2467868540,paper,Learning and memory under stress: implications for the classroom,2016.0,https://doi.org/10.1038/npjscilearn.2016.11,review
+topic:stress responses and cortisol,topic,Stress Responses and Cortisol,,,
+paper:https://openalex.org/W2118669438,paper,High frequency oscillations are associated with cognitive processing in human recognition memory,2014.0,https://doi.org/10.1093/brain/awu149,article
+paper:https://openalex.org/W2027970772,paper,Cognitive neuroscience of emotional memory,2005.0,https://doi.org/10.1038/nrn1825,review
+paper:https://openalex.org/W2104397525,paper,Boosting Human Learning by Hypnosis,2012.0,https://doi.org/10.1093/cercor/bhs068,article
+topic:pain management and placebo effect,topic,Pain Management and Placebo Effect,,,
+paper:https://openalex.org/W1977595281,paper,Human gamma-band activity: A window to cognitive processing,2005.0,https://doi.org/10.1097/00001756-200502280-00001,review
+paper:https://openalex.org/W1965154263,paper,"Role of pregnenolone, dehydroepiandrosterone and their sulfate esters on learning and memory in cognitive aging",2001.0,https://doi.org/10.1016/s0165-0173(01)00135-7,review
+paper:https://openalex.org/W7154282821,paper,COGNITIVE PROCESSES IN LANGUAGE LEARNING,2026.0,https://doi.org/10.70413/yoitj-v03-i04-s86662,article
+topic:efl/esl teaching and learning,topic,EFL/ESL Teaching and Learning,,,
+topic:second language acquisition and learning,topic,Second Language Acquisition and Learning,,,
+field:arts and humanities,field,Arts and Humanities,,,
+paper:https://openalex.org/W1959771968,paper,Cognitive evoked potentials as modulatory processes in human memory formation and retrieval.,1987.0,,article
+paper:https://openalex.org/W2046966022,paper,An Evolutionary Upgrade of Cognitive Load Theory: Using the Human Motor System and Collaboration to Support the Learning of Complex Cognitive Tasks,2011.0,https://doi.org/10.1007/s10648-011-9179-2,article
+topic:visual and cognitive learning processes,topic,Visual and Cognitive Learning Processes,,,
+topic:innovative teaching and learning methods,topic,Innovative Teaching and Learning Methods,,,
+paper:https://openalex.org/W4386932485,paper,ChatGPT: The cognitive effects on learning and memory,2023.0,https://doi.org/10.1002/brx2.30,article
+paper:https://openalex.org/W2188993778,paper,Hypernetworks: Evolutionaryfor Cognitive Learning and Memory,2008.0,,article
+paper:https://openalex.org/W7215468216,paper,THE IMPORTANCE OF COGNITIVE PROCESSES IN LANGUAGE LEARNING,2025.0,,article
+topic:language acquisition and education,topic,Language Acquisition and Education,,,
+paper:https://openalex.org/W1986893391,paper,Sleep states and memory processes in humans: procedural versus declarative memory systems,2001.0,https://doi.org/10.1053/smrv.2001.0164,review
+topic:sleep and wakefulness research,topic,Sleep and Wakefulness Research,,,
+paper:https://openalex.org/W2055488264,paper,The effects of cholesterol on learning and memory,2010.0,https://doi.org/10.1016/j.neubiorev.2010.04.010,review
+topic:cholesterol and lipid metabolism,topic,Cholesterol and Lipid Metabolism,,,
+topic:alzheimer's disease research and treatments,topic,Alzheimer's disease research and treatments,,,
+"field:biochemistry, genetics and molecular biology",field,"Biochemistry, Genetics and Molecular Biology",,,
+paper:https://openalex.org/W4200215136,paper,"How Working Memory and Reinforcement Learning Are Intertwined: A Cognitive, Neural, and Computational Perspective",2022.0,https://doi.org/10.1162/jocn_a_01808,review
+topic:cognitive abilities and testing,topic,Cognitive Abilities and Testing,,,
+paper:https://openalex.org/W4253471283,paper,ON THE FRUITFUL RELATIONSHIP BETWEEN FUNCTIONAL NEUROIMAGING AND COGNITIVE THEORIES OF HUMAN LEARNING AND MEMORY,2011.0,https://doi.org/10.4324/9780203842539-29,book-chapter
+paper:https://openalex.org/W2121275122,paper,"Food for thought: the role of dietary flavonoids in enhancing human memory, learning and neuro-cognitive performance",2008.0,https://doi.org/10.1017/s0029665108007088,review
+topic:phytochemicals and antioxidant activities,topic,Phytochemicals and Antioxidant Activities,,,
+topic:medicinal plants and neuroprotection,topic,Medicinal Plants and Neuroprotection,,,
+topic:flavonoids in medical research,topic,Flavonoids in Medical Research,,,
+paper:https://openalex.org/W1901885734,paper,Human Learning and Memory,1984.0,https://doi.org/10.1007/978-3-642-70094-1_29,book-chapter
+paper:https://openalex.org/W4225338011,paper,Human reliability and cognitive processing,2022.0,https://doi.org/10.1016/b978-0-12-819650-2.00001-8,book-chapter
+topic:risk and safety analysis,topic,Risk and Safety Analysis,,,
+topic:occupational health and safety research,topic,Occupational Health and Safety Research,,,
+paper:https://openalex.org/W2345988924,paper,Cognitive biases in human decision-making : a behavioral economics approach,2006.0,,dissertation
+topic:decision-making and behavioral economics,topic,Decision-Making and Behavioral Economics,,,
+topic:experimental behavioral economics studies,topic,Experimental Behavioral Economics Studies,,,
+field:decision sciences,field,Decision Sciences,,,
+paper:https://openalex.org/W1990584714,paper,Toward a synthesis of cognitive biases: How noisy information processing can bias human decision making.,2012.0,https://doi.org/10.1037/a0025940,article
+paper:https://openalex.org/W3003845606,paper,On Amelioration Of Human Cognitive Biases In Binary Decision Making,2019.0,https://doi.org/10.1109/globalsip45357.2019.8969431,conference-paper
+topic:distributed sensor networks and detection algorithms,topic,Distributed Sensor Networks and Detection Algorithms,,,
+paper:https://openalex.org/W3033514061,paper,Cognitive and Human Factors in Expert Decision Making: Six Fallacies and the Eight Sources of Bias,2020.0,https://doi.org/10.1021/acs.analchem.0c00704,article
+"topic:leadership, behavior, and decision-making studies",topic,"Leadership, Behavior, and Decision-Making Studies",,,
+paper:https://openalex.org/W4212878127,paper,Cognitive and human factors in legal layperson decision making: Sources of bias in juror decision making,2022.0,https://doi.org/10.1177/00258024221080655,review
+topic:jury decision making processes,topic,Jury Decision Making Processes,,,
+topic:legal processes and jurisprudence,topic,Legal processes and jurisprudence,,,
+paper:https://openalex.org/W7239755721,paper,Cognitive biases: Their influence on human thinking and decision-making,2026.0,https://doi.org/10.6084/m9.figshare.35117044,preprint
+paper:https://openalex.org/W4408102289,paper,Artificial intelligence and human decision making: Exploring similarities in cognitive bias,2025.0,https://doi.org/10.1016/j.chbah.2025.100138,article
+paper:https://openalex.org/W4399717787,paper,Understanding Human Behavior in Finance: A Qualitative Study on Cognitive Biases and Decision-making in Investment Practices,2024.0,https://doi.org/10.52970/grfm.v4i1.462,article
+topic:financial markets and investment strategies,topic,Financial Markets and Investment Strategies,,,
+topic:financial literacy and behavior,topic,Financial Literacy and Behavior,,,
+"field:economics, econometrics and finance",field,"Economics, Econometrics and Finance",,,
+paper:https://openalex.org/W7154471990,paper,The Human Perception How Cognitive Biases Influence Decision Making,2026.0,https://doi.org/10.1007/978-981-95-5835-3_86,conference-paper
+paper:https://openalex.org/W4365794366,paper,How the Presence of Cognitive Biases in Phishing Emails Affects Human Decision-Making?,2023.0,https://doi.org/10.1007/978-981-99-1642-9_47,conference-paper
+topic:spam and phishing detection,topic,Spam and Phishing Detection,,,
+topic:user authentication and security systems,topic,User Authentication and Security Systems,,,
+topic:information and cyber security,topic,Information and Cyber Security,,,
+paper:https://openalex.org/W3080392625,paper,Human-algorithm teaming in face recognition: How algorithm outcomes cognitively bias human decision-making,2020.0,https://doi.org/10.1371/journal.pone.0237855,article
+topic:face recognition and analysis,topic,Face recognition and analysis,,,
+topic:evolutionary psychology and human behavior,topic,Evolutionary Psychology and Human Behavior,,,
+paper:https://openalex.org/W4250861340,paper,"Cognitive Biases in Human Perception, Judgment, and Decision Making: Bridging Theory and the Real World",2008.0,https://doi.org/10.1201/9781420047523.pt2,book-chapter
+paper:https://openalex.org/W4390898477,paper,The Impact of Cognitive Biases on User Decision Making in Human-Computer Interaction: A Review of the Literature,2021.0,https://doi.org/10.17932/ejeas.2021.024/ejeas_v03i2001,article
+paper:https://openalex.org/W7117972094,paper,Cognitive Bias in AI Recommendations: Understanding and Mitigating Human-AI Decision-Making Errors,2025.0,https://doi.org/10.1145/3765766.3765887,conference-paper
+topic:recommender systems and techniques,topic,Recommender Systems and Techniques,,,
+paper:https://openalex.org/W2130479518,paper,Human Error and Patient Safety: Managing Cognitive and Motivational Bias in Medical Decision Making,2014.0,https://doi.org/10.1177/0194599814538403a2,conference-abstract
+topic:patient safety and medication errors,topic,Patient Safety and Medication Errors,,,
+paper:https://openalex.org/W2586707012,paper,Basic Study on Prevention of Human Error - Debiasing Method of Cognitive Biases in Decision Making -,2019.0,https://doi.org/10.54941/ahfe100206,conference-paper
+paper:https://openalex.org/W7236229344,paper,Cognitive Biases in Judicial Decision-Making: Their Impact on the Assessment of Responsibility in Human Trafficking Cases,2026.0,https://doi.org/10.33422/icrhs.v4i1.2217,conference-paper
+topic:sex work and related issues,topic,Sex work and related issues,,,
+paper:https://openalex.org/W7252881246,paper,"""Cognitive Offloading and Automation Bias: Assessing Human Reliance on Artificial Intelligence in Decision-Making""",2026.0,https://doi.org/10.5281/zenodo.25390080,article
+paper:https://openalex.org/W4411401011,paper,Primary Cognitive Drivers and the Emergence of Biases in Human Judgment and Decision-Making,2025.0,https://doi.org/10.2139/ssrn.5229165,preprint
+paper:https://openalex.org/W7162608827,paper,Human & Artificial Intelligence: Navigating Cognitive Biases in Strategic Decision-Making,2026.0,,preprint
+topic:psychology of social influence,topic,Psychology of Social Influence,,,
+paper:https://openalex.org/W7112284678,paper,Neural correlates during human decision-making The integration of cognitive reasoning and internal biases,2017.0,,conference-paper
+paper:https://openalex.org/W7158702881,paper,"Human Decision-Making: Dual-Process Theory, Cognitive Biases, and Behavioral Economics Perspectives",2026.0,https://doi.org/10.5281/zenodo.19930128,book
+paper:https://openalex.org/W4407808874,paper,Human bias in risk management: Cognitive limitations and decision-making in financial institutions,2025.0,https://doi.org/10.33545/26175754.2025.v8.i1b.432,article
+topic:risk management in financial firms,topic,Risk Management in Financial Firms,,,
+paper:https://openalex.org/W7196923081,paper,Cognitive biases in AI–assisted medical decision making: A structured review as a primer for veterinary and human pathology,2026.0,https://doi.org/10.1177/03009858261472493,review
+paper:https://openalex.org/W4381734201,paper,Seeing What We Expect to See: Cognitive Bias and Its Role in Human Error and Decision Making,2023.0,https://doi.org/10.1007/978-3-031-31929-7_12,book-chapter
+paper:https://openalex.org/W2589957855,paper,Basic Study on Prevention of Human Error- How Cognitive Biases Distort Decision Making and Lead to Crucial Accidents -,2019.0,https://doi.org/10.54941/ahfe100191,conference-paper
+paper:https://openalex.org/W4376137593,paper,"Social science goes quantum: explaining human decision-making, cognitive biases and Darwinian selection from a quantum perspective",2023.0,https://doi.org/10.1007/s10818-023-09334-w,article
+topic:quantum mechanics and applications,topic,Quantum Mechanics and Applications,,,
+paper:https://openalex.org/W4234559250,paper,Supplemental Material for Toward a Synthesis of Cognitive Biases: How Noisy Information Processing Can Bias Human Decision Making,2011.0,https://doi.org/10.1037/a0025940.supp,supplementary-materials
+paper:https://openalex.org/W3109610443,paper,COVID-19: Pandemic of Cognitive Biases Impacting Human Behaviors and Decision-Making of Public Health Policies,2020.0,https://doi.org/10.3389/fpubh.2020.613290,article
+topic:communication and covid-19 impact,topic,Communication and COVID-19 Impact,,,
+topic:risk perception and management,topic,Risk Perception and Management,,,
+paper:https://openalex.org/W3049014693,paper,Comment on “Cognitive and Human Factors in Expert Decision Making: Six Fallacies and the Eight Sources of Bias”,2020.0,https://doi.org/10.1021/acs.analchem.0c03002,editorial
+paper:https://openalex.org/W7225754942,paper,Computational Linguistics: Evaluating Foreign Language Acquisition Velocity via Python- Simulated Weight Topologies and Hodotopical Brain Processing,2026.0,https://doi.org/10.13140/rg.2.2.23792.01282,article
+paper:https://openalex.org/W1966216407,paper,How the statistical revolution changes (computational) linguistics,2009.0,https://doi.org/10.3115/1642038.1642041,conference-paper
+"topic:syntax, semantics, linguistic variation",topic,"Syntax, Semantics, Linguistic Variation",,,
+paper:https://openalex.org/W2516568576,paper,Encyclopedia of language & linguistics,2006.0,https://doi.org/10.5860/choice.43-5614,book-review
+topic:linguistics and language studies,topic,Linguistics and Language Studies,,,
+topic:historical linguistics and language studies,topic,Historical Linguistics and Language Studies,,,
+paper:https://openalex.org/W2617374652,paper,The Cambridge Handbook of Cognitive Linguistics,2017.0,https://doi.org/10.1017/9781316339732,book
+"topic:language, metaphor, and cognition",topic,"Language, Metaphor, and Cognition",,,
+topic:linguistics and terminology studies,topic,linguistics and terminology studies,,,
+paper:https://openalex.org/W2772653412,paper,Putting Linguistics Back into Computational Linguistics,2017.0,https://doi.org/10.1017/9781316676974.005,book-chapter
+paper:https://openalex.org/W2141392581,paper,Usage-based and emergentist approaches to language acquisition,2009.0,https://doi.org/10.1515/ling.2009.014,article
+paper:https://openalex.org/W95746480,paper,Innately Constrained Learning: Blending Old and New Approaches to Language Acquisition,2001.0,,article
+paper:https://openalex.org/W4407272690,paper,Leveraging Artificial Intelligence in Linguistics: Innovations in Language Acquisition and Analysis,2025.0,https://doi.org/10.69760/egjlle.250006,article
+paper:https://openalex.org/W1597333134,paper,The Computational Nature of Language Learning and Evolution,2006.0,https://doi.org/10.7551/mitpress/2024.001.0001,book
+paper:https://openalex.org/W2132135688,paper,Heritage languages and their speakers: Opportunities and challenges for linguistics,2013.0,https://doi.org/10.1515/tl-2013-0009,article
+topic:multilingual education and policy,topic,Multilingual Education and Policy,,,
+paper:https://openalex.org/W3134327381,paper,Computational linguistics,2019.0,https://doi.org/10.1017/9781108568753.019,book-chapter
+paper:https://openalex.org/W653912306,paper,"Language Acquisition, Change and Emergence-Essays in Evolutionary Linguistics",2005.0,,book
+paper:https://openalex.org/W2914753947,paper,Proceedings of the 2nd Workshop on Cognitive Modeling and Computational Linguistics,2011.0,,other
+paper:https://openalex.org/W2791957275,paper,Formal linguistics and second language acquisition,2018.0,https://doi.org/10.1075/sibil.54.04whi,book-chapter
+paper:https://openalex.org/W4411238553,paper,Language Learning Through Games: A Computational Linguistics Perspective,2025.0,https://doi.org/10.69760/egjlle.2500206,article
+topic:educational games and gamification,topic,Educational Games and Gamification,,,
+paper:https://openalex.org/W4407609594,paper,THE IMPACT OF COMPUTATIONAL TECHNOLOGIES ON LINGUISTICS,2024.0,https://doi.org/10.61796/acjoure.v3i1.276,article
+topic:digital humanities and scholarship,topic,Digital Humanities and Scholarship,,,
+topic:computational and text analysis methods,topic,Computational and Text Analysis Methods,,,
+paper:https://openalex.org/W2022767269,paper,Acquiring formulaic language: A computational model,2014.0,https://doi.org/10.1075/ml.9.3.03mcc,reference-entry
+paper:https://openalex.org/W7252982655,paper,"RESEARCH TRENDS IN LANGUAGE, LITERATURE, AND LINGUISTICS",2026.0,https://doi.org/10.58532/nbennurv6b3629,book
+topic:linguistic research and analysis,topic,Linguistic research and analysis,,,
+topic:language and culture,topic,Language and Culture,,,
+paper:https://openalex.org/W1512054282,paper,Locality principles and the acquisition of syntactic knowledge,1982.0,,dissertation
+paper:https://openalex.org/W1984586950,paper,Advances in the computational study of language acquisition,1996.0,https://doi.org/10.1016/s0010-0277(96)00779-2,review
+paper:https://openalex.org/W2111064506,paper,Second‐Language Acquisition and the Computational Paradigm,1989.0,https://doi.org/10.1111/j.1467-1770.1989.tb00902.x,article
+paper:https://openalex.org/W4225557941,paper,Computational linguistics and natural language processing,2022.0,https://doi.org/10.4324/9781315158945-27,book-chapter
+topic:translation studies and practices,topic,Translation Studies and Practices,,,
+paper:https://openalex.org/W192890577,paper,A Computational Model of First Language Acquisition,1990.0,https://doi.org/10.1142/1036,book
+paper:https://openalex.org/W1540596022,paper,Language acquisition : core readings,1993.0,,book
+paper:https://openalex.org/W2611937086,paper,Computational and Emotional Linguistic Distance and Language Learning,2017.0,https://doi.org/10.1007/978-981-10-3226-4_6,book-chapter
+topic:sentiment analysis and opinion mining,topic,Sentiment Analysis and Opinion Mining,,,
+paper:https://openalex.org/W7154084497,paper,Corpus Linguistics and Computational Approaches to Second Language Pragmatics: Insights for Applied Linguistics,2024.0,https://doi.org/10.24113/ijohmn.v10i4.355,article
+topic:linguistics and language analysis,topic,Linguistics and Language Analysis,,,
+topic:discourse analysis in language studies,topic,Discourse Analysis in Language Studies,,,
+paper:https://openalex.org/W2122035802,paper,PARAMETER SETTING IN LANGUAGE ACQUISITION,2005.0,https://doi.org/10.1017/s0272263105210057,article
+paper:https://openalex.org/W4300988206,paper,The Acquisition of Syntactic Knowledge,1985.0,https://doi.org/10.7551/mitpress/1074.001.0001,book
+paper:https://openalex.org/W7213489620,paper,Linguistics and Applied Linguistics,2019.0,,article
+paper:https://openalex.org/W2299884306,paper,Achievements of AI in Linguistics,2010.0,,article
+paper:https://openalex.org/W2132244529,paper,Human-robot interaction: developing trust in robots,2012.0,https://doi.org/10.1145/2157689.2157709,conference-paper
+topic:social robot interaction and hri,topic,Social Robot Interaction and HRI,,,
+topic:ai in service interactions,topic,AI in Service Interactions,,,
+paper:https://openalex.org/W3141134014,paper,Human-robot interaction: Developing trust in robots,2012.0,,article
+paper:https://openalex.org/W3033675596,paper,Human-robot interaction: Conceptualising trust in frontline teams through LEGO® Serious Play®,2020.0,https://doi.org/10.1016/j.tmp.2020.100692,article
+topic:hospitality and tourism education,topic,Hospitality and Tourism Education,,,
+paper:https://openalex.org/W7203792421,paper,Investigating the Validity of Augmented Reality Simulations for Human-Robot Interaction through Trust,2026.0,https://doi.org/10.1145/3820253.3820273,conference-paper
+topic:augmented reality applications,topic,Augmented Reality Applications,,,
+paper:https://openalex.org/W3156635368,paper,The role of successful human-robot interaction on trust -- Findings of an experiment with an autonomous cooperative robot,2021.0,https://doi.org/10.48550/arxiv.2104.06863,preprint
+topic:robot manipulation and learning,topic,Robot Manipulation and Learning,,,
+paper:https://openalex.org/W2743723307,paper,The Role of Trust in Human-Robot Interaction,2018.0,https://doi.org/10.1007/978-3-319-64816-3_8,book-chapter
+paper:https://openalex.org/W2972429262,paper,"The effect of human-robot interaction on trust, situational awareness, and performance in drone clearing operations",2019.0,https://doi.org/10.1504/ijhfe.2019.102294,article
+topic:teleoperation and haptic systems,topic,Teleoperation and Haptic Systems,,,
+paper:https://openalex.org/W1984152835,paper,You Want Me to Trust a ROBOT? The Development of a Human–Robot Interaction Trust Scale,2012.0,https://doi.org/10.1007/s12369-012-0144-0,article
+paper:https://openalex.org/W2135907989,paper,A Meta-Analysis of Factors Affecting Trust in Human-Robot Interaction,2011.0,https://doi.org/10.1177/0018720811417254,review
+paper:https://openalex.org/W4404853721,paper,A Systematic Review of Trust Assessments in Human–Robot Interaction,2025.0,https://doi.org/10.1145/3706123,review
+paper:https://openalex.org/W3009894005,paper,Effects of Anthropomorphism and Accountability on Trust in Human Robot Interaction,2020.0,https://doi.org/10.1145/3319502.3374839,conference-paper
+paper:https://openalex.org/W3105921989,paper,Modeling Trust in Human-Robot Interaction: A Survey,2020.0,https://doi.org/10.1007/978-3-030-62056-1_44,conference-paper
+paper:https://openalex.org/W3165413239,paper,A Review on Trust in Human-Robot Interaction,2021.0,https://doi.org/10.48550/arxiv.2105.10045,preprint
+paper:https://openalex.org/W2470650155,paper,Measuring Trust in Human Robot Interactions: Development of the “Trust Perception Scale-HRI”,2016.0,https://doi.org/10.1007/978-1-4899-7668-0_10,book-chapter
+paper:https://openalex.org/W2767238955,paper,"Human–robot collaboration in industrial applications: Safety, interaction and trust",2017.0,https://doi.org/10.1177/1729881417716010,article
+paper:https://openalex.org/W1990739475,paper,The influence of modality and transparency on trust in human-robot interaction,2014.0,https://doi.org/10.1109/cogsima.2014.6816556,conference-paper
+paper:https://openalex.org/W3158476941,paper,Promises and trust in human–robot interaction,2021.0,https://doi.org/10.1038/s41598-021-88622-9,article
+paper:https://openalex.org/W2794893729,paper,Trust in human-robot interactions,2017.0,https://doi.org/10.1109/informatics.2017.8327249,conference-paper
+paper:https://openalex.org/W2969622979,paper,Multi-task trust transfer for human–robot interaction,2019.0,https://doi.org/10.1177/0278364919866905,article
+paper:https://openalex.org/W4205928276,paper,Human-robot interaction: the impact of robotic aesthetics on anticipated human trust,2022.0,https://doi.org/10.7717/peerj-cs.837,article
+paper:https://openalex.org/W3110798165,paper,Trust: Recent concepts and evaluations in human-robot interaction,2020.0,https://doi.org/10.1016/b978-0-12-819472-0.00002-2,book-chapter
+paper:https://openalex.org/W4231554124,paper,Trust and Human–Robot Interactions,2017.0,https://doi.org/10.1093/oso/9780190652951.003.0010,book
+topic:literary and philosophical studies,topic,Literary and Philosophical Studies,,,
+paper:https://openalex.org/W2766435501,paper,Trust and Prior Experience in Human-Robot Interaction,2017.0,https://doi.org/10.1177/1541931213601934,article
+paper:https://openalex.org/W2017742123,paper,Effects of blame on trust in human robot interaction,2014.0,https://doi.org/10.1109/roman.2014.6926359,conference-paper
+paper:https://openalex.org/W4253015732,paper,Trust in Human-Robot Interaction,2020.0,https://doi.org/10.1016/c2018-0-04443-6,book
+paper:https://openalex.org/W3094411021,paper,When Would You Trust a Robot? A Study on Trust and Theory of Mind in Human-Robot Interactions,2020.0,https://doi.org/10.1109/ro-man47096.2020.9223551,conference-paper
+paper:https://openalex.org/W2332486810,paper,The role of trust and relationships in human-robot social interaction,2009.0,,dissertation
+paper:https://openalex.org/W4416915684,paper,Trust(worthiness) Issues with Trust in Human–Robot Interaction,2026.0,https://doi.org/10.1145/3778865,article
+paper:https://openalex.org/W2907406960,paper,The Relationship Between Trust and Use Choice in Human-Robot Interaction,2019.0,https://doi.org/10.1177/0018720818816838,article
+paper:https://openalex.org/W2290280890,paper,Modeling trust to improve human-robot interaction,2012.0,,article
+paper:https://openalex.org/W2619383789,paper,Multimodal Machine Learning: A Survey and Taxonomy,2018.0,https://doi.org/10.1109/tpami.2018.2798607,article
+topic:multisensory perception and integration,topic,Multisensory perception and integration,,,
+topic:domain adaptation and few-shot learning,topic,Domain Adaptation and Few-Shot Learning,,,
+paper:https://openalex.org/W4402536012,paper,Review of multimodal machine learning approaches in healthcare,2024.0,https://doi.org/10.1016/j.inffus.2024.102690,article
+paper:https://openalex.org/W4308885870,paper,Multimodal machine learning in precision health: A scoping review,2022.0,https://doi.org/10.1038/s41746-022-00712-8,review
+paper:https://openalex.org/W4394606408,paper,"Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions",2024.0,https://doi.org/10.1145/3656580,article
+paper:https://openalex.org/W4287887501,paper,Tutorial on Multimodal Machine Learning,2022.0,https://doi.org/10.18653/v1/2022.naacl-tutorials.5,conference-paper
+paper:https://openalex.org/W2899246880,paper,Multimodal Machine Learning for Automated ICD Coding,2019.0,https://doi.org/10.48550/arxiv.1810.13348,conference-paper
+topic:medical coding and health information,topic,Medical Coding and Health Information,,,
+paper:https://openalex.org/W4406416278,paper,Automated Ensemble Multimodal Machine Learning for Healthcare,2025.0,https://doi.org/10.1109/jbhi.2025.3530156,article
+paper:https://openalex.org/W4323519812,paper,A review on multimodal machine learning in medical diagnostics,2023.0,https://doi.org/10.3934/mbe.2023382,review
+topic:ecg monitoring and analysis,topic,ECG Monitoring and Analysis,,,
+paper:https://openalex.org/W2896766043,paper,Challenges and applications in multimodal machine learning,2018.0,https://doi.org/10.1145/3107990.3107993,book-chapter
+topic:speech and audio processing,topic,Speech and Audio Processing,,,
+paper:https://openalex.org/W3199271201,paper,Label distribution for multimodal machine learning,2021.0,https://doi.org/10.1007/s11704-021-0611-6,article
+paper:https://openalex.org/W4391591086,paper,Review of Multimodal Machine Learning Approaches in Healthcare,2024.0,https://doi.org/10.2139/ssrn.4736389,preprint
+paper:https://openalex.org/W3186330662,paper,Multimodal Machine Learning for Credit Modeling,2021.0,https://doi.org/10.1109/compsac51774.2021.00262,conference-paper
+topic:financial distress and bankruptcy prediction,topic,Financial Distress and Bankruptcy Prediction,,,
+topic:credit risk and financial regulations,topic,Credit Risk and Financial Regulations,,,
+topic:stock market forecasting methods,topic,Stock Market Forecasting Methods,,,
+paper:https://openalex.org/W3105826485,paper,Hurricane Forecasting: A Novel Multimodal Machine Learning Framework,2022.0,https://doi.org/10.1175/waf-d-21-0091.1,article
+topic:tropical and extratropical cyclones research,topic,Tropical and Extratropical Cyclones Research,,,
+topic:meteorological phenomena and simulations,topic,Meteorological Phenomena and Simulations,,,
+topic:oceanographic and atmospheric processes,topic,Oceanographic and Atmospheric Processes,,,
+field:earth and planetary sciences,field,Earth and Planetary Sciences,,,
+paper:https://openalex.org/W4380551887,paper,Modality Influence in Multimodal Machine Learning,2023.0,https://doi.org/10.48550/arxiv.2306.06476,preprint
+topic:hate speech and cyberbullying detection,topic,Hate Speech and Cyberbullying Detection,,,
+paper:https://openalex.org/W4403490486,paper,Overview of Multimodal Machine Learning,2025.0,https://doi.org/10.1145/3701031,article
+paper:https://openalex.org/W2742097923,paper,"Multimodal Machine Learning: Integrating Language, Vision and Speech",2017.0,https://doi.org/10.18653/v1/p17-5002,conference-abstract
+paper:https://openalex.org/W4401795618,paper,Multimodal Machine Learning for Stroke Prognosis and Diagnosis: A Systematic Review,2024.0,https://doi.org/10.1109/jbhi.2024.3448238,review
+topic:acute ischemic stroke management,topic,Acute Ischemic Stroke Management,,,
+field:health professions,field,Health Professions,,,
+paper:https://openalex.org/W4395037541,paper,Multimodal Machine Learning in Image-Based and Clinical Biomedicine: Survey and Prospects,2024.0,https://doi.org/10.1007/s11263-024-02032-8,article
+topic:radiomics and machine learning in medical imaging,topic,Radiomics and Machine Learning in Medical Imaging,,,
+paper:https://openalex.org/W4361009208,paper,Reviewing Multimodal Machine Learning and Its Use in Cardiovascular Diseases Detection,2023.0,https://doi.org/10.3390/electronics12071558,review
+paper:https://openalex.org/W3121968285,paper,A survey of multimodal machine learning,2020.0,https://doi.org/10.13374/j.issn2095-9389.2019.03.21.003,article
+topic:advanced image and video retrieval techniques,topic,Advanced Image and Video Retrieval Techniques,,,
+paper:https://openalex.org/W4387446650,paper,"Tutorial on Multimodal Machine Learning: Principles, Challenges, and Open Questions",2023.0,https://doi.org/10.1145/3610661.3617602,conference-paper
+paper:https://openalex.org/W4405003254,paper,A multimodal machine learning model for the stratification of breast cancer risk,2024.0,https://doi.org/10.1038/s41551-024-01302-7,article
+topic:ai in cancer detection,topic,AI in cancer detection,,,
+topic:digital radiography and breast imaging,topic,Digital Radiography and Breast Imaging,,,
+paper:https://openalex.org/W3207941483,paper,Bias and Fairness in Multimodal Machine Learning: A Case Study of Automated Video Interviews,2021.0,https://doi.org/10.1145/3462244.3479897,conference-paper
+"topic:names, identity, and discrimination research",topic,"Names, Identity, and Discrimination Research",,,
+paper:https://openalex.org/W4389483765,paper,Multimodal Machine Learning for Mental Disorder Detection:A Scoping Review,2023.0,https://doi.org/10.1016/j.procs.2023.10.134,conference-paper
+topic:mental health via writing,topic,Mental Health via Writing,,,
+paper:https://openalex.org/W7104840017,paper,Distributionally Robust Multimodal Machine Learning,2025.0,https://doi.org/10.48550/arxiv.2511.05716,preprint
+topic:stochastic gradient optimization techniques,topic,Stochastic Gradient Optimization Techniques,,,
+paper:https://openalex.org/W7117159343,paper,Sensing in Smart Cities: A Multimodal Machine Learning Perspective,2025.0,https://doi.org/10.3390/smartcities9010003,review
+topic:smart cities and technologies,topic,Smart Cities and Technologies,,,
+topic:context-aware activity recognition systems,topic,Context-Aware Activity Recognition Systems,,,
+paper:https://openalex.org/W4319777762,paper,"A Systematic Literature Review on Multimodal Machine Learning: Applications, Challenges, Gaps and Future Directions",2023.0,https://doi.org/10.1109/access.2023.3243854,review
+topic:advanced image fusion techniques,topic,Advanced Image Fusion Techniques,,,
+paper:https://openalex.org/W4318718898,paper,Global Flood Prediction: a Multimodal Machine Learning Approach,2023.0,https://doi.org/10.48550/arxiv.2301.12548,preprint
+topic:flood risk assessment and management,topic,Flood Risk Assessment and Management,,,
+topic:hydrological forecasting using ai,topic,Hydrological Forecasting Using AI,,,
+topic:energy and environmental systems,topic,Energy and Environmental Systems,,,
+field:environmental science,field,Environmental Science,,,
+paper:https://openalex.org/W4411446583,paper,Multimodal Machine Learning for Real Estate Appraisal: A Comprehensive Survey,2025.0,https://doi.org/10.1007/978-981-96-8183-9_26,conference-paper
+topic:housing market and economics,topic,Housing Market and Economics,,,
+topic:urban planning and valuation,topic,Urban Planning and Valuation,,,
+paper:https://openalex.org/W7143512276,paper,Multimodal Machine Learning Approaches in Predictive Healthcare Analytics: A Comprehensive Survey,2026.0,https://doi.org/10.1007/s11831-026-10560-4,review
+paper:https://openalex.org/W7239587030,paper,Knowledge Graphs for Explainable Scientific Discovery,2025.0,,conference-paper
+topic:semantic web and ontologies,topic,Semantic Web and Ontologies,,,
+topic:scientific computing and data management,topic,Scientific Computing and Data Management,,,
+paper:https://openalex.org/W4405812714,paper,On the role of knowledge graphs in AI-based scientific discovery,2024.0,https://doi.org/10.1016/j.websem.2024.100854,article
+topic:advanced graph neural networks,topic,Advanced Graph Neural Networks,,,
+paper:https://openalex.org/W3044799436,paper,COVID-19 Knowledge Graph: Accelerating Information Retrieval and Discovery for Scientific Literature,2020.0,https://doi.org/10.18653/v1/2020.knlp-1.1,conference-paper
+topic:biomedical text mining and ontologies,topic,Biomedical Text Mining and Ontologies,,,
+paper:https://openalex.org/W4401722919,paper,"Accelerating scientific discovery with generative knowledge extraction, graph-based representation, and multimodal intelligent graph reasoning",2024.0,https://doi.org/10.1088/2632-2153/ad7228,article
+topic:complex network analysis techniques,topic,Complex Network Analysis Techniques,,,
+paper:https://openalex.org/W4416960681,paper,HypoChainer: A Collaborative System Combining LLMs and Knowledge Graphs for Hypothesis-Driven Scientific Discovery,2025.0,https://doi.org/10.1109/tvcg.2025.3633887,article
+topic:data visualization and analytics,topic,Data Visualization and Analytics,,,
+paper:https://openalex.org/W3212232262,paper,Scientific evidence based rare disease research discovery with research funding data in knowledge graph,2021.0,https://doi.org/10.1186/s13023-021-02120-9,article
+topic:genomics and rare diseases,topic,Genomics and Rare Diseases,,,
+paper:https://openalex.org/W4405613039,paper,Enhancing foundation models for scientific discovery via multimodal knowledge graph representations,2024.0,https://doi.org/10.1016/j.websem.2024.100845,article
+paper:https://openalex.org/W7212418808,paper,The Polar Science Knowledge Graph: A Scientific Index for Cross-Platform Data Discovery,2026.0,https://doi.org/10.22541/essoar.15005050/v2,preprint
+topic:research data management practices,topic,Research Data Management Practices,,,
+topic:library science and information systems,topic,Library Science and Information Systems,,,
+paper:https://openalex.org/W4413799855,paper,Knowledge Graphs & Transformers for Hypothesis Generation: Accelerating Scientific Discovery in the Era of Artificial Intelligence,2025.0,https://doi.org/10.5463/thesis.1268,dissertation
+paper:https://openalex.org/W4399356469,paper,Knowledge Graph in Astronomical Research with Large Language Models: Quantifying Driving Forces in Interdisciplinary Scientific Discovery,2024.0,https://doi.org/10.48550/arxiv.2406.01391,preprint
+topic:scientometrics and bibliometrics research,topic,scientometrics and bibliometrics research,,,
+"topic:astronomical observation, astrometry and optical position sensing",topic,"Astronomical Observation, Astrometry and Optical Position Sensing",,,
+topic:interdisciplinary research and collaboration,topic,Interdisciplinary Research and Collaboration,,,
+paper:https://openalex.org/W7239663859,paper,Enhancing Scientific Discovery and Decision-Making: A Knowledge Graph-based Research Support System,2024.0,,conference-paper
+paper:https://openalex.org/W7236959999,paper,Knowledge Graph-Enhanced Retrieval-Augmented Generation for Resolving Conflicting Evidence in Scientific Literature and Biomedical Knowledge Discovery,2026.0,,article
+paper:https://openalex.org/W3119851027,paper,Network graph representation of COVID-19 scientific publications to aid knowledge discovery,2021.0,https://doi.org/10.1136/bmjhci-2020-100254,article
+topic:academic publishing and open access,topic,Academic Publishing and Open Access,,,
+paper:https://openalex.org/W4412756801,paper,Semantically-Linked Ontological Knowledge Extraction Graph For Domain-Specific Knowledge Discovery In Scientific Literature,2025.0,https://doi.org/10.26434/chemrxiv-2025-4pk4w,preprint
+topic:advanced text analysis techniques,topic,Advanced Text Analysis Techniques,,,
+paper:https://openalex.org/W7226885706,paper,"An Autonomous Scientific Discovery Platform Using AI Agents, Knowledge Graphs, and Reproducible Data Pipelines",2024.0,https://doi.org/10.66838/ma.234,article
+paper:https://openalex.org/W7207636859,paper,HyGRAIL: Cost-Aware and Evidence-Grounded Scientific Hypothesis Discovery over Knowledge Graphs,2026.0,https://doi.org/10.48550/arxiv.2609.02056,preprint
+paper:https://openalex.org/W2583718094,paper,Constellation: A science graph network for scalable data and knowledge discovery in extreme-scale scientific collaborations,2016.0,https://doi.org/10.1109/bigdata.2016.7840959,conference-paper
+topic:distributed and parallel computing systems,topic,Distributed and Parallel Computing Systems,,,
+topic:graph theory and algorithms,topic,Graph Theory and Algorithms,,,
+paper:https://openalex.org/W7208760306,paper,A Knowledge Graph-Based Pipeline for Literature-Based Discovery in Scientific Research: A Machine Learning Pilot Study,2026.0,https://doi.org/10.58830/ozgur.pub1403.c5641,book-chapter
+paper:https://openalex.org/W4414857764,paper,An AI Pipeline for Scientific Literacy and Discovery: a Demonstration of Perspicacité-AI Integration with Knowledge Graphs,2025.0,,conference-paper
+topic:academic writing and publishing,topic,Academic Writing and Publishing,,,
+topic:library services and librarianship,topic,Library Services and Librarianship,,,
+paper:https://openalex.org/W7133723396,paper,Bridging data and discovery: a survey on knowledge graphs in AI for science,2026.0,https://doi.org/10.1093/nsr/nwag140,review
+paper:https://openalex.org/W4405599065,paper,SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,2024.0,https://doi.org/10.1002/adma.202413523,article
+topic:diverse interdisciplinary research innovations,topic,Diverse Interdisciplinary Research Innovations,,,
+paper:https://openalex.org/W7205588234,paper,Knowledge Representations for Scientific Discovery,2025.0,,dissertation
+topic:bioinformatics and genomic networks,topic,Bioinformatics and Genomic Networks,,,
+paper:https://openalex.org/W4411149009,paper,In Situ Graph Reasoning and Knowledge Expansion Using Graph‐PRefLexOR,2025.0,https://doi.org/10.1002/aidi.202500006,article
+paper:https://openalex.org/W4398762215,paper,"Knowledge Graphs for the Life Sciences: Recent Developments, Challenges and Opportunities",2023.0,https://doi.org/10.4230/tgdk.1.1.5,article
+paper:https://openalex.org/W4392539611,paper,AceMap: Knowledge Discovery through Academic Graph,2024.0,https://doi.org/10.48550/arxiv.2403.02576,preprint
+paper:https://openalex.org/W3010336026,paper,Knowledge Graphs,2021.0,https://doi.org/10.1145/3447772,article
+paper:https://openalex.org/W4293262027,paper,"Sci-K 2022 - International Workshop on Scientific Knowledge: Representation, Discovery, and Assessment",2022.0,https://doi.org/10.1145/3487553.3524883,conference-paper
+paper:https://openalex.org/W4391897357,paper,MatKG: An autonomously generated knowledge graph in Material Science,2024.0,https://doi.org/10.1038/s41597-024-03039-z,data-paper
+paper:https://openalex.org/W7128473602,paper,Research on the Application of Knowledge Graph Technology in the Discovery of Crop Gene Knowledge,2026.0,https://doi.org/10.1007/978-981-96-8252-2_16,book-chapter
+paper:https://openalex.org/W3092040302,paper,Knowledge Detection and Discovery using Semantic Graph Embeddings on Large Knowledge Graphs generated on Text Mining Results,2020.0,https://doi.org/10.15439/2020f36,conference-paper
+paper:https://openalex.org/W7220270161,paper,A Block-Based Learning Model for Teaching Swarm Intelligence and Bio-Inspired Optimization Algorithms in Elementary and Secondary Education Through an Artificial Fish Swarm Optimization–Inspired Computational Environment,2026.0,,article
+topic:teaching and learning programming,topic,Teaching and Learning Programming,,,
+topic:educational robotics and engineering,topic,Educational Robotics and Engineering,,,
+topic:metaheuristic optimization algorithms research,topic,Metaheuristic Optimization Algorithms Research,,,
+paper:https://openalex.org/W4399426902,paper,Harnessing Bio-Inspired Optimization and Swarm Intelligence for Energy-Aware TinyML in IoT,2024.0,https://doi.org/10.1109/icict60155.2024.10544922,conference-paper
+topic:iot and edge/fog computing,topic,IoT and Edge/Fog Computing,,,
+topic:internet of things and ai,topic,Internet of Things and AI,,,
+paper:https://openalex.org/W4417052404,paper,Swarm Intelligence-Based Image Reconstruction: A Bio-Inspired Optimization Framework,2025.0,https://doi.org/10.1109/cises66934.2025.11265638,conference-paper
+topic:advanced image processing techniques,topic,Advanced Image Processing Techniques,,,
+topic:image and signal denoising methods,topic,Image and Signal Denoising Methods,,,
+paper:https://openalex.org/W4408048390,paper,Swarm Intelligence-Based Bio Inspired Algorithm for Patch Antenna Optimization,2024.0,https://doi.org/10.1109/icraset63057.2024.10894828,conference-paper
+topic:antenna design and optimization,topic,Antenna Design and Optimization,,,
+topic:antenna design and analysis,topic,Antenna Design and Analysis,,,
+paper:https://openalex.org/W7172314818,paper,Chaotic Regulation of Exploration and Exploitation in Bio-Inspired Swarm Intelligence for Combinatorial Optimization,2026.0,https://doi.org/10.3390/biomimetics11080540,article
+topic:modular robots and swarm intelligence,topic,Modular Robots and Swarm Intelligence,,,
+topic:artificial immune systems applications,topic,Artificial Immune Systems Applications,,,
+paper:https://openalex.org/W4416922803,paper,Bio-Inspired Swarm Intelligence for Adaptive Route Optimization in Dynamic Environments,2025.0,https://doi.org/10.1109/icetci67340.2025.11257904,conference-paper
+topic:vehicle routing optimization methods,topic,Vehicle Routing Optimization Methods,,,
+paper:https://openalex.org/W4367625632,paper,Bio-Inspired Swarm Intelligence Optimization Algorithm-Aided Hybrid TDOA/AOA-Based Localization,2023.0,https://doi.org/10.3390/biomimetics8020186,article
+topic:indoor and outdoor localization technologies,topic,Indoor and Outdoor Localization Technologies,,,
+topic:direction-of-arrival estimation techniques,topic,Direction-of-Arrival Estimation Techniques,,,
+paper:https://openalex.org/W7123366071,paper,Bio-Inspired Swarm Intelligence for Optimized Energy-Efficient Computing in Smart IoT Ecosystems,2025.0,https://doi.org/10.1109/icsecs65227.2025.11279170,conference-paper
+topic:energy efficiency in computing,topic,Energy Efficiency in Computing,,,
+paper:https://openalex.org/W7127136564,paper,Bio-Inspired Swarm Intelligence Approaches to Wireless Sensor Network Optimization: Innovations and Applications,2025.0,https://doi.org/10.1109/icaaid68975.2025.11358151,conference-paper
+topic:energy efficient wireless sensor networks,topic,Energy Efficient Wireless Sensor Networks,,,
+paper:https://openalex.org/W2500651746,paper,Swarm Intelligence and Bio-Inspired Computation,2013.0,https://doi.org/10.1016/b978-0-12-405163-8.00001-6,book-chapter
+topic:distributed control multi-agent systems,topic,Distributed Control Multi-Agent Systems,,,
+paper:https://openalex.org/W4408055758,paper,Bio-inspired swarm intelligence for enhanced real-time aerial tracking: integrating whale optimization and grey wolf optimizer algorithms,2025.0,https://doi.org/10.1007/s44163-025-00237-5,article
+topic:video surveillance and tracking methods,topic,Video Surveillance and Tracking Methods,,,
+paper:https://openalex.org/W1849730171,paper,A New Bio-inspired Algorithm: Chicken Swarm Optimization,2014.0,https://doi.org/10.1007/978-3-319-11857-4_10,conference-paper
+paper:https://openalex.org/W7125811977,paper,Optimization of Aircraft Control Stick Force Using Bio-Inspired Swarm Intelligence Algorithms,2026.0,https://doi.org/10.2514/1.c038540,article
+topic:aerospace and aviation technology,topic,Aerospace and Aviation Technology,,,
+topic:aerospace engineering and applications,topic,Aerospace Engineering and Applications,,,
+paper:https://openalex.org/W7225748222,paper,Adaptive Bio-Inspired Intelligence: Integrating Swarm Optimization and Deep Reinforcement Learning for Distributed Network Optimization,2026.0,https://doi.org/10.1109/icriset69660.2026.11758977,conference-paper
+topic:software-defined networks and 5g,topic,Software-Defined Networks and 5G,,,
+paper:https://openalex.org/W4401841172,paper,"Introducing Artificial Intelligence (AI), Swarm Intelligence (SI) and Bio-Inspired Algorithms Concepts to Elementary and Secondary (K-12) Education Using Block-Based Programming Environments: A Simplified Simulation Inspired by Artificial Fish Swarm Optimization Algorithm (AFSO)",2024.0,https://doi.org/10.24018/ejai.2024.3.3.42,article
+paper:https://openalex.org/W7155173135,paper,LExNet: A bio-inspired lightweight ensemble model for breast cancer classification using hybrid autoencoder and swarm intelligence optimization,2026.0,https://doi.org/10.1177/20552076261435030,article
+topic:digital imaging for blood diseases,topic,Digital Imaging for Blood Diseases,,,
+paper:https://openalex.org/W4315490117,paper,Swarm Intelligence Research: From Bio-inspired Single-population Swarm Intelligence to Human-machine Hybrid Swarm Intelligence,2023.0,https://doi.org/10.1007/s11633-022-1367-7,article
+paper:https://openalex.org/W3194627252,paper,A prescription of methodological guidelines for comparing bio-inspired optimization algorithms,2021.0,https://doi.org/10.1016/j.swevo.2021.100973,article
+topic:simulation techniques and applications,topic,Simulation Techniques and Applications,,,
+topic:advanced multi-objective optimization algorithms,topic,Advanced Multi-Objective Optimization Algorithms,,,
+paper:https://openalex.org/W2110345519,paper,"On Swarm Intelligence Inspired Self-Organized Networking: Its Bionic Mechanisms, Designing Principles and Optimization Approaches",2013.0,https://doi.org/10.1109/surv.2013.062613.00014,article
+paper:https://openalex.org/W4411025551,paper,Bio-Inspired Evolutionary and Swarm Optimization Algorithms,2025.0,https://doi.org/10.1201/9781003492788-1,book-chapter
+paper:https://openalex.org/W4399431408,paper,Swarm intelligence-based bio-inspired algorithms,2024.0,https://doi.org/10.1145/3643915.3644086,conference-paper
+topic:advanced software engineering methodologies,topic,Advanced Software Engineering Methodologies,,,
+paper:https://openalex.org/W2765311105,paper,Bio-Inspired Computation and Optimization,2015.0,https://doi.org/10.1016/b978-0-12-801538-4.00001-x,book-chapter
+paper:https://openalex.org/W1988225442,paper,Bio-Inspired Optimization of Sustainable Energy Systems: A Review,2013.0,https://doi.org/10.1155/2013/354523,review
+topic:optimal power flow distribution,topic,Optimal Power Flow Distribution,,,
+topic:electric power system optimization,topic,Electric Power System Optimization,,,
+paper:https://openalex.org/W2907072946,paper,"A Review Study of Modified Swarm Intelligence: Particle Swarm Optimization, Firefly, Bat and Gray Wolf Optimizer Algorithms",2019.0,https://doi.org/10.2174/2213275912666190101120202,article
+paper:https://openalex.org/W2482488970,paper,"Swarm Intelligence in Solving Bio-Inspired Computing Problems: Reviews, Perspectives, and Challenges",2015.0,https://doi.org/10.4018/978-1-4666-8291-7.ch003,book-chapter
+paper:https://openalex.org/W2757821154,paper,A bio-inspired swarm intelligence technique for social aware cognitive radio handovers,2017.0,https://doi.org/10.1016/j.compeleceng.2017.09.016,article
+topic:cognitive radio networks and spectrum sensing,topic,Cognitive Radio Networks and Spectrum Sensing,,,
+"topic:ipv6, mobility, handover, networks, security",topic,"IPv6, Mobility, Handover, Networks, Security",,,
+topic:wireless communication networks research,topic,Wireless Communication Networks Research,,,
+paper:https://openalex.org/W4229607224,paper,"Swarm Intelligence in Solving Bio-Inspired Computing Problems: Reviews, Perspectives, and Challenges",2016.0,https://doi.org/10.4018/978-1-5225-0788-8.ch005,book-chapter
+paper:https://openalex.org/W2526703161,paper,A Swarm Intelligence Algorithm Inspired by Twitter,2016.0,https://doi.org/10.1007/978-3-319-46675-0_38,conference-paper
+paper:https://openalex.org/W4387606745,paper,Bio‐Inspired Cybernetical Intelligence,2023.0,https://doi.org/10.1002/9781394217519.ch9,book-chapter
+paper:https://openalex.org/W3027498476,paper,Review and Classification of Bio-inspired Algorithms and Their Applications,2020.0,https://doi.org/10.1007/s42235-020-0049-9,article
+paper:https://openalex.org/W4413953772,paper,Machine Learning-Based Climate Prediction in Indonesia: A Baseline Experiment,2025.0,https://doi.org/10.14569/ijacsa.2025.0160877,article
+topic:data mining and machine learning applications,topic,Data Mining and Machine Learning Applications,,,
+paper:https://openalex.org/W4414550887,paper,Harnessing Machine Learning for Climate Prediction: Evaluating the Efficacy of Random Forest and XGBoost Models,2025.0,https://doi.org/10.1007/978-3-031-93335-6_4,book-chapter
+topic:climate variability and models,topic,Climate variability and models,,,
+topic:climate change and environmental impact,topic,Climate Change and Environmental Impact,,,
+paper:https://openalex.org/W7104672216,paper,A Case Study on Targeting a Practically Simple Pre-training Method to Enhance Machine Learning-based Climate Prediction Models,2025.0,https://doi.org/10.5281/zenodo.17568410,dataset
+paper:https://openalex.org/W4416231507,paper,A Case Study on Targeting a Practically Simple Pre-Training Method to Enhance Machine Learning-Based Climate Prediction Models,2025.0,https://doi.org/10.20944/preprints202511.0988.v1,preprint
+paper:https://openalex.org/W4206973253,paper,Machine Learning in Weather Prediction and Climate Analyses—Applications and Perspectives,2022.0,https://doi.org/10.3390/atmos13020180,article
+paper:https://openalex.org/W4402469026,paper,Interpretable machine learning for weather and climate prediction: A review,2024.0,https://doi.org/10.1016/j.atmosenv.2024.120797,review
+paper:https://openalex.org/W7250265697,paper,Machine Learning Algorithms for Climate Prediction,2026.0,https://doi.org/10.2174/9798898818852126010005,book-chapter
+paper:https://openalex.org/W3120155159,paper,Prediction of malaria incidence using climate variability and machine learning,2021.0,https://doi.org/10.1016/j.imu.2020.100508,article
+topic:malaria research and control,topic,Malaria Research and Control,,,
+topic:climate change and health impacts,topic,Climate Change and Health Impacts,,,
+topic:mosquito-borne diseases and control,topic,Mosquito-borne diseases and control,,,
+paper:https://openalex.org/W7163735496,paper,AN INTELLIGENT SYSTEM FOR CLIMATE CHANGE PREDICTION BASED ON MACHINE LEARNING,2026.0,https://doi.org/10.5281/zenodo.20569662,article
+paper:https://openalex.org/W3087070249,paper,Integrated phenology and climate in rice yields prediction using machine learning methods,2020.0,https://doi.org/10.1016/j.ecolind.2020.106935,article
+topic:climate change impacts on agriculture,topic,Climate change impacts on agriculture,,,
+topic:rice cultivation and yield improvement,topic,Rice Cultivation and Yield Improvement,,,
+topic:smart agriculture and ai,topic,Smart Agriculture and AI,,,
+paper:https://openalex.org/W3173345453,paper,Machine Learning for Climate Precipitation Prediction Modeling over South America,2021.0,https://doi.org/10.3390/rs13132468,article
+paper:https://openalex.org/W4410377434,paper,CLIMATE INFORMATICS: CLIMATE PREDICTION AND MACHINE LEARNING,2025.0,https://doi.org/10.51193/ijaer.2025.11208,article
+paper:https://openalex.org/W2801390916,paper,Machine Learning Predictions of a Multiresolution Climate Model Ensemble,2018.0,https://doi.org/10.1029/2018gl077049,article
+topic:climate change and geoengineering,topic,Climate Change and Geoengineering,,,
+paper:https://openalex.org/W4313641523,paper,Soybean yield prediction by machine learning and climate,2023.0,https://doi.org/10.1007/s00704-022-04341-9,article
+topic:remote sensing in agriculture,topic,Remote Sensing in Agriculture,,,
+paper:https://openalex.org/W2261059026,paper,ClimateLearn: A machine-learning approach for climate prediction using network measures,2016.0,https://doi.org/10.5194/gmd-2015-273,preprint
+topic:ecosystem dynamics and resilience,topic,Ecosystem dynamics and resilience,,,
+paper:https://openalex.org/W4407592190,paper,Rainfall and Climate prediction Using Machine Learning,2025.0,https://doi.org/10.35629/5252-0702130133,article
+paper:https://openalex.org/W7133232212,paper,Machine Learning Models in Climate Prediction and Adaptation Planning within Niger: A Review,2006.0,https://doi.org/10.5281/zenodo.18831239,article
+paper:https://openalex.org/W2891765392,paper,Machine learning methods for crop yield prediction and climate change impact assessment in agriculture,2018.0,https://doi.org/10.1088/1748-9326/aae159,article
+paper:https://openalex.org/W7134039299,paper,Machine Learning Models in Climate Prediction and Adaptation Planning in Tanzania,2009.0,https://doi.org/10.5281/zenodo.18896174,article
+paper:https://openalex.org/W3159574193,paper,Solar Radiation Prediction Using Different Machine Learning Algorithms and Implications for Extreme Climate Events,2021.0,https://doi.org/10.3389/feart.2021.596860,article
+topic:solar radiation and photovoltaics,topic,Solar Radiation and Photovoltaics,,,
+field:energy,field,Energy,,,
+paper:https://openalex.org/W7238750781,paper,Machine learning and its potential application to climate prediction,2021.0,https://doi.org/10.13878/j.cnki.dqkxxb.20201125001,article
+paper:https://openalex.org/W7163870940,paper,HYBRID MACHINE LEARNING MODELS FOR CLIMATE AND WEATHER PREDICTION,2026.0,https://doi.org/10.5281/zenodo.20593418,article
+paper:https://openalex.org/W7138023795,paper,Machine Learning Models for Climate Prediction and Adaptation in Somalia,2014.0,https://doi.org/10.5281/zenodo.19059241,article
+topic:urban heat island mitigation,topic,Urban Heat Island Mitigation,,,
+paper:https://openalex.org/W4392909547,paper,Accurate Wheat Yield Prediction Using Machine Learning and Climate-NDVI Data Fusion,2024.0,https://doi.org/10.1109/access.2024.3376735,article
+paper:https://openalex.org/W7135243516,paper,Machine Learning Models for Climate Prediction and Adaptation in Togo,2013.0,https://doi.org/10.5281/zenodo.19007700,article
+paper:https://openalex.org/W7130843029,paper,Machine Learning Models for Climate Prediction and Adaptation in Guinea,2000.0,https://doi.org/10.5281/zenodo.18718563,article
+paper:https://openalex.org/W7155215563,paper,Machine Learning Models for Climate Prediction and Adaptation Planning,2021.0,https://doi.org/10.5281/zenodo.19696977,article
+paper:https://openalex.org/W7167929678,paper,Climate Change Prediction Using Machine Learning Models,2026.0,https://doi.org/10.1109/cicn70047.2026.11594335,conference-paper
+paper:https://openalex.org/W4409796051,paper,Role of Machine Learning in Climate Change Prediction and Mitigation,2025.0,https://doi.org/10.1109/icmlas64557.2025.10968563,conference-paper
+topic:climate change and sustainable development,topic,Climate Change and Sustainable Development,,,
+paper:https://openalex.org/W7136136261,paper,Machine Learning Models for Climate Prediction and Adaptation in Kenya,2014.0,https://doi.org/10.5281/zenodo.19057635,article
+paper:https://openalex.org/W4405948500,paper,Bridging Artificial Intelligence and Railway Cybersecurity: A Comprehensive Anomaly Detection Review,2024.0,https://doi.org/10.1177/03611981241302335,article
+topic:network security and intrusion detection,topic,Network Security and Intrusion Detection,,,
+topic:smart grid security and resilience,topic,Smart Grid Security and Resilience,,,
+paper:https://openalex.org/W4399683780,paper,CyberEduPlatform: an educational tool to improve cybersecurity through anomaly detection with Artificial Intelligence,2024.0,https://doi.org/10.7717/peerj-cs.2041,article
+paper:https://openalex.org/W7131099147,paper,Artificial Intelligence Driven Anomaly Detection for Insider Threat Mitigation in Cybersecurity,2025.0,https://doi.org/10.1109/smart66937.2025.11389309,conference-paper
+topic:anomaly detection techniques and applications,topic,Anomaly Detection Techniques and Applications,,,
+paper:https://openalex.org/W7130623551,paper,Digital Fraud and Cybersecurity: Artificial Intelligence-Based Strategies for Anomaly Detection,2025.0,,article
+topic:imbalanced data classification techniques,topic,Imbalanced Data Classification Techniques,,,
+paper:https://openalex.org/W4409060441,paper,Leveraging Artificial Intelligence Feature Selection for Cybersecurity Network Anomaly Intrusion Detection,2024.0,https://doi.org/10.1109/wsce65107.2024.00010,conference-paper
+topic:network packet processing and optimization,topic,Network Packet Processing and Optimization,,,
+paper:https://openalex.org/W7117974734,paper,"Advanced Artificial Intelligence Methods in Cybersecurity, Threat and Anomaly Detection Using Unsupervised Learning Techniques",2025.0,https://doi.org/10.15584/di.2025.20.15,article
+paper:https://openalex.org/W7117999879,paper,"Practical Implementation of Artificial Intelligence in Cybersecurity, One-Class SVM for Anomaly Detection in Network Traffic",2025.0,https://doi.org/10.15584/di.2025.20.17,article
+paper:https://openalex.org/W4412346688,paper,Implications of Artificial Intelligence for Real-Time Intrusion Detection and Anomaly Detection in Smart Networks Concerning Cybersecurity in the Internet of Things,2025.0,https://doi.org/10.1109/iceccc65144.2025.11064232,conference-paper
+paper:https://openalex.org/W7250719895,paper,"Artificial Intelligence-Driven Intrusion and Anomaly Detection in Cybersecurity: A Bibliometric Analysis of Machine Learning, Deep Learning, and Emerging Research Frontiers",2026.0,https://doi.org/10.54660/ijaiet.2026.7.2.111-126,article
+paper:https://openalex.org/W7118020955,paper,"Theoretical Considerations on Artificial Intelligence and Cybersecurity, One-Class SVM for Anomaly Detection in Network Traffic",2025.0,https://doi.org/10.15584/di.2025.20.16,article
+paper:https://openalex.org/W7216831801,paper,"Blockchain-Integrated Artificial Intelligence Frameworks for Cybersecurity, Anomaly Detection, and Resilient Cyber-Physical Infrastructure in Smart Financial and Industrial Ecosystems",2026.0,,article
+topic:blockchain technology applications and security,topic,Blockchain Technology Applications and Security,,,
+paper:https://openalex.org/W4410312614,paper,"Advanced Cybersecurity Framework for LEO Aerospace: Integrating Quantum Cryptography, Artificial Intelligence Anomaly Detection, and Blockchain Technology",2025.0,https://doi.org/10.18196/jrc.v6i2.25918,article
+topic:cybersecurity and information systems,topic,Cybersecurity and Information Systems,,,
+topic:satellite communication systems,topic,Satellite Communication Systems,,,
+topic:quantum information and cryptography,topic,Quantum Information and Cryptography,,,
+paper:https://openalex.org/W7167683413,paper,"Leveraging Artificial Intelligence and Machine Learning Techniques for Proactive Threat Detection, Anomaly Prediction, and Adaptive Defense Mechanisms in Cybersecurity Frameworks",2026.0,https://doi.org/10.1109/ic2pct68894.2026.11584446,conference-paper
+paper:https://openalex.org/W4414712416,paper,Harnessing artificial intelligence for financial fraud detection through cybersecurity-integrated models ensuring real-time anomaly tracking and mitigation,2024.0,https://doi.org/10.30574/ijsra.2024.13.2.2635,article
+paper:https://openalex.org/W7163989238,paper,Transfer Learning Enhanced UEBA: An Artificial Intelligence-Powered Deep Architecture for Behavioural Anomaly Detection in Cybersecurity,2026.0,https://doi.org/10.1109/icrtcst68392.2026.11545449,conference-paper
+paper:https://openalex.org/W7163924815,paper,"Artificial Intelligence for threat Detection, Response, and Cybersecurity Automation: Deep Learning and Graph Neural Network Approaches for Real-Time Anomaly Detection and Automated Vulnerability Mitigation",2026.0,https://doi.org/10.5281/zenodo.20590176,article
+paper:https://openalex.org/W4378627652,paper,Enhancing cybersecurity: The power of artificial intelligence in threat detection and prevention,2023.0,https://doi.org/10.22161/ijaers.105.8,article
+paper:https://openalex.org/W4391285289,paper,Artificial intelligence in cybersecurity: Protecting national infrastructure: A USA review,2024.0,https://doi.org/10.30574/wjarr.2024.21.1.0313,article
+paper:https://openalex.org/W4405262022,paper,Artificial Intelligence in Cybersecurity: A Comprehensive Review and Future Direction,2024.0,https://doi.org/10.1080/08839514.2024.2439609,article
+paper:https://openalex.org/W4399166936,paper,Cybersecurity And Artificial Intelligence: How AI Is Being Used in Cybersecurity To Improve Detection And Response To Cyber Threats,2018.0,https://doi.org/10.61841/turcomat.v9i3.14670,article
+topic:advanced malware detection techniques,topic,Advanced Malware Detection Techniques,,,
+paper:https://openalex.org/W4406949705,paper,Artificial Intelligence for Cybersecurity: A State of the Art,2025.0,https://doi.org/10.1109/icaic63015.2025.10848980,conference-paper
+paper:https://openalex.org/W4403738032,paper,"Applying artificial intelligence in Cybersecurity to enhance threat detection, response, and risk management",2024.0,https://doi.org/10.51594/csitrj.v5i10.1677,article
+paper:https://openalex.org/W7219954209,paper,Artificial Intelligence in Cybersecurity: Threat Detection and Response,2024.0,,article
+paper:https://openalex.org/W7107968581,paper,Artificial Intelligence in Cybersecurity,2025.0,https://doi.org/10.5281/zenodo.17764626,preprint
+paper:https://openalex.org/W4313392481,paper,Artificial Intelligence Techniques in Cybersecurity Management,2023.0,https://doi.org/10.1007/978-3-031-20160-8_14,book-chapter
+paper:https://openalex.org/W7215943609,paper,Artificial Intelligence for Cybersecurity: Enhancing Threat Detection and Response,2025.0,,article
+paper:https://openalex.org/W4413699481,paper,Artificial Intelligence in Cybersecurity,2025.0,https://doi.org/10.1201/9781003631507-1,book-chapter
+paper:https://openalex.org/W4410801167,paper,Transforming Cybersecurity Threat Detection and Prevention Systems using Artificial Intelligence,2025.0,https://doi.org/10.2139/ssrn.5268166,preprint
+paper:https://openalex.org/W4414689864,paper,Artificial Intelligence and Cybersecurity,2025.0,https://doi.org/10.4018/979-8-3373-2282-7.ch006,book-chapter
+paper:https://openalex.org/W7249433673,paper,Applied Artificial Intelligence in Cybersecurity,2026.0,https://doi.org/10.5281/zenodo.24993170,book
