@@ -45,7 +45,7 @@ Research scripts may use additional packages beyond the app requirements, includ
 
 ## Project reports
 
-The four-page implementation report prepared for the course requirement covers tokenization and stemming, index construction, search functions, project reflection, implementation challenges, and scaling ideas. It is available as [PDF](docs/NOESIS_IR_Implementation_Report.pdf) and [editable Word](docs/NOESIS_IR_Implementation_Report.docx).
+The implementation report covers tokenization and stemming, index construction, search functions, project reflection, implementation challenges, scaling ideas, and the evaluation chart results. It is available as [PDF](docs/NOESIS_IR_Implementation_Report.pdf) and [editable Word](docs/NOESIS_IR_Implementation_Report.docx).
 
 The detailed full report, including the mathematical methods, evaluation, dashboard workflow, problems encountered, improvement plan, and serendipity foundation, is available as [PDF](docs/NOESIS_IR_Project_Report.pdf) and [editable Word](docs/NOESIS_IR_Project_Report.docx).
 

@@ -31,6 +31,23 @@ h1,h2,h3{font-family:Manrope,sans-serif!important;color:var(--ink)!important;let
 @keyframes first-scene{0%{opacity:0;transform:translateY(9px)}12%,68%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-7px)}}@keyframes second-scene{0%{opacity:0;transform:translateY(7px)}10%,88%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-5px)}}@keyframes intro-subtitle{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@keyframes intro-question{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@keyframes ink-trace{to{stroke-dashoffset:0}}@keyframes ink-fill{to{fill:#f1f8f7;stroke-width:.6}}@keyframes intro-exit{to{opacity:0;visibility:hidden;pointer-events:none}}
 @media(max-width:600px){.intro-subtitle{max-width:300px}.intro-name{letter-spacing:-.065em}.intro-question{max-width:340px}.intro-written text{font-size:118px}}@media(prefers-reduced-motion:reduce){.noesis-intro{animation:intro-exit .6s ease 2.2s forwards!important}.intro-first{animation:none!important;opacity:1!important}.intro-second{display:none!important}.intro-written text{animation:none!important;stroke-dashoffset:0;fill:#f1f8f7}.intro-second .intro-subtitle,.intro-question{animation:none!important;opacity:1}}
 @media(max-width:700px){.landing{min-height:0;padding:25px 21px}.wordmark{letter-spacing:-5px;margin-top:34px}.landing-pill{font-size:8px}.idea-stream{gap:7px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* Rose accents layered onto NOESIS’s dark teal identity. */
+:root{--noesis-pink:#cf658f;--noesis-pink-soft:#f0b8ce}
+[data-testid=stSidebar] [data-baseweb=radio]:hover{background:rgba(207,101,143,.12)!important}
+[data-testid=stSidebar] [data-baseweb=radio]:has(input:checked){background:linear-gradient(90deg,rgba(207,101,143,.19),rgba(207,101,143,.045))!important;color:#f5d7e3!important}
+[data-testid=stSidebar] [data-baseweb=radio]:has(input:checked)>div:first-child{border-color:var(--noesis-pink)!important}
+[data-testid=stSidebar] [data-baseweb=radio]:has(input:checked)>div:first-child>div:first-child{background-color:var(--noesis-pink)!important}
+.stButton button,.stDownloadButton button,[data-testid=stLinkButton] a{background:linear-gradient(135deg,#cf658f,#a94c73)!important;background-color:#b6537d!important;border:1px solid rgba(240,184,206,.42)!important;color:#fff8fb!important;box-shadow:0 7px 22px rgba(173,72,116,.22)!important}
+.stButton button:hover,.stDownloadButton button:hover,[data-testid=stLinkButton] a:hover{background:linear-gradient(135deg,#dd7da3,#bd5d86)!important;color:white!important;box-shadow:0 10px 28px rgba(207,101,143,.3)!important}
+.stButton button:focus,.stButton button:focus-visible,.stFormSubmitButton button:focus,[data-testid=stFormSubmitButton] button:focus{border-color:#f0b8ce!important;outline:2px solid #cf658f!important;outline-offset:2px;box-shadow:0 0 0 3px rgba(207,101,143,.2)!important}
+[data-testid=stMetric]{border-color:rgba(207,101,143,.2)!important}[data-testid=stMetricLabel]{color:#dda0b9!important}
+[data-testid=stVerticalBlockBorderWrapper]{border-color:rgba(207,101,143,.15)}
+[data-testid=stTextAreaRootElement] textarea{background:#121a1d!important;color:#eff8f7!important;border-color:rgba(207,101,143,.22)!important}
+[data-testid=stTextAreaRootElement] textarea::placeholder{color:#89989a!important}
+[data-testid=stTextAreaRootElement]:focus-within{border-color:#cf658f!important;box-shadow:0 0 0 1px #cf658f!important;outline:2px solid rgba(207,101,143,.65)!important}
+[data-testid=stTabs] [role=tab][aria-selected=true]{color:#f0b8ce!important;border-bottom-color:#cf658f!important}
+.eyebrow{color:#e78eaf!important}.brand{color:#f0b8ce!important}.intro-name .period{color:#e78eaf!important}.intro-written .svg-period{stroke:#e78eaf!important}
 </style>""",unsafe_allow_html=True)
 
 if not st.session_state.get('_noesis_intro_seen', False):
