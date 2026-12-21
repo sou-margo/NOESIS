@@ -43,9 +43,11 @@ streamlit run app/noesis_app.py
 
 Research scripts may use additional packages beyond the app requirements, including sentence-transformers and rank-bm25. Install those in the active environment before running the corresponding experiments. Optional local Ollama analysis is used only when an available model is configured or detected.
 
-## Project report
+## Project reports
 
-The full report, including the mathematical methods, evaluation, dashboard workflow, problems encountered, improvement plan, and serendipity foundation, is in [`docs/NOESIS_IR_Project_Report.pdf`](docs/NOESIS_IR_Project_Report.pdf). The editable Word file is in the same folder.
+The four-page implementation report prepared for the course requirement covers tokenization and stemming, index construction, search functions, project reflection, implementation challenges, and scaling ideas. It is available as [PDF](docs/NOESIS_IR_Implementation_Report.pdf) and [editable Word](docs/NOESIS_IR_Implementation_Report.docx).
+
+The detailed full report, including the mathematical methods, evaluation, dashboard workflow, problems encountered, improvement plan, and serendipity foundation, is available as [PDF](docs/NOESIS_IR_Project_Report.pdf) and [editable Word](docs/NOESIS_IR_Project_Report.docx).
 
 ## Team
 
