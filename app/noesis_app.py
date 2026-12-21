@@ -12,7 +12,7 @@ st.set_page_config(page_title="NOESIS · Research discovery",page_icon="✳",lay
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--ink:#eff8f7;--muted:#a7b8b8;--accent:#79d0c4;--line:rgba(136,205,195,.15);--panel:rgba(19,27,30,.8);--primary-color:#62c3b7}
+:root{--ink:#eff8f7;--muted:#a7b8b8;--accent:#79d0c4;--line:rgba(136,205,195,.15);--panel:rgba(19,27,30,.8);--primary-color:#cf658f}
 .stApp{background:radial-gradient(ellipse at 73% 7%,rgba(33,91,85,.22),transparent 34%),radial-gradient(ellipse at 4% 48%,rgba(37,88,104,.15),transparent 34%),#090e11;color:#eaf2f1;font-family:'DM Sans',sans-serif}.block-container{max-width:1420px;padding-top:1.55rem;padding-bottom:4rem}
 header[data-testid=stHeader]{background:rgba(9,14,17,.96)}[data-testid=stToolbar]{background:transparent}
 h1,h2,h3{font-family:Manrope,sans-serif!important;color:var(--ink)!important;letter-spacing:-.5px}p,li{color:#b6b8c8}
@@ -46,7 +46,7 @@ h1,h2,h3{font-family:Manrope,sans-serif!important;color:var(--ink)!important;let
 [data-testid=stTextAreaRootElement] textarea{background:#121a1d!important;color:#eff8f7!important;border-color:rgba(207,101,143,.22)!important}
 [data-testid=stTextAreaRootElement] textarea::placeholder{color:#89989a!important}
 [data-testid=stTextAreaRootElement]:focus-within{border-color:#cf658f!important;box-shadow:0 0 0 1px #cf658f!important;outline:2px solid rgba(207,101,143,.65)!important}
-[data-testid=stTabs] [role=tab][aria-selected=true]{color:#f0b8ce!important;border-bottom-color:#cf658f!important}
+[data-testid=stTabs] [role=tab][aria-selected=true]{color:#f0b8ce!important;border-bottom-color:#cf658f!important}[data-testid=stTabs] [data-baseweb=tab-highlight]{background-color:#cf658f!important;border-color:#cf658f!important}[data-testid=stTabs] [role=tab][aria-selected=true]::after{background-color:#cf658f!important;border-color:#cf658f!important}
 .eyebrow{color:#e78eaf!important}.brand{color:#f0b8ce!important}.intro-name .period{color:#e78eaf!important}.intro-written .svg-period{stroke:#e78eaf!important}
 </style>""",unsafe_allow_html=True)
 
