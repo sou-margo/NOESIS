@@ -252,6 +252,12 @@ else:
     st.markdown('<div class="eyebrow">PROJECT INFORMATION</div>',unsafe_allow_html=True)
     st.title('About NOESIS')
     st.markdown('<div class="sub">A space to describe the project, its research goals, the people behind it, and how to get in touch.</div>',unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown('#### Why NOESIS explores')
+        st.write('NOESIS is motivated by serendipitous information: a researcher can encounter a paper or connection they were not deliberately seeking, then recognize it as unexpectedly useful. The system supports that possibility by combining query relevance with diversity and cross-domain exploration.')
+        st.markdown('**Relevance** keeps results connected to a research need. **Difference** makes room for another perspective through MMR and cross-domain graph candidates. **Evidence** helps the researcher judge the lead using passages, shared concepts, and source pages.')
+        st.caption('A ranking score is not proof of novelty, usefulness, or serendipity. The researcher reviews the full context and decides whether a lead matters.')
+        st.markdown('[Toms on serendipitous information retrieval](https://www.ercim.eu/publication/ws-proceedings/DelNoe01/3_Toms.pdf) · [Systematic review of serendipity in human information behavior](https://doi.org/10.1108/JD-02-2021-0029) · [CLARIAH Media Suite study](https://mediasuite.clariah.nl/blog/2023/01/13/discovery-and-evaluation-of-serendipitous)')
     about_path=ROOT/'data'/'noesis_about.json'
     details={}
     if about_path.exists():
