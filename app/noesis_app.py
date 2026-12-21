@@ -48,6 +48,16 @@ h1,h2,h3{font-family:Manrope,sans-serif!important;color:var(--ink)!important;let
 [data-testid=stTextAreaRootElement]:focus-within{border-color:#cf658f!important;box-shadow:0 0 0 1px #cf658f!important;outline:2px solid rgba(207,101,143,.65)!important}
 [data-testid=stTabs] [role=tab][aria-selected=true]{color:#f0b8ce!important;border-bottom-color:#cf658f!important}[data-testid=stTabs] [data-baseweb=tab-highlight]{background-color:#cf658f!important;border-color:#cf658f!important}[data-testid=stTabs] [role=tab][aria-selected=true]::after{background-color:#cf658f!important;border-color:#cf658f!important}
 .eyebrow{color:#e78eaf!important}.brand{color:#f0b8ce!important}.intro-name .period{color:#e78eaf!important}.intro-written .svg-period{stroke:#e78eaf!important}
+
+/* NOESIS: understanding emerging, connections coming into view. */
+:root{--noesis-emerald:#8fb997;--noesis-sage:#adc2aa;--noesis-glow:rgba(126,176,137,.14)}
+.landing{background:radial-gradient(ellipse at 78% 18%,rgba(72,119,82,.18),transparent 34%),radial-gradient(ellipse at 85% 25%,rgba(47,129,118,.13),transparent 38%),radial-gradient(ellipse at 16% 100%,rgba(44,106,119,.12),transparent 34%),linear-gradient(135deg,rgba(19,30,33,.98),rgba(11,18,21,.98));border-color:rgba(143,185,151,.18);box-shadow:0 28px 80px rgba(0,0,0,.24),0 0 34px rgba(92,133,98,.055)}
+.landing:after{border-color:rgba(163,196,158,.12);box-shadow:0 0 0 42px rgba(163,196,158,.026),0 0 0 84px rgba(163,196,158,.018)}
+.landing-star,.wordmark span{color:var(--noesis-emerald)!important;text-shadow:0 0 20px var(--noesis-glow)!important}
+.name-origin{position:relative;z-index:1;margin-top:9px;color:#9caea0;font:400 12px/1.55 'DM Sans',sans-serif;letter-spacing:.12px}.name-origin i{color:#c0d2bd;font-family:Manrope,serif}
+.landing-divider{background:linear-gradient(90deg,rgba(143,185,151,.52),rgba(143,185,151,.06))!important}
+.landing-question em{color:#b2c8ad!important}.idea-stream span:nth-child(3n+1){color:#b4c9ae!important;border-color:rgba(143,185,151,.23)}
+.intro-written text{stroke:#9fbea0!important;filter:drop-shadow(0 0 7px rgba(143,185,151,.14))}.intro-written .svg-period{stroke:#e78eaf!important}
 </style>""",unsafe_allow_html=True)
 
 if not st.session_state.get('_noesis_intro_seen', False):
@@ -93,6 +103,7 @@ if page=='Overview':
       <div class="landing-top"><span class="landing-star">✳</span><span>RESEARCH, RECONNECTED</span><span class="landing-pill">LOCAL · EVIDENCE FIRST</span></div>
       <div class="wordmark">NOESIS<span>.</span></div>
       <div class="landing-subtitle">An Exploratory Knowledge Discovery Engine</div>
+      <div class="name-origin">Named for Greek <i>noēsis</i> (νόησις): when meaning comes into focus and connections begin to emerge.</div>
       <div class="landing-divider"></div>
       <div class="landing-question">How can we retrieve information that is <em>relevant enough to be useful</em>, but <em>different enough to reveal something new?</em></div>
       <div class="idea-stream"><span style="--delay:80ms">methods</span><span style="--delay:180ms">evidence</span><span style="--delay:280ms">ideas</span><span style="--delay:380ms">patterns</span><span style="--delay:480ms">disciplines</span><span style="--delay:580ms">new questions</span></div>
@@ -270,6 +281,9 @@ else:
     st.markdown('<div class="eyebrow">PROJECT INFORMATION</div>',unsafe_allow_html=True)
     st.title('About NOESIS')
     st.markdown('<div class="sub">A space to describe the project, its research goals, the people behind it, and how to get in touch.</div>',unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown('#### The name and philosophy')
+        st.write('NOESIS takes its name from the Greek noēsis (νόησις), a concept of understanding and intellectual perception. Here, it describes the moment meaning comes into focus: a researcher sees how one paper connects to another question, field, or perspective.')
     with st.container(border=True):
         st.markdown('#### Why NOESIS explores')
         st.write('NOESIS is motivated by serendipitous information: a researcher can encounter a paper or connection they were not deliberately seeking, then recognize it as unexpectedly useful. The system supports that possibility by combining query relevance with diversity and cross-domain exploration.')

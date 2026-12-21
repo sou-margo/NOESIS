@@ -4,6 +4,8 @@
 
 NOESIS is an Information Retrieval project for exploring research papers. It combines lexical retrieval, semantic retrieval, diversity-aware ranking, and evidence-backed candidate connections in a local-first Streamlit application.
 
+The name comes from the Greek *noēsis* (νόησις), a concept of understanding and intellectual perception. NOESIS uses it to describe the moment meaning comes into focus and a researcher recognizes a connection across papers, questions, or fields.
+
 ## Project idea: supporting serendipitous discovery
 
 Serendipitous information is encountered without being deliberately sought and is later recognized by a person as unexpectedly useful. Chance alone is not enough: value depends on the researcher’s context, prior knowledge, and ability to recognize a connection. NOESIS is designed to support opportunities for those encounters, not to claim that a score proves novelty, usefulness, or serendipity.
