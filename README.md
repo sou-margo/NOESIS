@@ -47,7 +47,7 @@ Research scripts may use additional packages beyond the app requirements, includ
 
 The implementation report covers tokenization and stemming, index construction, search functions, project reflection, implementation challenges, scaling ideas, and the evaluation chart results. It is available as [PDF](docs/NOESIS_IR_Implementation_Report.pdf) and [editable Word](docs/NOESIS_IR_Implementation_Report.docx).
 
-The combined pink full report brings together the detailed project report and implementation details, including mathematical methods, charts, corpus results, dashboard workflow, tokenization and stemming, index construction, search functions, challenges, improvements, and serendipity foundation. It is available as [PDF](docs/NOESIS_Complete_Pink_Project_Report.pdf) and [editable Word](docs/NOESIS_Complete_Pink_Project_Report.docx). The earlier detailed report is also retained as [PDF](docs/NOESIS_IR_Project_Report.pdf) and [editable Word](docs/NOESIS_IR_Project_Report.docx).
+The combined  full report brings together the detailed project report and implementation details, including mathematical methods, charts, corpus results, dashboard workflow, tokenization and stemming, index construction, search functions, challenges, improvements, and serendipity foundation. It is available as [PDF](docs/NOESIS_Complete_Pink_Project_Report.pdf) and [editable Word](docs/NOESIS_Complete_Pink_Project_Report.docx). The earlier detailed report is also retained as [PDF](docs/NOESIS_IR_Project_Report.pdf) and [editable Word](docs/NOESIS_IR_Project_Report.docx).
 
 ## Team
 
