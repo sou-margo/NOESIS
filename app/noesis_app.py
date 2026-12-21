@@ -270,9 +270,7 @@ else:
         'overview': 'NOESIS (An Exploratory Knowledge Discovery Engine) is a local-first Information Retrieval project that helps researchers find relevant papers, reduce repetitive results, and inspect possible connections across research areas. It combines a preprocessed OpenAlex corpus with researcher-uploaded PDFs and presents evidence so users can judge each lead.',
         'motivation': 'Research search can miss useful work when papers use different vocabulary, while highly similar results can repeat the same perspective. NOESIS asks: “How can we retrieve information that is relevant enough to be useful, but different enough to reveal something new?” Its design is inspired by serendipitous information: encountering an unexpected paper or connection and recognizing it as useful in context. The system supports such encounters; its scores do not prove novelty or usefulness.',
         'how_it_works': 'The project collected and preprocessed research records from OpenAlex (the source earlier referred to as “Apex”). The expanded corpus contains 390 records with abstracts and topic metadata across 18 fields and 4 domains. In the workspace, PyMuPDF extracts text from uploaded PDFs and NOESIS identifies concepts and evidence passages. Retrieval experiments compare TF-IDF, BM25, and sentence-transformer semantic similarity. Maximum Marginal Relevance balances query relevance with similarity to already selected papers. Evaluation uses Precision@5, judged-pool Recall@5, nDCG@5, intra-list similarity, and topic diversity. The knowledge graph connects papers to topics, fields, and domains and ranks cross-domain candidate pairs. The dashboard supports workspaces, discoveries, graph exploration, article inspection, corpus search, and About details. Discovery candidates are research leads for human review, not scientific validation.',
-        'team': 'Abdelmalek Souad Nour
-Zerrari Samah Maria
-5th-Year Engineering · Artificial Intelligence · Group 3',
+        'team': 'Abdelmalek Souad Nour\nZerrari Samah Maria\n5th-Year Engineering · Artificial Intelligence · Group 3',
     }
     st.write('')
     with st.container(border=True):
